@@ -3,6 +3,9 @@
   "description": "DJ și MC pentru majorate, cununii civile, aniversări, banchete și petreceri private în Iași. Muzică mixată live, sonorizare, lumini și efecte speciale.",
   "eyebrow": "DJ & MC • Petreceri private",
   "serviceId": "serviciu-dj-petreceri-private",
+  "serviceName": "DJ și MC pentru evenimente și petreceri private",
+  "serviceType": "DJ și MC pentru evenimente și petreceri private",
+  "serviceDescription": "DJ și MC pentru majorate, cununii civile, aniversări, banchete și petreceri private în Iași. Muzică mixată live, sonorizare, lumini și efecte speciale.",
   "formType": "Petrecere privată",
   "layout": "standard",
   "heroActions": "gallery-services",
@@ -508,7 +511,6 @@
   "language": "ro-RO",
   "breadcrumb": "Evenimente și petreceri private",
   "serviceNote": "Serviciile, momentele artistice și efectele speciale se stabilesc în funcție de pachet, locație, condițiile tehnice și aprobările necesare.",
-  "serviceDescription": "DJ și MC pentru majorate, cununii civile, aniversări, banchete și petreceri private în Iași. Muzică mixată live, sonorizare, lumini și efecte speciale.",
   "eventSection": [
     "TIPURI DE EVENIMENTE",
     "Orice ocazie merită o petrecere.",

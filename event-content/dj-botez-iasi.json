@@ -4,6 +4,9 @@
   "eyebrow": "DJ & MC • Botezuri",
   "reviewType": "Petrecere botez",
   "serviceId": "serviciu-dj-botezuri",
+  "serviceName": "DJ și MC pentru botezuri și cumătrii",
+  "serviceType": "Servicii DJ Open-Format și MC pentru botezuri și cumătrii",
+  "serviceDescription": "DJ Open-Format și MC pentru botezuri și cumătrii, cu sonorizare profesională și lumini dinamice. În funcție de pachet, locație și aprobările necesare, programul poate include fum greu, efecte speciale și momente muzicale live.",
   "formType": "Botez",
   "layout": "standard",
   "heroActions": "gallery-services",
@@ -70,7 +73,6 @@
     "Muzică, entertainment și echipamente profesionale pentru botezuri și cumătrii, adaptate locației, invitaților și preferințelor voastre."
   ],
   "serviceNote": "Serviciile, momentele artistice și efectele speciale se stabilesc în funcție de pachet, locație, condițiile tehnice și aprobările necesare.",
-  "serviceDescription": "DJ Open-Format și MC pentru botezuri și cumătrii, cu sonorizare profesională și lumini dinamice. În funcție de pachet, locație și aprobările necesare, programul poate include fum greu, efecte speciale și momente muzicale live.",
   "services": [
     [
       "dual-tone/dj-controller",

@@ -108,12 +108,63 @@ def reviews(data):
                   template.replace('id="recenzii"', f'id="recenzii" data-review-ids="{ids}"{mode}', 1), flags=re.S)
 
 
-def schema(data, url, photo):
-    ref = lambda key: {"@id": SITE + "#" + key}
+LANGUAGE = "ro-RO"
+CITY_IDS = {
+    "Iași": "municipiul-iasi", "Pașcani": "municipiul-pascani",
+    "Târgu Frumos": "orasul-targu-frumos", "Roman": "municipiul-roman",
+    "Bacău": "municipiul-bacau", "Botoșani": "municipiul-botosani",
+    "Vaslui": "municipiul-vaslui", "Suceava": "municipiul-suceava",
+}
+
+
+def ref(key):
+    return {"@id": SITE + "#" + key}
+
+
+def service_node(slug, data):
+    return {
+        "@type": "Service", **ref(data["serviceId"]), "url": f"{SITE}{slug}/",
+        "name": data["serviceName"], "serviceType": data["serviceType"],
+        "description": data["serviceDescription"], "provider": ref("lee-events"),
+        "areaServed": [ref(CITY_IDS[city]) for city in CITIES],
+    }
+
+
+def homepage_schema(categories):
+    # The homepage owns the global entities. Only replace managed graph fields.
+    match = re.search(r'<script type="application/ld\+json">\n(.*?)\n    </script>', HOME, re.S)
+    document = json.loads(match[1])
+    graph = document["@graph"]
+    nodes = {item["@id"]: item for item in graph}
+    nodes[SITE + "#website"]["inLanguage"] = LANGUAGE
+    page = nodes[SITE + "#webpage"]
+    page["inLanguage"] = LANGUAGE
+    page["primaryImageOfPage"] = ref("dj-lee-la-pupitru")
+    for slug, data in categories.items():
+        if "serviceName" in data:
+            service = service_node(slug, data)
+            nodes[service["@id"]].update(service)
+    for city in CITIES:
+        node = {"@type": "City", **ref(CITY_IDS[city]), "name": city}
+        if node["@id"] not in nodes:
+            graph.append(node)
+            nodes[node["@id"]] = node
+        else:
+            nodes[node["@id"]].update(node)
+    raw = json.dumps(document, ensure_ascii=False, indent=2).replace("<", "\\u003c")
+    block = "\n".join("        " + line for line in raw.splitlines())
+    return HOME[:match.start(1)] + block + HOME[match.end(1):], nodes
+
+
+def schema(data, url, photo, nodes):
+    def minimal(key, *fields):
+        source = nodes[SITE + "#" + key]
+        return {field: source[field] for field in ("@type", "@id", "name", *fields)}
+
     page = {
         "@type": ["WebPage", "FAQPage"], "@id": url + "#webpage",
         "url": url, "name": data["heading"], "description": data["description"],
-        "inLanguage": "ro", "isPartOf": ref("website"), "about": ref(data["serviceId"]),
+        "inLanguage": LANGUAGE, "isPartOf": ref("website"), "about": ref(data["serviceId"]),
         "breadcrumb": {"@id": url + "#breadcrumb"}, "mentions": ref("dj-lee"),
         "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a.replace("{cities}", ", ".join(CITIES))}}
                        for q, a in faq_items(data)],
@@ -121,22 +172,17 @@ def schema(data, url, photo):
     if photo:
         page["primaryImageOfPage"] = {"@type": "ImageObject", "url": SITE + photo["image"],
                                       "width": photo["width"], "height": photo["height"]}
-    service = json.loads(re.search(r'<script type="application/ld\+json">\s*(.*?)\s*</script>', HOME, re.S)[1])["@graph"]
-    service = next(item for item in service if item.get("@id") == ref(data["serviceId"])["@id"])
-    service = {**service, "url": url, "mainEntityOfPage": {"@id": page["@id"]}}
-    if data.get("layout") == "standard":
-        service["areaServed"] = [
-            {"@type": "City", "name": city, **(ref("municipiul-iasi") if city == "Iași" else {})}
-            for city in CITIES
-        ]
-    if data.get("serviceDescription"):
-        service["description"] = data["serviceDescription"]
+    service = {**nodes[page["about"]["@id"]], "mainEntityOfPage": {"@id": page["@id"]}}
+    shared = [
+        minimal("lee-events", "url"),
+        minimal("dj-lee", "worksFor"),
+        minimal("website", "url", "inLanguage", "publisher"),
+    ]
     if data.get("liveServiceId"):
         service["isRelatedTo"] = ref(data["liveServiceId"])
+        shared.append(minimal(data["liveServiceId"], "provider"))
+    shared.extend(nodes[area["@id"]] for area in service["areaServed"])
     if data.get("eventTypes"):
-        page["inLanguage"] = data["language"]
-        service["name"] = "DJ și MC pentru evenimente și petreceri private"
-        service["serviceType"] = service["name"]
         service["hasOfferCatalog"] = {
             "@type": "OfferCatalog", "@id": url + "#tipuri-evenimente",
             "name": data["eventSection"][0].capitalize(),
@@ -152,7 +198,7 @@ def schema(data, url, photo):
         {"@type": "ListItem", "position": 1, "name": "Acasă", "item": SITE},
         {"@type": "ListItem", "position": 2, "name": data.get("breadcrumb", data["heading"]), "item": url},
     ]}
-    return json.dumps({"@context": "https://schema.org", "@graph": [page, service, crumb]}, ensure_ascii=False, indent=2).replace("<", "\\u003c")
+    return json.dumps({"@context": "https://schema.org", "@graph": [page, service, crumb, *shared]}, ensure_ascii=False, indent=2).replace("<", "\\u003c")
 
 
 def section(key, label, title, body, panel=False):
@@ -304,7 +350,7 @@ def fixed_form(data):
       </form>""")
 
 
-def render(slug, data, categories):
+def render(slug, data, categories, nodes):
     url = f"{SITE}{slug}/"
     heading = escape(data["heading"])
     photo = data.get("hero") or next((item for item in data["gallery"] if item.get("small")), None)
@@ -465,7 +511,7 @@ def render(slug, data, categories):
   </main>
   {footer}
   <script type="application/ld+json">
-{schema(data, url, data.get("heroBackdrop", photo))}
+{schema(data, url, data.get("heroBackdrop", photo), nodes)}
   </script>
 </body>
 </html>
@@ -486,11 +532,16 @@ def main():
             categories[slug] = data
     if args.page and args.page not in categories:
         parser.error("Unknown event page")
+    homepage, nodes = homepage_schema(categories)
+    if homepage != HOME:
+        if args.check:
+            raise SystemExit("Regenerate index.html")
+        (ROOT / "index.html").write_text(homepage, encoding="utf-8")
     for slug, data in categories.items():
         if args.page and slug != args.page:
             continue
         target = ROOT / slug / "index.html"
-        html = render(slug, data, categories)
+        html = render(slug, data, categories, nodes)
         if args.check:
             if not target.is_file() or target.read_text(encoding="utf-8") != html:
                 raise SystemExit(f"Regenerate {target.relative_to(ROOT)}")
