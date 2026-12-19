@@ -10,8 +10,8 @@ reviews = json.loads(content.split("/* reviews-data:start */", 1)[1].split("/* r
 
 page = root / "index.html"
 html = page.read_text(encoding="utf-8")
-start = "                    <!-- reviews-fallback:start -->"
-end = "                    <!-- reviews-fallback:end -->"
+start = "          <!-- reviews-fallback:start -->"
+end = "          <!-- reviews-fallback:end -->"
 before, tail = html.split(start, 1)
 _, after = tail.split(end, 1)
 
@@ -21,11 +21,11 @@ for review in sorted(reviews, key=lambda item: len(item["review"]), reverse=True
     text = escape(review["review"])
     details = escape(", ".join(filter(None, (review.get("eventType"), review.get("location")))))
     cards.append(
-        '                    <article class="review-card">\n'
-        f'                        <blockquote><p>{text}</p></blockquote>\n'
-        f'                        <cite>{author}</cite>\n'
-        f'                        <p class="review-meta">{details}</p>\n'
-        '                    </article>'
+        '          <article class="review-card">\n'
+        f'            <blockquote><p>{text}</p></blockquote>\n'
+        f'            <cite>{author}</cite>\n'
+        f'            <p class="review-meta">{details}</p>\n'
+        '          </article>'
     )
 
 page.write_text(before + start + "\n" + "\n".join(cards) + "\n" + end + after, encoding="utf-8")

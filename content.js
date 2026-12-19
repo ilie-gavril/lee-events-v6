@@ -75,8 +75,8 @@ window.LEE_CONTENT = {
     { id: 'reel-03', type: 'video', title: "Volare, cântat împreună", thumbnail: 'assets/instagram/reel-DfjxAltx5hT.jpg', instagramUrl: 'https://www.instagram.com/reel/DfjxAltx5hT/', layout: 'standard', width: 480, height: 852 },
     {
       id: 'foto-09', type: 'image', layout: 'standard',
-      title: 'DJ Lee la pupitru', description: 'Mixaj live și lumini dinamice în timpul petrecerii.',
-      alt: 'DJ Lee mixează la pupitru, încadrat de dâre de lumină roșie',
+      title: 'DJ LEE la pupitru', description: 'Mixaj live și lumini dinamice în timpul petrecerii.',
+      alt: 'DJ LEE mixează la pupitru, încadrat de dâre de lumină roșie',
       thumbnail: 'assets/gallery/webp/foto-8-960.webp', src: 'assets/gallery/webp/foto-8-large.webp',
       srcset: 'assets/gallery/webp/foto-8-480.webp 480w, assets/gallery/webp/foto-8-960.webp 960w',
       width: 1920, height: 1280

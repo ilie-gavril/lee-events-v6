@@ -1,0 +1,451 @@
+{
+  "title": "DJ Botez Iași – DJ & MC pentru botezuri | Lee Events",
+  "description": "DJ și MC pentru botezuri în Iași. Muzică pentru toate generațiile, sonorizare profesională și lumini adaptate atmosferei petrecerii.",
+  "eyebrow": "DJ & MC • Botezuri",
+  "reviewType": "Petrecere botez",
+  "serviceId": "serviciu-dj-botezuri",
+  "formType": "Botez",
+  "layout": "standard",
+  "heroActions": "gallery-services",
+  "navReviews": true,
+  "publishReviews": true,
+  "liveServiceId": "serviciu-muzica-live",
+  "faqLabels": {
+    "general": "Informații generale",
+    "servicii": "Servicii și echipamente",
+    "muzica-live": "Muzică live și colaborări",
+    "preturi": "Prețuri și rezervări"
+  },
+  "navProgram": "Programul botezului",
+  "heading": "DJ & MC pentru botezuri în Iași",
+  "heroAccent": "botezuri în Iași",
+  "genres": [
+    "Pop",
+    "Dance",
+    "House",
+    "Afro House",
+    "Disco",
+    "Funk",
+    "Retro",
+    "R&B",
+    "Hip-Hop",
+    "Latino",
+    "Reggaeton",
+    "Rock",
+    "Drum & Bass",
+    "Balkan",
+    "Jazz",
+    "Soul",
+    "Muzică românească",
+    "Muzică populară",
+    "Muzică de petrecere"
+  ],
+  "tagline": "Muzică pe gustul vostru. Energie pentru toți.",
+  "intro": "Muzică mixată live, sonorizare profesională, lumini dinamice și momente artistice pentru botezuri și cumătrii. De la primirea invitaților până la ultima piesă, construim atmosfera în jurul preferințelor voastre.",
+  "experienceSection": [
+    "DE CE LEE EVENTS?",
+    "O petrecere în ritmul familiei.",
+    "La o cumătrie, contează la fel de mult cum se aude primul toast și ce piesă aduce bunicii pe ring."
+  ],
+  "benefits": [
+    [
+      "audio",
+      "Sunet potrivit sălii",
+      "Aleg poziția boxelor împreună cu locația, cu atenție la distanța dintre mese și ringul de dans."
+    ],
+    [
+      "music",
+      "Gusturi diferite, același ring",
+      "Pornesc de la preferințele părinților și alternez hiturile de azi cu muzică îndrăgită de cei mai mari."
+    ],
+    [
+      "award",
+      "Experiență din 2016",
+      "La petrecerile de familie am învățat când să prelungesc un set de dans și când să las timp pentru o pauză."
+    ]
+  ],
+  "serviceSection": [
+    "Servicii",
+    "Tot ce ai nevoie pentru o petrecere de botez reușită.",
+    "Muzică, entertainment și echipamente profesionale pentru botezuri și cumătrii, adaptate locației, invitaților și preferințelor voastre."
+  ],
+  "serviceNote": "Serviciile, momentele artistice și efectele speciale se stabilesc în funcție de pachet, locație, condițiile tehnice și aprobările necesare.",
+  "serviceDescription": "DJ Open-Format și MC pentru botezuri și cumătrii, cu sonorizare profesională și lumini dinamice. În funcție de pachet, locație și aprobările necesare, programul poate include fum greu, efecte speciale și momente muzicale live.",
+  "services": [
+    [
+      "dual-tone/dj-controller",
+      "DJ Open-Format",
+      "Muzică mixată live, din genuri și generații diferite, adaptată în timp real invitaților și atmosferei petrecerii."
+    ],
+    [
+      "dual-tone/vocal-microphone",
+      "MC și coordonarea momentelor",
+      "Prezentarea momentelor importante și coordonarea programului, într-un stil natural, fără intervenții forțate."
+    ],
+    [
+      "dual-tone/professional-speaker",
+      "Sonorizare profesională",
+      "Sisteme audio profesionale, adaptate dimensiunii locației și numărului de invitați, pentru un sunet clar și echilibrat."
+    ],
+    [
+      "dual-tone/moving-head",
+      "Lumini dinamice și efecte vizuale",
+      "Iluminare profesională care completează atmosfera evenimentului și aduce culoare, mișcare și energie pe ringul de dans."
+    ],
+    [
+      "dual-tone/confetti",
+      "Fum greu și efecte speciale",
+      "Fum greu, jeturi de CO₂, confetti și artificii de interior pentru a evidenția momentele speciale ale petrecerii."
+    ],
+    [
+      "dual-tone/saxophone",
+      "Momente muzicale live",
+      "Programe artistice alături de saxofoniști, soliști vocali și instrumentiști, integrate natural în atmosfera petrecerii."
+    ]
+  ],
+  "timelineSection": [
+    "DESFĂȘURAREA EVENIMENTULUI",
+    "De la primirea invitaților până la ultima piesă.",
+    "Fiecare petrecere de botez are propriul ritm. Muzica, momentele artistice și atmosfera sunt adaptate preferințelor voastre și desfășurării evenimentului."
+  ],
+  "experience": "Stabilim împreună direcția muzicală și momentele importante, iar pe parcursul petrecerii adaptez programul în timp real, pentru a menține o atmosferă naturală și dinamică.",
+  "timeline": [
+    [
+      "Primirea invitaților",
+      "Muzică ambientală, lounge, jazz sau soul pentru o atmosferă elegantă și relaxată. Opțional, recepția poate fi completată de un program live cu saxofonist.",
+      "guests"
+    ],
+    [
+      "Deschiderea ringului de dans",
+      "Dăm startul petrecerii cu mixuri live și o selecție muzicală adaptată preferințelor voastre și invitaților.",
+      "play-circle"
+    ],
+    [
+      "Muzică ambientală",
+      "Muzică de fundal atent selectată pentru momentele dedicate fotografiilor, servirii mesei și socializării, la un nivel sonor confortabil.",
+      "music"
+    ],
+    [
+      "Momente artistice și invitați speciali",
+      "Programe live cu saxofoniști, soliști, formații sau alți invitați speciali, integrate natural în desfășurarea petrecerii, dacă sunt incluse în program.",
+      "microphone"
+    ],
+    [
+      "Momentul tortului",
+      "O selecție muzicală dedicată, completată de lumini și, opțional, efecte speciale care pun în valoare acest moment.",
+      "cake"
+    ],
+    [
+      "Petrecerea continuă",
+      "Mixuri energice, diversitate muzicală și lumini dinamice. Muzica este adaptată în timp real reacțiilor invitaților și energiei ringului de dans, până la finalul evenimentului.",
+      "audio"
+    ]
+  ],
+  "timelineNote": "Programul este orientativ și se personalizează în funcție de preferințele voastre, locație și momentele artistice alese.",
+  "musicSection": [
+    "DJ OPEN-FORMAT",
+    "Muzică pentru botezuri și cumătrii.",
+    "De la hiturile anilor trecuți până la cele mai noi piese, selecția muzicală îmbină stiluri și generații diferite. Mixez live și adaptez muzica în funcție de preferințele voastre, reacțiile invitaților și energia ringului de dans."
+  ],
+  "musicNote": "Fără un playlist prestabilit. Stabilim împreună genurile preferate, piesele importante și stilurile muzicale pe care doriți să le evităm.",
+  "galleryTitle": "Atmosfera de la botezuri",
+  "galleryLead": "De la primele întâlniri în familie la petrecerea pe ring.",
+  "faqTitle": "Întrebări frecvente despre DJ și MC pentru botezuri",
+  "faqLead": "Detalii despre muzica pentru botez, echipamente, artiști invitați și rezervarea datei.",
+  "faq": {
+    "general": [
+      [
+        "Unde te poți deplasa pentru un botez?",
+        "Ofer servicii de DJ și MC pentru botezuri în următoarele orașe: {cities}. Pentru alte localități stabilim deplasarea în funcție de locație și program."
+      ],
+      [
+        "Ce experiență ai cu petrecerile de familie?",
+        "Sunt DJ din 2016. La botezuri urmăresc atât energia ringului, cât și momentele în care familia are nevoie de liniște."
+      ],
+      [
+        "Ce înseamnă Open-Format la o cumătrie?",
+        "Pot combina pop, disco, muzică românească și populară în aceeași petrecere. Ajustez ordinea pe loc, în funcție de cine dansează."
+      ],
+      [
+        "Putem alege muzica pentru botez?",
+        "Da. Trimiteți-mi câteva piese preferate, melodia pentru tort și stilurile pe care doriți să le evit."
+      ],
+      [
+        "Cum împaci gusturile bunicilor cu cele ale prietenilor noștri?",
+        "Încep cu refrene cunoscute de mai multe generații și alternez seturile în funcție de reacțiile celor de pe ring."
+      ]
+    ],
+    "servicii": [
+      [
+        "Ce anunțuri face MC-ul la botez?",
+        "Stabilim împreună dacă prezint familia, invit nașii la microfon sau anunț tortul. Putem păstra intervențiile foarte scurte."
+      ],
+      [
+        "Cum alegi sonorizarea pentru un salon mic?",
+        "Verific forma sălii, numărul meselor și spațiul de dans. Aleg configurația și nivelul sonor în funcție de aceste detalii."
+      ],
+      [
+        "Folosim lumini dinamice și la un botez de zi?",
+        "Da, dacă lumina naturală și amenajarea permit. Putem rezerva schimbările mai intense de culoare pentru programele de dans."
+      ],
+      [
+        "Se pot folosi efecte la tort?",
+        "Discutăm opțiunile din pachet cu sala. Confetti sau fumul greu se folosesc numai dacă sunt potrivite momentului și există condițiile tehnice și aprobările necesare."
+      ],
+      [
+        "Putem muta un moment dacă doarme copilul?",
+        "Da. Anunțați-mă când familia este pregătită și coordonez schimbarea cu sala și cu artiștii implicați."
+      ]
+    ],
+    "muzica-live": [
+      [
+        "Putem avea DJ și saxofonist la botez?",
+        "Da, în funcție de disponibilitate. Saxofonul se potrivește atât la primire, cât și peste un set de dans."
+      ],
+      [
+        "Poate un solist să cânte o piesă dedicată copilului?",
+        "Discutăm titlul din timp cu artistul pentru a verifica repertoriul și acompaniamentul necesar."
+      ],
+      [
+        "Cum colaborăm dacă avem deja o formație?",
+        "Stabilim cu formația orele recitalurilor, echipamentele folosite și muzica din pauze, ca invitații să poată continua dansul."
+      ],
+      [
+        "Ce muzică live se potrivește în timpul mesei?",
+        "Un program instrumental liniștit poate însoți servirea. Alegem repertoriul și volumul ținând cont de mesele din apropiere."
+      ],
+      [
+        "Când alegem artiștii pentru cumătrie?",
+        "Spuneți-mi ce stil preferați când discutăm data. Putem verifica disponibilitatea artiștilor înainte să fixăm programul."
+      ]
+    ],
+    "preturi": [
+      [
+        "Cât costă un DJ pentru botez în Iași?",
+        "Prețul depinde de data petrecerii, sală, durata programului și echipamente. Pentru o estimare, spuneți-mi câți invitați așteptați și unde are loc botezul."
+      ],
+      [
+        "Ce poate include pachetul de botez?",
+        "Putem combina DJ, MC, sonorizare și lumini. Discutăm separat artiștii live și efectele dorite pentru tort."
+      ],
+      [
+        "Putem rezerva doar DJ-ul dacă restaurantul are sonorizare?",
+        "Da, după ce verificăm cu restaurantul conexiunile disponibile și dacă sistemul acoperă ringul și mesele."
+      ],
+      [
+        "Cât durează muzica la un botez de zi?",
+        "Pornim de la ora primirii invitaților și ora de încheiere convenită cu sala. Durata aleasă se consemnează în ofertă."
+      ],
+      [
+        "Cum rezervăm data cumătriei?",
+        "Trimiteți data și intervalul orar pentru verificarea disponibilității. După ce stabilim pachetul, confirmăm rezervarea prin contract."
+      ],
+      [
+        "Cum cerem o ofertă pentru botez?",
+        "Completați formularul sau scrieți-mi pe WhatsApp cu data, localitatea, sala, numărul estimativ de invitați și momentele dorite."
+      ]
+    ]
+  },
+  "ctaTitle": "Cum vă imaginați botezul?",
+  "ctaText": "Spuneți-mi când vă reuniți și câte persoane așteptați, ca să pregătesc o ofertă pentru familia voastră.",
+  "detailsPlaceholder": "Sala, ora de început, piesa pentru tort sau artiștii preferați",
+  "gallery": [
+    {
+      "id": "dj-botez-grup-pe-ring",
+      "type": "image",
+      "title": "Împreună pe ringul de dans",
+      "alt": "Invitații ridică bastoane luminoase pentru fotografia de grup, sub proiecțiile roșii de pe ringul de dans.",
+      "image": "assets/gallery/botez/dj-botez-grup-pe-ring-768.webp",
+      "variants": {
+        "480": "assets/gallery/botez/dj-botez-grup-pe-ring-480.webp",
+        "768": "assets/gallery/botez/dj-botez-grup-pe-ring-768.webp",
+        "1280": "assets/gallery/botez/dj-botez-grup-pe-ring-1280.webp"
+      },
+      "url": "../assets/gallery/botez/dj-botez-grup-pe-ring-1920.webp",
+      "width": 768,
+      "height": 576
+    },
+    {
+      "id": "dj-botez-dj-la-pupitru",
+      "type": "image",
+      "title": "DJ la pupitru",
+      "alt": "DJ-ul zâmbește la pupitrul negru, între două coloane de lumini, cu căștile pe cap.",
+      "image": "assets/gallery/botez/dj-botez-dj-la-pupitru-768.webp",
+      "variants": {
+        "480": "assets/gallery/botez/dj-botez-dj-la-pupitru-480.webp",
+        "768": "assets/gallery/botez/dj-botez-dj-la-pupitru-768.webp",
+        "1280": "assets/gallery/botez/dj-botez-dj-la-pupitru-1280.webp"
+      },
+      "url": "../assets/gallery/botez/dj-botez-dj-la-pupitru-1920.webp",
+      "width": 768,
+      "height": 511
+    },
+    {
+      "id": "dj-botez-sonorizare-si-lumini",
+      "type": "image",
+      "title": "Sonorizare și lumini pentru botez",
+      "alt": "Două boxe și reflectoare pe structuri iluminate în albastru încadrează pupitrul DJ, în fața meselor cu aranjamente florale.",
+      "image": "assets/gallery/botez/dj-botez-sonorizare-si-lumini-768.webp",
+      "variants": {
+        "480": "assets/gallery/botez/dj-botez-sonorizare-si-lumini-480.webp",
+        "768": "assets/gallery/botez/dj-botez-sonorizare-si-lumini-768.webp",
+        "1280": "assets/gallery/botez/dj-botez-sonorizare-si-lumini-1280.webp"
+      },
+      "url": "../assets/gallery/botez/dj-botez-sonorizare-si-lumini-1920.webp",
+      "width": 768,
+      "height": 432
+    },
+    {
+      "id": "dj-botez-dans-in-lumina-albastra",
+      "type": "image",
+      "title": "Dans în lumină albastră",
+      "alt": "Invitații dansează ținându-se de mâini, iar în prim-plan se vede ecranul cu piesele mixate.",
+      "image": "assets/gallery/botez/dj-botez-dans-in-lumina-albastra-768.webp",
+      "variants": {
+        "480": "assets/gallery/botez/dj-botez-dans-in-lumina-albastra-480.webp",
+        "768": "assets/gallery/botez/dj-botez-dans-in-lumina-albastra-768.webp",
+        "1280": "assets/gallery/botez/dj-botez-dans-in-lumina-albastra-1280.webp"
+      },
+      "url": "../assets/gallery/botez/dj-botez-dans-in-lumina-albastra-1920.webp",
+      "width": 768,
+      "height": 576
+    },
+    {
+      "id": "dj-botez-pupitru-pe-terasa",
+      "type": "image",
+      "title": "Muzică pe terasă",
+      "alt": "DJ-ul mixează în aer liber, lângă o fereastră rotundă, cu terasa și dealurile în fundal.",
+      "image": "assets/gallery/botez/dj-botez-pupitru-pe-terasa-768.webp",
+      "variants": {
+        "480": "assets/gallery/botez/dj-botez-pupitru-pe-terasa-480.webp",
+        "768": "assets/gallery/botez/dj-botez-pupitru-pe-terasa-768.webp",
+        "1280": "assets/gallery/botez/dj-botez-pupitru-pe-terasa-1280.webp"
+      },
+      "url": "../assets/gallery/botez/dj-botez-pupitru-pe-terasa-1920.webp",
+      "width": 768,
+      "height": 432
+    },
+    {
+      "id": "dj-botez-ring-in-lumina-mov",
+      "type": "image",
+      "title": "Ringul de dans văzut de la pupitru",
+      "alt": "Lumini mov și albastre pe ringul de dans, văzute din spatele DJ-ului la botez.",
+      "image": "assets/gallery/botez/dj-botez-ring-in-lumina-mov-768.webp",
+      "variants": {
+        "480": "assets/gallery/botez/dj-botez-ring-in-lumina-mov-480.webp",
+        "768": "assets/gallery/botez/dj-botez-ring-in-lumina-mov-768.webp",
+        "1280": "assets/gallery/botez/dj-botez-ring-in-lumina-mov-1280.webp"
+      },
+      "url": "../assets/gallery/botez/dj-botez-ring-in-lumina-mov-1920.webp",
+      "width": 768,
+      "height": 432
+    },
+    {
+      "id": "dj-botez-dj-la-mixaj",
+      "type": "image",
+      "title": "În timpul mixajului",
+      "alt": "DJ-ul lucrează la laptop, lângă o boxă și un panou luminos.",
+      "image": "assets/gallery/botez/dj-botez-dj-la-mixaj-768.webp",
+      "variants": {
+        "480": "assets/gallery/botez/dj-botez-dj-la-mixaj-480.webp",
+        "768": "assets/gallery/botez/dj-botez-dj-la-mixaj-768.webp",
+        "1280": "assets/gallery/botez/dj-botez-dj-la-mixaj-1280.webp"
+      },
+      "url": "../assets/gallery/botez/dj-botez-dj-la-mixaj-1920.webp",
+      "width": 768,
+      "height": 511
+    },
+    {
+      "id": "dj-botez-consola-si-laptop",
+      "type": "image",
+      "title": "La microfon și la consolă",
+      "alt": "Un bărbat cântă la microfon lângă DJ-ul care mixează între două boxe, în lumina caldă a reflectoarelor.",
+      "image": "assets/gallery/botez/dj-botez-consola-si-laptop-768.webp",
+      "variants": {
+        "480": "assets/gallery/botez/dj-botez-consola-si-laptop-480.webp",
+        "768": "assets/gallery/botez/dj-botez-consola-si-laptop-768.webp",
+        "1280": "assets/gallery/botez/dj-botez-consola-si-laptop-1280.webp"
+      },
+      "url": "../assets/gallery/botez/dj-botez-consola-si-laptop-1920.webp",
+      "width": 768,
+      "height": 432
+    },
+    {
+      "id": "dj-botez-terasa-panoramica",
+      "type": "image",
+      "title": "Petrecere în aer liber",
+      "alt": "Cadru vertical cu pupitrul DJ, două boxe și terasa fotografiată panoramic sub cerul cu nori.",
+      "image": "assets/gallery/botez/dj-botez-terasa-panoramica-432.webp",
+      "variants": {
+        "270": "assets/gallery/botez/dj-botez-terasa-panoramica-270.webp",
+        "432": "assets/gallery/botez/dj-botez-terasa-panoramica-432.webp",
+        "720": "assets/gallery/botez/dj-botez-terasa-panoramica-720.webp"
+      },
+      "url": "../assets/gallery/botez/dj-botez-terasa-panoramica-1080.webp",
+      "width": 432,
+      "height": 768
+    },
+    {
+      "id": "dj-botez-dans-in-lumini-rosii",
+      "type": "video",
+      "title": "Dans în lumini roșii",
+      "alt": "Invitați pe ringul de dans, în lumina proiecțiilor roșii de pe tavan.",
+      "image": "assets/gallery/botez/dj-botez-dans-in-lumini-rosii-poster.webp",
+      "url": "../assets/gallery/botez/dj-botez-dans-in-lumini-rosii.mp4",
+      "duration": "0:08",
+      "width": 540,
+      "height": 960
+    },
+    {
+      "id": "dj-botez-mix-live-si-dans",
+      "type": "video",
+      "title": "De la mixaj la dans",
+      "alt": "DJ-ul și invitații agită bastoane luminoase pe ritmul muzicii.",
+      "image": "assets/gallery/botez/dj-botez-mix-live-si-dans-poster.webp",
+      "url": "../assets/gallery/botez/dj-botez-mix-live-si-dans.mp4",
+      "duration": "0:29",
+      "width": 768,
+      "height": 432
+    },
+    {
+      "id": "dj-botez-lumini-violet",
+      "type": "video",
+      "title": "Pupitrul DJ și luminile violet",
+      "alt": "Prezentarea pupitrului, a boxelor și a coloanelor de lumini violet.",
+      "image": "assets/gallery/botez/dj-botez-lumini-violet-poster.webp",
+      "url": "../assets/gallery/botez/dj-botez-lumini-violet.mp4",
+      "duration": "0:09",
+      "width": 540,
+      "height": 960
+    },
+    {
+      "id": "dj-botez-de-la-pupitru-pe-ring",
+      "type": "video",
+      "title": "De la pupitru pe ringul de dans",
+      "alt": "Vedere din spatele DJ-ului spre invitații de pe ring, sub candelabre.",
+      "image": "assets/gallery/botez/dj-botez-de-la-pupitru-pe-ring-poster.webp",
+      "url": "../assets/gallery/botez/dj-botez-de-la-pupitru-pe-ring.mp4",
+      "duration": "0:16",
+      "width": 540,
+      "height": 960
+    },
+    {
+      "id": "dj-botez-jocuri-de-lumini",
+      "type": "video",
+      "title": "Jocuri de lumini pe ring",
+      "alt": "Fascicule de lumină traversează ringul de dans printre invitați.",
+      "image": "assets/gallery/botez/dj-botez-jocuri-de-lumini-poster.webp",
+      "url": "../assets/gallery/botez/dj-botez-jocuri-de-lumini.mp4",
+      "duration": "0:18",
+      "width": 540,
+      "height": 960
+    }
+  ],
+  "hero": {
+    "image": "assets/evenimente/botez.webp",
+    "width": 960,
+    "height": 640,
+    "alt": "Părinți cu bebelușul la botez"
+  },
+  "contactAlign": "start"
+}

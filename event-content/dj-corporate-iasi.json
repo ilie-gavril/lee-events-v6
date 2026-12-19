@@ -1,0 +1,265 @@
+{
+  "published": false,
+  "title": "DJ Corporate Iași – Entertainment pentru companii | Lee Events",
+  "description": "DJ și MC pentru evenimente corporate în Iași. Muzică, sonorizare profesională, lumini și entertainment adaptate petrecerilor de companie.",
+  "eyebrow": "DJ & MC • Evenimente corporate",
+  "reviewType": "Corporate",
+  "serviceId": "serviciu-dj-corporate",
+  "formType": "Corporate",
+  "layout": "standard",
+  "heroActions": "gallery-services",
+  "navReviews": true,
+  "publishReviews": true,
+  "liveServiceId": "serviciu-muzica-live",
+  "faqLabels": {
+    "general": "Informații generale",
+    "servicii": "Servicii și echipamente",
+    "muzica-live": "Muzică live și colaborări",
+    "preturi": "Prețuri și rezervări"
+  },
+  "navProgram": "Programul evenimentului",
+  "heading": "DJ & MC pentru evenimente corporate în Iași",
+  "heroAccent": "evenimente corporate în Iași",
+  "genres": [
+    "Lounge",
+    "Jazz",
+    "Soul",
+    "Funk",
+    "Disco",
+    "Pop",
+    "Dance",
+    "House",
+    "Retro",
+    "R&B"
+  ],
+  "tagline": "De la primul discurs la afterparty.",
+  "intro": "Lucrez cu echipe HR, agenții și organizatori pentru a integra muzica, prezentările și momentele artistice în agenda unei gale, a unei lansări sau a unei petreceri de firmă.",
+  "experienceSection": [
+    "DE CE LEE EVENTS?",
+    "Un program pregătit împreună cu echipa ta.",
+    "La o aniversare de companie, câteva secunde pot face diferența între un discurs întrerupt și o intrare pe scenă la timp."
+  ],
+  "benefits": [
+    [
+      "audio",
+      "Voci clare în sală",
+      "Verific sunetul pentru discursuri și redarea materialelor audio înainte de sosirea participanților."
+    ],
+    [
+      "music",
+      "Muzică în ton cu publicul",
+      "Țin cont de profilul companiei, invitații externi și atmosfera dorită, de la networking relaxat la o seară de club."
+    ],
+    [
+      "award",
+      "Coordonare și punctualitate",
+      "Stabilim ora montajului, probele și persoana care îmi dă semnalul pentru fiecare intervenție."
+    ]
+  ],
+  "serviceSection": [
+    "Servicii",
+    "Servicii pentru evenimente de companie",
+    "Configurăm partea tehnică și muzicală în funcție de spațiu, agenda prezentărilor și numărul participanților."
+  ],
+  "services": [
+    [
+      "dual-tone/dj-controller",
+      "DJ Open-Format",
+      "Pregătesc selecții pentru recepții și mixez live la petreceri de Crăciun, seri de team building și afterparty-uri."
+    ],
+    [
+      "dual-tone/vocal-microphone",
+      "MC și prezentări",
+      "Prezint invitații, anunț categoriile unei gale și coordonez trecerile dintre discursuri pe baza agendei agreate."
+    ],
+    [
+      "dual-tone/professional-speaker",
+      "Sonorizare profesională",
+      "Adaptez microfoanele și sistemul audio la spațiul de prezentare, zona de public și ringul de dans."
+    ],
+    [
+      "dual-tone/moving-head",
+      "Lumini pentru scenă și dans",
+      "Folosesc luminile pentru a marca intrările pe scenă și schimb atmosfera când începe petrecerea."
+    ],
+    [
+      "dual-tone/confetti",
+      "Efecte la momente-cheie",
+      "La o lansare de produs putem include confetti dacă pachetul, spațiul, cerințele tehnice și aprobările permit."
+    ],
+    [
+      "dual-tone/saxophone",
+      "Colaborări live",
+      "Coordonez intervențiile unui saxofonist, solist sau ale unei trupe cu prezentatorul și echipa de producție."
+    ]
+  ],
+  "timelineSection": [
+    "DESFĂȘURAREA EVENIMENTULUI",
+    "Cum poate arăta o gală cu afterparty",
+    "Un exemplu de program care îmbină recepția, prezentările, premierea echipei și dansul."
+  ],
+  "experience": "Pornim de la agenda organizatorului. Pentru fiecare intrare notăm ora orientativă, fișierul audio și semnalul de pornire, astfel încât să putem reacționa rapid dacă se decalează un discurs.",
+  "timeline": [
+    [
+      "Montaj și probe",
+      "În intervalul de acces stabilit cu locația, testez microfoanele, muzica și nivelurile de redare."
+    ],
+    [
+      "Recepție și networking",
+      "Muzica instrumentală la volum moderat le permite colegilor și partenerilor să discute."
+    ],
+    [
+      "Deschiderea serii",
+      "La semnalul organizatorului reduc muzica și invit pe scenă primul vorbitor."
+    ],
+    [
+      "Prezentări și lansări",
+      "Introduc fragmentele audio aprobate în momentele stabilite cu echipa de producție."
+    ],
+    [
+      "Ceremonia de premiere",
+      "Anunț categoriile convenite și folosesc intervenții muzicale scurte cât timp colegii urcă pe scenă."
+    ],
+    [
+      "Moment artistic",
+      "Un recital sau un set cu saxofon poate face trecerea de la partea oficială la petrecere."
+    ],
+    [
+      "Afterparty",
+      "Construiesc setul de dans după reacțiile echipei și urmăresc ora de încheiere agreată cu locația."
+    ]
+  ],
+  "timelineNote": "Pentru o recepție, o petrecere de Crăciun sau un team building putem alege doar etapele relevante și schimba ordinea lor.",
+  "musicSection": [
+    "DJ Open-Format",
+    "De la conversație la dans",
+    "Pentru networking aleg piese cu ritm constant și puține intervenții vocale. Pe ring combin hituri internaționale cu stilurile preferate de colegi."
+  ],
+  "galleryTitle": "Atmosfera la evenimente corporate",
+  "galleryLead": "Un moment de la o petrecere de companie în Iași.",
+  "faqTitle": "Întrebări frecvente despre DJ și MC pentru evenimente corporate",
+  "faqLead": "Informații pentru echipe HR și agenții despre program, cerințe tehnice, colaborări și buget.",
+  "faq": {
+    "general": [
+      [
+        "În ce orașe poți participa la evenimente corporate?",
+        "Pentru evenimente de companie mă deplasez în următoarele orașe: {cities}. Pentru alte localități verificăm deplasarea în funcție de locație și program."
+      ],
+      [
+        "Ce experiență ai ca DJ pentru petreceri de firmă?",
+        "Activez ca DJ din 2016, inclusiv la evenimente corporate. Înainte de eveniment discut cu organizatorul despre profilul participanților și momentele oficiale."
+      ],
+      [
+        "Cum folosești stilul Open-Format la o petrecere de Crăciun?",
+        "Pot porni de la funk și disco, apoi trec la pop, dance sau house în funcție de reacția colegilor."
+      ],
+      [
+        "Putem trimite preferințele echipei înainte de eveniment?",
+        "Da. Centralizați piesele propuse de colegi și eventualele restricții de repertoriu, inclusiv preferința pentru versiuni radio."
+      ],
+      [
+        "Cum alegi muzica pentru un public internațional?",
+        "Discutăm despre țările reprezentate și generațiile din echipă. Aleg refrene familiare publicului și ajustez selecția după reacția ringului."
+      ]
+    ],
+    "servicii": [
+      [
+        "Poți fi MC la o gală de premiere?",
+        "Da. Stabilim succesiunea categoriilor, pronunția numelor și cine anunță câștigătorii, împreună cu echipa de organizare."
+      ],
+      [
+        "Cum pregătești sonorizarea pentru prezentări?",
+        "Verificăm numărul vorbitorilor, intrările audio și configurația sălii. Programăm o probă cu fișierele folosite în prezentări."
+      ],
+      [
+        "Cum trecem de la lumini de prezentare la lumini dinamice?",
+        "Stabilim momentul în care se încheie discursurile și schimbăm iluminatul pentru a atrage atenția spre ring."
+      ],
+      [
+        "Putem folosi efecte speciale la lansarea unui produs?",
+        "Analizăm efectul dorit împreună cu producția și locația. Alegerea depinde de pachet, formatul lansării, condițiile tehnice și aprobări."
+      ],
+      [
+        "Ce se întâmplă dacă se prelungește o prezentare?",
+        "Urmăresc semnalele persoanei desemnate de organizator. Putem scurta tranzițiile muzicale sau reordona seturile în intervalul agreat."
+      ]
+    ],
+    "muzica-live": [
+      [
+        "Se potrivește un saxofonist la networking?",
+        "Da. Un set de saxofon pe un fundal lounge poate acompania recepția la un volum potrivit conversațiilor."
+      ],
+      [
+        "Poate un solist interpreta o piesă la aniversarea companiei?",
+        "Verificăm repertoriul și disponibilitatea solistului, apoi stabilim cu echipa momentul intrării și durata intervenției."
+      ],
+      [
+        "Cum lucrezi cu trupa contractată de agenție?",
+        "Comparăm cerințele tehnice, stabilim orele probelor și alegem muzica pentru pauzele dintre recitaluri."
+      ],
+      [
+        "Putem integra un artist în setul DJ de la afterparty?",
+        "Da, dacă artistul este disponibil și repertoriul permite. Alegem piesele împreună și pregătim semnalele de intrare și ieșire."
+      ],
+      [
+        "Cine coordonează momentele live din cadrul galei?",
+        "Stabilim un responsabil din echipa de organizare. Urmăresc indicațiile sale și sincronizez muzica cu prezentatorul și artiștii."
+      ]
+    ],
+    "preturi": [
+      [
+        "Cât costă un DJ pentru un eveniment corporate?",
+        "Bugetul depinde de dată, locație, durata agendei și cerințele tehnice. O recepție cu muzică ambientală și o gală cu afterparty au configurații diferite."
+      ],
+      [
+        "Putem primi un pachet adaptat pentru team building?",
+        "Da. Pornim de la spațiul de petrecere și numărul colegilor, apoi alegem serviciile DJ, MC, sunet și lumini potrivite."
+      ],
+      [
+        "Poate agenția contracta exclusiv serviciul DJ?",
+        "Da. Verific cu furnizorul tehnic al agenției ce echipamente și conexiuni sunt disponibile la pupitru."
+      ],
+      [
+        "Cum se stabilește durata programului corporate?",
+        "Delimităm intervalele pentru recepție, intervenții și dans. Indicăm separat orele de acces și probe pentru coordonarea cu locația."
+      ],
+      [
+        "Cum verificăm disponibilitatea pentru petrecerea de Crăciun?",
+        "Trimiteți data sau variantele de dată și intervalul orar. După verificarea disponibilității și acceptarea ofertei, rezervarea se confirmă prin contract."
+      ],
+      [
+        "Ce informații sunt utile pentru o ofertă corporate?",
+        "Prin formular sau WhatsApp, trimiteți locația, data, numărul participanților, agenda estimativă și lista echipamentelor disponibile."
+      ]
+    ]
+  },
+  "ctaTitle": "Ce pregătiți pentru echipă?",
+  "ctaText": "Trimiteți câteva repere din agenda evenimentului pentru o propunere adaptată companiei.",
+  "detailsPlaceholder": "Formatul evenimentului, intervalul de acces, prezentările și cerințele tehnice",
+  "gallery": [
+    {
+      "id": "palas-chopin",
+      "type": "video",
+      "title": "Petrecere corporate la Palas, sala Chopin",
+      "alt": "Secvență de la petrecerea de companie din sala Chopin",
+      "image": "assets/gallery/nunta/palas-chopin-corporate.webp",
+      "url": "../assets/gallery/nunta/palas-chopin-corporate.mp4",
+      "width": 360,
+      "height": 640,
+      "duration": "0:15"
+    }
+  ],
+  "hero": {
+    "image": "assets/evenimente/corporate.webp",
+    "width": 960,
+    "height": 640,
+    "alt": "Participanți ciocnind pahare la o recepție corporate"
+  },
+  "generalReviewIds": [
+    "review-04",
+    "review-01",
+    "review-02"
+  ],
+  "contactAlign": "start",
+  "galleryEmpty": "Pregătim noi imagini de la evenimente."
+}

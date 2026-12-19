@@ -1,0 +1,363 @@
+/* Structură comună pentru paginile de eveniment. */
+.event-page .header:not(.is-scrolled) .brand{display:flex}
+.event-page .header:not(.is-scrolled) .menu{margin-right:0}
+.event-page .header:not(.is-scrolled) .hamburger{order:0}
+.event-standard .header.is-scrolled .brand img{animation:none}
+@media(max-width:720px){
+  .event-standard .header .nav .hamburger{order:3}
+}
+.event-page .section{padding-block:clamp(54px,8vw,95px)}
+.event-page .section > .shell > .section-heading{text-align:start}
+.event-page .event-panel{background:var(--bg2);border-block:1px solid var(--border)}
+.event-page-hero{padding-block:clamp(100px,13vw,164px) clamp(50px,8vw,92px);border-bottom:1px solid var(--border)}
+.event-breadcrumb ol{display:flex;flex-wrap:wrap;gap:.65rem;list-style:none;padding:0;margin:0 0 2rem;color:var(--muted);font-size:.875rem}
+.event-breadcrumb li+li::before{content:"/";margin-right:.65rem}
+.event-page a:not(.btn,.header-offer):hover{color:var(--hover)}
+.event-hero-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(25px,6vw,80px)}
+.event-hero-grid h1{font-family:var(--font-heading);font-size:var(--size-display);line-height:1.08;letter-spacing:-.04em;margin:.2em 0;overflow-wrap:anywhere}
+.event-hero-grid .event-tagline{font-size:clamp(19px,2.1vw,28px);font-weight:600;color:var(--text);margin:.5em 0}
+.event-hero-grid p,.event-copy p,.event-timeline p,.event-faq p{color:var(--muted)}
+.event-hero-image{width:100%;height:auto;border-radius:12px;display:block}
+.event-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.event-actions .btn{min-height:44px}
+.event-copy{max-width:760px}
+.event-copy h2{margin-top:0}
+.event-page .service-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.event-page .service-grid > .service-card:nth-child(n){grid-column:auto}
+.event-timeline{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;list-style-position:inside;padding:0}
+.event-timeline li,.event-faq details{border:1px solid var(--border);border-radius:8px;background:var(--bg2);padding:16px 20px}
+.event-timeline li::marker{font-weight:700;color:var(--accent)}
+.event-timeline h3{display:inline;font-size:1.1rem}
+.event-timeline p{margin:8px 0 0}
+.event-genres{display:flex;flex-wrap:wrap;gap:9px;list-style:none;padding:0}
+.event-genres li{padding:5px 13px;border:1px solid var(--border);border-radius:20px}
+.event-faq{display:grid;gap:10px}
+.event-faq summary{cursor:pointer;font-family:var(--font-heading);font-weight:600;padding-block:5px}
+.event-faq p{margin:10px 0 0}
+.event-gallery-fallback:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px}
+.event-gallery-fallback img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:8px;margin-bottom:8px}
+.event-page .gallery-grid[hidden],.event-page .gallery-filters[hidden]{display:none}
+.event-page .gallery-grid[data-media="image"]{grid-template-columns:repeat(3,minmax(0,1fr))}
+.event-page .gallery-grid[data-media="image"] .gallery-tile{grid-column:span 2;aspect-ratio:3/2;grid-row:auto}
+.event-page .gallery-grid[data-media="image"] .gallery-tile img{object-fit:cover}
+@media(max-width:720px){
+  .event-hero-grid,.event-timeline,.event-page .gallery-grid[data-media="image"]{grid-template-columns:1fr}
+  .event-page .gallery-grid[data-media="image"] .gallery-tile{grid-column:auto}
+  .event-page .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:450px){.event-page .service-grid{grid-template-columns:1fr}}
+
+.event-hero-grid > div:only-child{grid-column:1/-1;max-width:850px}
+.event-hero-grid > div{min-width:0}
+.event-page .related{padding-block:36px}
+.related h2{font-size:1.3rem}
+@media(min-width:721px) and (max-width:980px){
+  .event-page .menu a{font-size:12px;padding-inline:5px;text-align:center}
+  .event-page .brand img{width:100px}
+}
+
+/* Structura standard se activează individual din JSON. */
+.event-standard .benefits {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+  margin-top:32px;
+}
+.event-standard .benefits article,
+.event-standard .contact-form {
+  padding:clamp(20px,2.4vw,32px);
+  border:1px solid var(--border);
+  border-radius:16px;
+  background:var(--bg2);
+}
+.event-standard .benefits .ui-icon{width:34px;height:34px;color:var(--accent)}
+.event-standard .benefits h3{margin:16px 0 8px;font-size:1.16rem}
+.event-standard .benefits p,
+.event-standard .event-timeline p,
+.event-standard .event-faq p{color:var(--muted);margin:6px 0 0}
+.event-standard #program{padding-block:clamp(36px,5vw,64px)}
+.event-standard #program > .shell > .event-copy{max-width:90ch}
+.event-standard .program-music{
+  margin-top:28px;
+  padding-top:24px;
+  border-top:1px solid var(--border);
+}
+.event-standard .program-music h3{margin:6px 0;font-size:clamp(1.3rem,2.2vw,1.7rem)}
+.event-standard .program-music p{margin:0 0 16px}
+.event-standard .program-music ul{margin:0;font-size:.92rem}
+/* Programul evenimentului */
+.event-standard .event-timeline{
+  --rail:clamp(32px,4vw,46px);
+  display:block;
+  margin:32px 0 24px;
+  list-style:none;
+  counter-reset:step;
+}
+.event-standard .event-timeline li{
+  position:relative;
+  counter-increment:step;
+  border:0;
+  background:none;
+  padding:0 0 22px calc(var(--rail) + clamp(16px,2vw,26px));
+}
+.event-standard .event-timeline li:last-child{padding-bottom:0}
+.event-standard .event-timeline li::before{
+  content:counter(step,decimal-leading-zero);
+  position:absolute;
+  top:0;
+  left:0;
+  color:var(--accent);
+  font:600 .9rem/24px var(--font-heading);
+  font-variant-numeric:tabular-nums;
+}
+.event-standard .event-timeline li:not(:last-child)::after{
+  content:"";
+  position:absolute;
+  left:var(--rail);
+  top:21px;
+  bottom:-3px;
+  border-left:1px solid var(--control-border);
+}
+.event-standard .event-timeline h3{display:block;margin:0;font-size:1.1rem;line-height:24px}
+.event-standard .event-timeline h3::before{
+  content:"";
+  position:absolute;
+  left:var(--rail);
+  top:12px;
+  transform:translate(-50%,-50%);
+  width:8px;
+  height:8px;
+  background:var(--accent);
+  border-radius:50%;
+}
+.event-standard .event-timeline p{max-width:80ch;margin-top:4px;font-size:.95rem;line-height:1.5}
+.event-standard .timeline-note{margin:0;color:var(--muted);font-size:.92rem}
+.event-standard :is(#servicii-eveniment,#intrebari-frecvente){padding-block:clamp(32px,4vw,54px)}
+.event-standard :is(#servicii-eveniment,#intrebari-frecvente) h2{
+  margin:8px 0 14px;
+  font-size:clamp(1.65rem,3vw,2.4rem);
+}
+.event-standard .service-grid{gap:12px}
+.event-standard .service-card{min-height:0;padding:20px 16px}
+.event-standard .service-icon{width:48px;height:48px;margin-bottom:10px}
+.event-standard .service-card h3{margin-bottom:6px;font-size:1.08rem;line-height:1.3}
+.event-standard .service-card p{margin:0;font-size:.925rem;line-height:1.5}
+@media(max-width:450px){
+  .event-standard .service-card{
+    display:grid;
+    grid-template-columns:38px minmax(0,1fr);
+    gap:6px 12px;
+    text-align:left;
+    padding:14px;
+  }
+  .event-standard .service-icon{width:38px;height:38px;margin:0}
+  .event-standard .service-card h3{margin:0}
+  .event-standard .service-card p{grid-column:1/-1}
+}
+.event-standard .faq-cities{gap:6px;margin:0 0 10px;font-size:.875rem}
+.event-standard .faq-cities li{display:inline-flex;align-items:center;gap:5px;white-space:nowrap;padding:3px 9px}
+.event-standard .faq-cities .ui-icon{width:15px;height:15px;color:var(--accent)}
+
+/* Până la trei recenzii rămân toate vizibile. Pentru restul se păstrează caruselul. */
+.event-standard :is(.review-spotlight-stage,.reviews-fallback):not(:has(> :nth-child(4))):not([hidden]) {
+  display:grid;
+  grid-auto-flow:row;
+  grid-template-rows:auto;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));
+  gap:16px;
+  align-items:stretch;
+  overflow:visible;
+}
+.event-standard :is(.review-spotlight-stage,.reviews-fallback):has(> :only-child){max-width:560px;margin-inline:auto}
+.event-standard .review-spotlight-stage:not(:has(> :nth-child(4))) .review-card {
+  display:flex;
+  flex-direction:column;
+  grid-row:auto;
+  min-width:0;
+}
+.event-standard :is(#intrebari-frecvente,#contact) .shell{max-width:800px}
+.event-standard .event-faq{max-width:none;gap:4px}
+.event-standard .event-faq details{padding:0 14px;background:var(--bg)}
+.event-standard .event-faq summary {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  min-height:44px;
+  padding:8px 0;
+  font-size:.95rem;
+  line-height:1.4;
+  list-style:none;
+}
+.event-standard .event-faq summary::-webkit-details-marker{display:none}
+.event-standard .event-faq summary::after{content:"+";color:var(--accent);font-size:1.25rem}
+.event-standard .event-faq details[open] summary::after{content:"−"}
+.event-standard .event-faq p{margin:0;padding-bottom:10px;font-size:.925rem}
+@media(prefers-reduced-motion:no-preference){
+  .event-standard .event-faq details[open] > div{animation:answer-in .18s ease-out}
+}
+@keyframes answer-in{from{opacity:0;transform:translateY(-3px)}}
+.event-standard .contact-form{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:24px}
+.event-standard .contact-form :is(label,input,textarea){min-width:0}
+.event-standard .contact-form .wide,
+.event-standard .contact-form label:first-child{grid-column:1/-1;width:100%}
+.event-standard .contact-form input[readonly]{color:var(--muted);cursor:default}
+.event-standard .contact-form small{text-align:center;color:var(--muted)}
+@media(max-width:720px){
+  .event-standard .benefits,.event-standard .contact-form{grid-template-columns:minmax(0,1fr)}
+  .event-standard .benefits h3{margin-top:10px}
+  .event-standard .event-timeline li{padding-left:48px}
+}
+
+.event-standard .event-faq [hidden]{display:none}
+.event-standard .event-faq .faq-tabs{width:100%;margin-bottom:10px}
+.event-standard .event-faq .faq-list{width:100%;margin-inline:0}
+.event-standard .event-faq details{margin-bottom:4px}
+.event-standard .event-faq .faq-tabs button{min-width:0}
+
+/* Galerie cu fotografii și clipuri locale */
+.event-page #gallery-grid{grid-auto-rows:auto}
+.event-page #gallery-grid[data-media="image"] .gallery-tile{
+  grid-column:auto;
+  width:100%;
+  aspect-ratio:3/2;
+}
+.event-page #gallery-grid[data-media="video"]{grid-template-columns:repeat(4,minmax(0,1fr))}
+.event-page #gallery-grid[data-media="video"] .gallery-tile{grid-row:auto;aspect-ratio:9/16;width:100%}
+.event-page #gallery-grid[data-media="video"] [data-layout="wide"]{grid-column:span 2;aspect-ratio:auto}
+.event-page .gallery-video.local-video{width:min(94vw,960px)}
+.event-page .local-video:has(video[poster]) .gallery-video-footer{display:none}
+.event-page .local-video video{display:block;width:100%;max-height:74dvh;background:var(--bg)}
+@media(min-width:721px){
+  .event-page #gallery-grid[data-media="image"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .event-page #gallery-grid[data-media="image"] .gallery-tile{aspect-ratio:16/9}
+}
+@media(min-width:981px){
+  .event-page #gallery-grid[data-media="image"]{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .event-page #gallery-grid[data-media="image"] .gallery-tile{aspect-ratio:3/2}
+}
+@media(max-width:720px){
+  .event-page #gallery-grid[data-media="video"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .event-page #gallery-grid[data-media="video"] [data-layout="wide"]{aspect-ratio:16/9}
+}
+
+/* Pagina de nunți */
+.event-standard .event-page-hero{
+  position:relative;
+  isolation:isolate;
+  display:grid;
+  align-items:center;
+  min-height:clamp(680px,92svh,940px);
+  padding-block:130px 82px;
+  text-align:center;
+  border:0;
+}
+.event-standard .event-hero-image,
+.event-standard .event-page-hero::before{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  border-radius:0;
+  pointer-events:none;
+}
+.event-standard .event-hero-image{
+  z-index:-2;
+  object-fit:cover;
+  object-position:53% 37%;
+  filter:grayscale(100%);
+}
+@media(min-width:981px){
+  .event-standard .event-hero-image{
+    max-width:clamp(1100px,140svh,1360px);
+    margin-inline:auto;
+    mask-image:linear-gradient(to right,transparent,#000 17%,#000 85%,transparent);
+  }
+}
+.event-standard .event-page-hero::before{
+  content:"";
+  z-index:-1;
+  background:
+    linear-gradient(180deg,var(--bg),color-mix(in srgb,var(--bg) 48%,transparent) 24%,
+      color-mix(in srgb,var(--bg) 76%,transparent) 65%,var(--bg));
+}
+.event-standard .event-breadcrumb ol{
+  position:absolute;
+  top:106px;
+  left:50%;
+  transform:translateX(-50%);
+  justify-content:center;
+  width:calc(100% - 32px);
+  font-size:.8rem;
+  gap:6px;
+}
+.event-standard .event-hero-grid{display:block}
+.event-standard .event-hero-grid h1{margin:18px auto;line-height:1.04;text-wrap:balance}
+.event-standard .event-hero-grid .title-accent{display:block}
+.event-standard .event-hero-grid .event-tagline{font-family:var(--font-heading)}
+.event-standard .event-tagline + p{
+  margin:12px auto 0;
+  max-width:700px;
+  color:var(--text);
+  font-size:var(--size-lead);
+  line-height:var(--leading-lead);
+  text-wrap:pretty;
+}
+.event-standard .event-hero-grid .event-actions{justify-content:center;margin-top:30px}
+.event-standard main > .section{
+  border-block:0;
+  border-top:1px solid var(--border);
+}
+.event-standard main > :is(#experienta,#program,#recenzii,#contact){background:var(--bg)}
+.event-standard main > :is(#servicii-eveniment,#galerie,#intrebari-frecvente,.related){
+  background:linear-gradient(180deg,var(--fire-surface),var(--bg2) 180px);
+}
+.event-standard #servicii-eveniment .service-card{background:var(--bg)}
+.event-standard main > .section > .shell > .eyebrow::before{
+  content:"";
+  display:inline-block;
+  vertical-align:middle;
+  width:26px;
+  height:2px;
+  background:currentColor;
+  margin-right:10px;
+}
+@media(max-width:720px){
+  .event-standard .event-hero-image{height:88%;mask-image:linear-gradient(#000 75%,transparent)}
+  .event-standard .event-page-hero{min-height:clamp(640px,95svh,820px);padding-block:148px 56px}
+  .event-standard .event-breadcrumb ol{top:94px;font-size:.75rem}
+  .event-standard .event-hero-grid h1{font-size:clamp(36px,9vw,54px)}
+  .event-standard .event-hero-grid .event-actions{flex-direction:column;align-items:center;margin-top:22px}
+  .event-standard .event-hero-grid .btn{width:min(100%,310px)}
+}
+
+/* SVG-urile păstrează spațiul rezervat în grila cardurilor. */
+.service-icon:has(.service-symbol){position:relative}
+.service-icon .service-symbol{
+  position:absolute;
+  inset:50% auto auto 50%;
+  translate:-50% -50%;
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .service-symbol{transition:transform .25s ease}
+  .service-card:hover .service-symbol{transform:scale(1.05)}
+}
+
+.event-standard .faq-lead{margin:0 0 20px;color:var(--muted)}
+.event-standard .faq-lead + .event-faq .faq-tabs button{gap:5px;padding-inline:8px;text-align:center}
+@media(max-width:980px){
+  .event-standard .faq-lead + .event-faq .faq-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:480px){
+  .event-standard .faq-lead + .event-faq .faq-tabs button{font-size:13px;border-radius:16px}
+  .event-standard .faq-lead + .event-faq .faq-tabs .ui-icon{display:none}
+}
+
+.event-page .gallery-empty{text-align:center;padding:2rem 1rem}
+.event-page #gallery-grid[data-media] .gallery-tile:only-child{
+  grid-column:1/-1;
+  justify-self:center;
+  max-width:640px;
+}
+.event-page #gallery-grid[data-media="video"] .gallery-tile:only-child{max-width:320px}
+.event-page #gallery-grid[data-media="video"] .gallery-tile[data-layout="wide"]:only-child{max-width:640px;aspect-ratio:16/9}

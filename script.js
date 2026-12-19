@@ -9,12 +9,19 @@ const $ = (selector, root = document) => root.querySelector(selector);
 const menu = $('#menu'), toggle = $('.hamburger');
 const navLinks = [...document.querySelectorAll('.menu a[href^="#"], .header-offer[href^="#"]')];
 toggle.addEventListener('click', () => { const open = menu.classList.toggle('open'); toggle.setAttribute('aria-expanded', String(open)); toggle.setAttribute('aria-label', open ? 'Închide meniul' : 'Deschide meniul'); });
-navLinks.forEach(link => link.addEventListener('click', () => {
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.classList.contains('open')) {
+    toggle.click();
+    toggle.focus();
+  }
+});
+[...menu.querySelectorAll('a'), $('.header-offer')].forEach(link => link.addEventListener('click', () => {
   menu.classList.remove('open');
   toggle.setAttribute('aria-expanded', 'false');
   toggle.setAttribute('aria-label', 'Deschide meniul');
 }));
 $('#year').textContent = new Date().getFullYear();
+const scriptUrl = document.currentScript.src;
 const content = window.LEE_CONTENT || { galleryItems: [], reviews: [] };
 function el(tag, cls, text) { const node = document.createElement(tag); if (cls) node.className = cls; if (text !== undefined) node.textContent = text; return node; }
 const reviewIconPaths = {
@@ -38,7 +45,7 @@ function reviewIcon(name) {
 
 function reviewPlatformLogo(platform) {
   const image = el('img', 'review-platform-logo');
-  image.src = `assets/reviews/${platform}.svg`;
+  image.src = new URL(`assets/reviews/${platform}.svg`, scriptUrl).href;
   image.alt = '';
   image.width = 22;
   image.height = 22;
@@ -80,7 +87,7 @@ function httpsLink(value) {
 
 function setupReviews(items, platforms) {
   const root = $('#recenzii');
-  if (!items.length) return;
+  if (!root || !items.length) return;
 
   const interactive = $('.reviews-interactive', root);
   const intro = $('.reviews-intro', root);
@@ -89,9 +96,14 @@ function setupReviews(items, platforms) {
   const externalLinks = $('.review-external-links', root);
   const spotlight = $('.review-spotlight', root);
   const stage = $('.review-spotlight-stage', root);
+  const priorityReviews = root.hasAttribute('data-review-priority');
   const controls = $('.review-spotlight-controls', root);
   const prev = $('[data-review-step="-1"]', controls);
   const next = $('[data-review-step="1"]', controls);
+  if (root.closest('.event-standard') && items.length <= 3) {
+    stage.removeAttribute('tabindex');
+    stage.setAttribute('aria-label', 'Recenzii');
+  }
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const validRating = value => Number.isFinite(value) && value > 0 && value <= 5;
   const platformNames = { google: 'Google', facebook: 'Facebook' };
@@ -182,13 +194,19 @@ function setupReviews(items, platforms) {
     const atStart = left <= 1;
     const atEnd = left >= maxScroll - 1;
     if (controls.hidden !== hidden) controls.hidden = hidden;
-    if (prev.disabled !== atStart) prev.disabled = atStart;
-    if (next.disabled !== atEnd) next.disabled = atEnd;
+    if (!priorityReviews && prev.disabled !== atStart) prev.disabled = atStart;
+    if (!priorityReviews && next.disabled !== atEnd) next.disabled = atEnd;
   }
 
   function move(direction) {
-    if (!stage.children[1]) return;
-    const step = stage.children[1].offsetLeft - stage.children[0].offsetLeft;
+    const column = stage.children[1];
+    if (!column) return;
+    if (priorityReviews) {
+      const end = stage.scrollWidth - stage.clientWidth;
+      if (direction > 0 && stage.scrollLeft >= end - 1) return stage.scrollTo({ left: 0 });
+      if (direction < 0 && stage.scrollLeft <= 1) return stage.scrollTo({ left: end });
+    }
+    const step = column.offsetLeft - stage.children[0].offsetLeft;
     stage.scrollBy({ left: direction * step, behavior: motion.matches ? 'instant' : 'smooth' });
   }
 
@@ -206,11 +224,19 @@ function setupReviews(items, platforms) {
   renderPlatforms();
   interactive.hidden = false;
   const ordered = items.map(item => ({ item, length: [...(item.review || '')].length }));
-  ordered.sort((first, second) => second.length - first.length);
+  if (priorityReviews) {
+    const ids = root.dataset.reviewIds.split(' ');
+    ordered.sort((a, b) => ids.indexOf(a.item.id) - ids.indexOf(b.item.id));
+  } else {
+    ordered.sort((first, second) => second.length - first.length);
+  }
   stage.replaceChildren(...ordered.map(({ item }) => buildReview(item)));
   updateControls();
   $('.reviews-fallback', root).hidden = true;
   new ResizeObserver(updateControls).observe(stage);
+  if (root.closest('.event-standard')) {
+    new MutationObserver(updateControls).observe(stage, { childList: true });
+  }
   observeReveal(intro);
   if (!proof.hidden) observeReveal(proof, 75);
   observeReveal(spotlight, 100);
@@ -230,6 +256,7 @@ function galleryInstagramUrl(value) {
 
 function setupGallery(config) {
   const root = $('#galerie');
+  if (!root) return;
   const grid = $('#gallery-grid', root);
   const empty = $('.gallery-empty', root);
   const filters = [...root.querySelectorAll('[data-gallery-filter]')];
@@ -248,8 +275,33 @@ function setupGallery(config) {
   const videoStatus = $('.gallery-video-status', video);
   const videoLink = $('.gallery-video-link', video);
   const videoLinkFallback = videoLink.href;
-  const items = config.flatMap(item => {
+  const assetPrefix = root.dataset.galleryAssetPrefix || '';
+  // Read page-specific media from the same links used without JavaScript.
+  const localMedia = new Map();
+  for (const link of root.querySelectorAll('.event-gallery-fallback [data-media-id]')) {
+    const img = $('img', link);
+    localMedia.set(link.dataset.mediaId, {
+      type: link.dataset.type, title: $('span', link).textContent, alt: img.alt,
+      src: link.href, thumbnail: img.src, srcset: img.srcset,
+      width: Number(img.getAttribute('width')), height: Number(img.getAttribute('height')),
+      duration: link.dataset.duration
+    });
+  }
+  const sources = localMedia.size
+    ? galleryIds.map(id => localMedia.get(id) || config.find(item => item.id === id)).filter(Boolean)
+    : config;
+  const items = sources.flatMap(item => {
+    if (assetPrefix) {
+      item = { ...item };
+      for (const key of ['src', 'thumbnail']) {
+        if (item[key]?.startsWith('assets/')) item[key] = assetPrefix + item[key];
+      }
+      if (item.srcset) item.srcset = item.srcset.replace(/(^|,\s*)assets\//g, '$1' + assetPrefix + 'assets/');
+    }
     if (item.type === 'image' && item.src) return [item];
+    if (item.type === 'video' && item.src && !item.instagramUrl) {
+      return [{ ...item, layout: item.width > item.height ? 'wide' : 'tall' }];
+    }
     const instagramUrl = item.type === 'video' && galleryInstagramUrl(item.instagramUrl);
     return instagramUrl && item.thumbnail ? [{ ...item, instagramUrl }] : [];
   });
@@ -306,6 +358,19 @@ function setupGallery(config) {
 
   function showVideo(item) {
     videoTitle.textContent = item.title || 'Clip Instagram';
+    if (!item.instagramUrl) {
+      const player = el('video');
+      player.controls = true;
+      player.playsInline = true;
+      player.poster = item.thumbnail;
+      player.setAttribute('aria-label', item.title);
+      player.src = item.src;
+      video.classList.add('local-video');
+      embed.replaceChildren(player);
+      video.showModal();
+      player.play().catch(() => { /* Native controls remain available. */ });
+      return;
+    }
     videoLink.href = item.instagramUrl;
     videoStatus.textContent = 'Se încarcă postarea Instagram…';
     const quote = el('blockquote', 'instagram-media');
@@ -372,7 +437,8 @@ function setupGallery(config) {
       const badge = el('span', 'gallery-instagram-badge');
       badge.setAttribute('aria-hidden', 'true');
       badge.append(instagramIcon.cloneNode(true));
-      tile.append(play, badge);
+      tile.append(play);
+      if (item.instagramUrl) tile.append(badge);
       if (item.duration) tile.append(el('span', 'gallery-duration', item.duration));
     } else {
       overlay.append(el('span', 'gallery-expand', '↗'));
@@ -409,12 +475,46 @@ function setupGallery(config) {
     filters.forEach(filter => filter.setAttribute('aria-pressed', String(filter === button)));
     renderGallery(button.dataset.galleryFilter);
   }));
-  renderGallery('image');
+  if (!items.length) return;
+  renderGallery(filters.find(button => button.getAttribute('aria-pressed') === 'true')?.dataset.galleryFilter || 'image');
+  grid.hidden = false;
+  if (new Set(items.map(item => item.type)).size > 1) filters[0]?.parentElement.removeAttribute('hidden');
+  const fallback = $('.event-gallery-fallback', root);
+  if (fallback) fallback.hidden = true;
+
+  const previewRows = Number(grid.dataset.previewRows);
+  if (previewRows > 0) {
+    const more = el('button', 'btn btn-ghost gallery-more', 'Arată mai mult');
+    more.type = 'button';
+    more.setAttribute('aria-controls', grid.id);
+    grid.after(more);
+    const preview = new ResizeObserver(() => {
+      const columns = getComputedStyle(grid).gridTemplateColumns.split(' ').length;
+      const limit = columns * previewRows;
+      [...grid.children].forEach((tile, index) => { tile.hidden = index >= limit; });
+      more.hidden = grid.childElementCount <= limit;
+    });
+    preview.observe(grid);
+    more.addEventListener('click', () => {
+      preview.disconnect();
+      const remaining = [...grid.querySelectorAll('[hidden].gallery-tile')];
+      remaining.forEach(tile => { tile.hidden = false; });
+      more.remove();
+      remaining[0]?.focus({ preventScroll: true });
+    });
+  }
 
   function clearVideo() {
     activePost = null;
     embedObserver?.disconnect();
     clearTimeout(embedTimeout);
+    const player = $('video', embed);
+    if (player) {
+      player.pause();
+      player.removeAttribute('src');
+      player.load();
+      video.classList.remove('local-video');
+    }
     embed.replaceChildren();
     videoLink.href = videoLinkFallback;
     videoStatus.textContent = '';
@@ -468,21 +568,26 @@ function setupGallery(config) {
   photo.addEventListener('close', () => { swipe = null; });
 
   video.addEventListener('close', () => {
-    if (!video.open && activePost) clearVideo();
+    if (!video.open && embed.childElementCount) clearVideo();
   });
 }
 
-setupGallery(content.galleryItems || []);
-setupReviews(content.reviews || [], content.reviewPlatforms || {});
+const galleryIds = $('#galerie')?.dataset.galleryIds?.split(' ');
+const galleryItems = (content.galleryItems || []).filter(item => !galleryIds || galleryIds.includes(item.id));
+setupGallery(galleryItems);
+const reviewIds = $('#recenzii')?.dataset.reviewIds?.split(' ');
+setupReviews((content.reviews || []).filter(item => !reviewIds || reviewIds.includes(item.id)), content.reviewPlatforms || {});
 
 function setupFaq() {
   const faq = $('#intrebari-frecvente');
-  const tablist = $('.faq-tabs', faq);
+  const tablist = faq && $('.faq-tabs', faq);
+  if (!tablist) return;
   const tabs = [...tablist.querySelectorAll('[role="tab"]')];
   const groups = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
   if (!tabs.length || groups.some(group => !group)) return;
   const questions = groups.map(group => [...group.querySelectorAll('details')]);
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const compact = faq.closest(".event-standard") !== null;
   let active = -1;
 
   tabs.forEach((tab, index) => {
@@ -519,7 +624,11 @@ function setupFaq() {
       groups[position].hidden = !selected;
       groups[position].classList.toggle('faq-changing', selected && active !== -1 && !motion.matches);
     });
-    questions[index].forEach((question, position) => { question.open = position === 0; });
+    if (compact) {
+      faq.querySelectorAll('details[open]').forEach(question => { question.open = false; });
+    } else {
+      questions[index].forEach((question, position) => { question.open = position === 0; });
+    }
     active = index;
   }
 
@@ -533,33 +642,48 @@ function setupFaq() {
       faq.classList.add('faq-entered');
       setTimeout(() => faq.classList.remove('faq-entered'), 240 + questions[active].length * 60);
     });
-    entry.observe($('.faq-intro', faq));
+    entry.observe($('.faq-intro', faq) || $('.section-heading', faq));
   }
 }
 
 setupFaq();
-const offerForm = $('#offer-form');
-const eventDate = offerForm.elements.namedItem('data');
-
-function setMinimumEventDate() {
-  const today = new Date();
-  const month = String(today.getMonth() + 1).padStart(2, '0');
-  const day = String(today.getDate()).padStart(2, '0');
-  eventDate.min = `${today.getFullYear()}-${month}-${day}`;
-}
-
-setMinimumEventDate();
-eventDate.addEventListener('focus', setMinimumEventDate);
-window.addEventListener('focus', setMinimumEventDate);
-offerForm.addEventListener('submit', event => {
-  event.preventDefault();
-  setMinimumEventDate();
-  if (!eventDate.reportValidity()) return;
-
-  const f = new FormData(offerForm);
-  const msg = `Bună! Aș dori o ofertă, Lee Events. \nNume: ${f.get('nume')}\nEveniment: ${f.get('tip')}\nData: ${f.get('data')}\nLocalitatea: ${f.get('localitate')}\nDetalii: ${f.get('detalii') || '-'}`;
-  window.open('https://wa.me/40747752366?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+const eventQuestions = document.querySelectorAll('.event-standard .event-faq details');
+eventQuestions.forEach(question => {
+  question.addEventListener('toggle', () => {
+    if (question.open) {
+      eventQuestions.forEach(other => { if (other !== question) other.open = false; });
+    }
+    $('summary', question).setAttribute('aria-expanded', String(question.open));
+  });
 });
+const offerForm = $('#offer-form');
+if (offerForm) {
+  const eventDate = offerForm.elements.namedItem('data');
+  if (!offerForm.elements.namedItem('tip').readOnly && !offerForm.querySelector(":checked") && new URLSearchParams(location.search).get('eveniment') === 'nunta') {
+    offerForm.elements.namedItem('tip').value = 'Nuntă';
+  }
+
+  function setMinimumEventDate() {
+    const today = new Date();
+    const month = String(today.getMonth() + 1).padStart(2, '0');
+    const day = String(today.getDate()).padStart(2, '0');
+    eventDate.min = `${today.getFullYear()}-${month}-${day}`;
+  }
+
+  setMinimumEventDate();
+  eventDate.addEventListener('focus', setMinimumEventDate);
+  window.addEventListener('focus', setMinimumEventDate);
+  offerForm.addEventListener('submit', event => {
+    event.preventDefault();
+    setMinimumEventDate();
+    if (!eventDate.reportValidity()) return;
+
+    const f = new FormData(offerForm);
+    const guests = f.has('invitati') ? `\nNumăr de invitați: ${f.get('invitati')}` : '';
+    const msg = `Bună! Aș dori o ofertă, Lee Events. \nNume: ${f.get('nume')}\nEveniment: ${f.get('tip')}\nData: ${f.get('data')}\nLocalitatea: ${f.get('localitate')}${guests}\nDetalii: ${f.get('detalii') || '-'}`;
+    window.open('https://wa.me/40747752366?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+  });
+}
 
 // Meniu fix și indicator activ sincronizat cu secțiunea vizibilă.
 const header = $('.header');
@@ -591,7 +715,7 @@ function updateHeader() {
 function updateNavigation() {
   updateHeader();
   const probe = (header.offsetHeight + window.innerHeight) / 2;
-  let current = sections[0]?.id;
+  let current;
   for (const section of sections) {
     if (section.getBoundingClientRect().top <= probe) current = section.id;
   }
@@ -647,7 +771,7 @@ window.addEventListener('keydown', event => {
 
 const sectionLinks = [
   ...navLinks,
-  ...document.querySelectorAll('.hero .scroll, .hero-buttons a[href^="#"], .event-type-card a[data-event-type], .faq-actions a[href="#contact"]')
+  ...document.querySelectorAll('.event-actions a[href^="#"], .hero .scroll, .hero-buttons a[href^="#"], .faq-actions a[href="#contact"]')
 ];
 sectionLinks.forEach(link => link.addEventListener('click', event => {
   if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
@@ -656,11 +780,12 @@ sectionLinks.forEach(link => link.addEventListener('click', event => {
   if (!section) return;
 
   event.preventDefault();
-  if (link.dataset.eventType) $('#offer-form').elements.namedItem('tip').value = link.dataset.eventType;
   const bounds = section.getBoundingClientRect();
   const sectionTop = window.scrollY + bounds.top - header.offsetHeight;
   const availableHeight = window.innerHeight - header.offsetHeight;
-  const centerOffset = hash === '#contact' ? (bounds.height - availableHeight) / 2 : 0;
+  const centerContact = hash === '#contact' && !section.querySelector('[data-scroll-align="start"]');
+  // Center short contact sections only. Tall forms must start below the fixed header.
+  const centerOffset = centerContact ? Math.min(0, (bounds.height - availableHeight) / 2) : 0;
 
   if (location.hash !== hash) history.pushState(null, '', hash);
   if (!section.hasAttribute('tabindex')) section.setAttribute('tabindex', '-1');

@@ -1,0 +1,561 @@
+{
+  "title": "DJ Petreceri Private Iași – Majorate și Aniversări | Lee Events",
+  "description": "DJ și MC pentru majorate, cununii civile, aniversări, banchete și petreceri private în Iași. Muzică mixată live, sonorizare, lumini și efecte speciale.",
+  "eyebrow": "DJ & MC • Petreceri private",
+  "serviceId": "serviciu-dj-petreceri-private",
+  "formType": "Petrecere privată",
+  "layout": "standard",
+  "heroActions": "gallery-services",
+  "navReviews": true,
+  "publishReviews": true,
+  "liveServiceId": "serviciu-muzica-live",
+  "faqLabels": {
+    "general": "Informații generale",
+    "servicii": "Servicii și echipamente",
+    "muzica-live": "Muzică și entertainment",
+    "preturi": "Prețuri și rezervări"
+  },
+  "navProgram": "Tipuri de evenimente",
+  "heading": "DJ & MC pentru evenimente și petreceri private în Iași",
+  "heroAccent": "petreceri private în Iași",
+  "genres": [
+    "Pop",
+    "Dance",
+    "House",
+    "Latino",
+    "Reggaeton",
+    "Hip-Hop",
+    "R&B",
+    "Trap",
+    "Disco",
+    "Retro",
+    "Rock",
+    "Balkan",
+    "Muzică românească",
+    "Muzică populară",
+    "Muzică de petrecere",
+    "Manele",
+    "Hituri anii '80 și '90",
+    "Hituri anii 2000",
+    "Hituri actuale"
+  ],
+  "tagline": "Ocazii diferite. Aceeași energie.",
+  "intro": "Majorate, cununii civile, aniversări, banchete și petreceri private. Muzică mixată live, sonorizare profesională, lumini dinamice și entertainment adaptat stilului tău.",
+  "serviceSection": [
+    "SERVICII",
+    "Mai mult decât muzică.",
+    "De la muzică și entertainment până la sonorizare profesională, lumini și efecte speciale. Servicii adaptate locației, tipului de eveniment și preferințelor tale."
+  ],
+  "services": [
+    [
+      "dual-tone/dj-controller",
+      "DJ Open-Format",
+      "Muzică mixată live, de la hituri actuale și muzică de club până la retro și muzică de petrecere. Selecții adaptate invitaților și energiei ringului de dans."
+    ],
+    [
+      "dual-tone/vocal-microphone",
+      "MC și coordonarea momentelor",
+      "Prezentarea momentelor importante, anunțuri și coordonarea programului, într-un stil natural, adaptat specificului fiecărei petreceri."
+    ],
+    [
+      "dual-tone/professional-speaker",
+      "Sonorizare profesională",
+      "Sisteme audio profesionale, adaptate dimensiunii locației și numărului de invitați, pentru un sunet clar, puternic și echilibrat."
+    ],
+    [
+      "dual-tone/moving-head",
+      "Lumini dinamice și efecte vizuale",
+      "Iluminare profesională, jocuri de lumini și efecte sincronizate cu muzica, pentru o atmosferă de club sau un ambient elegant, în funcție de eveniment."
+    ],
+    [
+      "dual-tone/confetti",
+      "Fum greu și efecte speciale",
+      "Jeturile de CO₂, confetti, fumul greu și artificiile de interior completează momentele importante și aduc un plus de spectacol petrecerii."
+    ],
+    [
+      "dual-tone/saxophone",
+      "Momente muzicale live",
+      "Programe artistice cu saxofoniști, soliști vocali, instrumentiști sau formații, integrate în seturile DJ și în desfășurarea evenimentului."
+    ]
+  ],
+  "musicSection": [
+    "DJ OPEN-FORMAT",
+    "Muzică pentru toate gusturile.",
+    "De la hiturile care au marcat generații până la cele mai noi piese, mixez live muzică din stiluri diferite, adaptată preferințelor tale și invitaților. Fie că îți dorești o atmosferă de club, o petrecere retro sau muzică românească, selecția muzicală se construiește în jurul evenimentului tău."
+  ],
+  "galleryPreviewRows": 2,
+  "galleryTitle": "Evenimente diferite. Atmosferă autentică.",
+  "galleryLead": "Descoperă atmosfera evenimentelor Lee Events prin imagini reale de la petreceri. Ringuri de dans, setup-uri DJ, lumini dinamice și momente artistice surprinse în timpul evenimentelor.",
+  "faqTitle": "Tot ce trebuie să știi înainte de petrecere.",
+  "faqLead": "Răspunsuri la cele mai frecvente întrebări despre serviciile DJ, muzică, echipamente, prețuri și rezervări pentru evenimente private.",
+  "faq": {
+    "general": [
+      [
+        "Pentru ce tipuri de evenimente oferă Lee Events servicii de DJ?",
+        "Lee Events oferă servicii de DJ și MC pentru majorate, cununii civile, aniversări, zile de naștere, banchete, petreceri de absolvire, petreceri tematice și alte evenimente private."
+      ],
+      [
+        "Oferi servicii de DJ pentru majorate în Iași?",
+        "Da. Muzica pentru majorate este adaptată preferințelor sărbătoritului și invitaților, cu mixuri live, hituri actuale, muzică de club, lumini dinamice și efecte speciale opționale."
+      ],
+      [
+        "Oferi servicii de DJ pentru cununii civile?",
+        "Da. Programul muzical poate include muzică ambientală pentru primirea invitaților, mixuri live pentru ringul de dans și momente artistice, în funcție de formatul petrecerii."
+      ],
+      [
+        "Oferi servicii de DJ pentru banchete și absolviri?",
+        "Da. Lee Events asigură servicii de DJ, sonorizare și lumini pentru banchete de liceu, petreceri de absolvire și evenimente studențești."
+      ],
+      [
+        "În ce orașe te deplasezi pentru petreceri private?",
+        "Lee Events oferă servicii în Iași, Pașcani, Târgu Frumos, Roman, Bacău, Botoșani, Vaslui și Suceava, cu posibilitatea deplasării și în alte localități, în funcție de locația evenimentului."
+      ],
+      [
+        "Poți asigura muzica pentru o petrecere în aer liber?",
+        "Da, în funcție de condițiile tehnice ale locației, accesul la alimentare electrică și posibilitatea protejării echipamentelor împotriva condițiilor meteorologice."
+      ]
+    ],
+    "servicii": [
+      [
+        "Ce includ serviciile de DJ pentru petreceri private?",
+        "În funcție de pachetul ales, serviciile pot include DJ și MC, sonorizare profesională, lumini dinamice, efecte speciale și momente muzicale live."
+      ],
+      [
+        "Vii cu echipament propriu de sunet și lumini?",
+        "Da. Lee Events dispune de echipamente profesionale de sonorizare și iluminare, configurate în funcție de dimensiunea locației și numărul invitaților."
+      ],
+      [
+        "Poți crea o atmosferă de club la un majorat?",
+        "Da. Prin mixuri live, muzică de club, lumini dinamice și efecte speciale, atmosfera poate fi adaptată unei petreceri inspirate de cluburi și festivaluri."
+      ],
+      [
+        "Pot beneficia doar de serviciile de DJ, fără sonorizare și lumini?",
+        "Da, dacă locația dispune de echipamente compatibile și adecvate evenimentului. Detaliile tehnice se stabilesc înainte de petrecere."
+      ],
+      [
+        "Ce efecte speciale sunt disponibile pentru petreceri?",
+        "Opțional, pot fi integrate jeturi de CO₂, confetti, fum greu și artificii de interior, în funcție de pachet, condițiile tehnice și aprobările necesare."
+      ],
+      [
+        "Serviciile includ și prezentarea momentelor importante?",
+        "Da, serviciile de MC pot include anunțuri, prezentarea invitaților speciali și coordonarea momentelor importante, într-un stil natural și adaptat evenimentului."
+      ]
+    ],
+    "muzica-live": [
+      [
+        "Ce genuri muzicale mixezi la petreceri private?",
+        "Mixez în stil Open-Format, abordând genuri precum Pop, Dance, House, Latino, Hip-Hop, Disco, Retro, Rock, muzică românească, populară, manele și muzică de petrecere."
+      ],
+      [
+        "Pot alege muzica pentru petrecerea mea?",
+        "Da. Înainte de eveniment stabilim împreună direcția muzicală, piesele preferate și genurile pe care dorești să le includem sau să le evităm."
+      ],
+      [
+        "Poți adapta muzica pentru invitați de vârste diferite?",
+        "Da. Selecția muzicală este adaptată în timp real, combinând hituri din generații diferite și stiluri potrivite preferințelor invitaților."
+      ],
+      [
+        "Invitații pot solicita melodii în timpul petrecerii?",
+        "Da. Cererile muzicale pot fi integrate în mix în funcție de atmosfera ringului de dans și preferințele stabilite înainte de eveniment."
+      ],
+      [
+        "Poți colabora cu un saxofonist, solist sau formație?",
+        "Da. Programele muzicale live pot fi integrate în desfășurarea petrecerii, alternând natural cu seturile DJ."
+      ],
+      [
+        "Poți pregăti muzica pentru o petrecere tematică?",
+        "Da. Selecția muzicală poate fi construită în jurul unei teme, precum anii ’80, ’90 sau 2000, disco, latino, retro ori muzică de club."
+      ]
+    ],
+    "preturi": [
+      [
+        "Cât costă un DJ pentru un majorat în Iași?",
+        "Prețul se stabilește în funcție de data evenimentului, locație, durata petrecerii, echipamentele necesare și serviciile suplimentare. Poți solicita o ofertă personalizată."
+      ],
+      [
+        "Cât costă serviciile unui DJ pentru o cununie civilă?",
+        "Tariful depinde de durata petrecerii, configurația tehnică, numărul invitaților și eventualele momente artistice sau efecte speciale incluse."
+      ],
+      [
+        "Cu cât timp înainte trebuie să rezerv un DJ?",
+        "Este recomandat să verifici disponibilitatea cât mai devreme, în special pentru evenimentele organizate în weekend sau în perioadele aglomerate."
+      ],
+      [
+        "Câte ore sunt incluse în serviciile de DJ?",
+        "Durata serviciilor se stabilește în funcție de tipul evenimentului și pachetul ales. Programul este menționat în oferta personalizată și în contract."
+      ],
+      [
+        "Se poate prelungi petrecerea peste programul stabilit?",
+        "Da, în funcție de disponibilitate, condițiile locației și termenii contractuali. Orele suplimentare se achită separat, conform ofertei."
+      ],
+      [
+        "Cum pot verifica disponibilitatea și solicita o ofertă?",
+        "Poți contacta Lee Events prin formularul de pe website, telefon sau WhatsApp, comunicând data, locația, tipul evenimentului și numărul estimativ de invitați."
+      ]
+    ]
+  },
+  "ctaTitle": "Ce sărbătorești?",
+  "ctaText": "Spune-mi cu cine petreci și ce muzică îți place. Îți pregătesc o ofertă pentru seara ta.",
+  "detailsPlaceholder": "Ocazia, tema serii, stilurile preferate și surprizele pregătite",
+  "gallery": [
+    {
+      "id": "foto-04",
+      "title": "DJ la un eveniment privat",
+      "alt": "DJ la pupitru, cu laptopul deschis și invitați pe ringul luminat în albastru",
+      "image": "assets/gallery/webp/foto-2-960.webp",
+      "small": "assets/gallery/webp/foto-2-480.webp",
+      "url": "../assets/gallery/webp/foto-2-large.webp",
+      "type": "image",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "id": "dj-botez-consola-si-laptop",
+      "type": "image",
+      "title": "La microfon și la consolă",
+      "alt": "Un bărbat cântă la microfon lângă DJ-ul care mixează între două boxe, în lumina caldă a reflectoarelor.",
+      "image": "assets/gallery/botez/dj-botez-consola-si-laptop-768.webp",
+      "variants": {
+        "480": "assets/gallery/botez/dj-botez-consola-si-laptop-480.webp",
+        "768": "assets/gallery/botez/dj-botez-consola-si-laptop-768.webp",
+        "1280": "assets/gallery/botez/dj-botez-consola-si-laptop-1280.webp"
+      },
+      "url": "../assets/gallery/botez/dj-botez-consola-si-laptop-1920.webp",
+      "width": 768,
+      "height": 432
+    },
+    {
+      "id": "foto-01",
+      "title": "Atmosferă pe ringul de dans",
+      "alt": "Invitați dansând în cerc, cu pupitrul DJ în prim-plan și lumini albastre și violet",
+      "image": "assets/gallery/webp/foto-9-960.webp",
+      "small": "assets/gallery/webp/foto-9-480.webp",
+      "url": "../assets/gallery/webp/foto-9-large.webp",
+      "type": "image",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "id": "dj-botez-dj-la-pupitru",
+      "type": "image",
+      "title": "DJ la pupitru",
+      "alt": "DJ-ul zâmbește la pupitrul negru, între două coloane de lumini, cu căștile pe cap.",
+      "image": "assets/gallery/botez/dj-botez-dj-la-pupitru-768.webp",
+      "variants": {
+        "480": "assets/gallery/botez/dj-botez-dj-la-pupitru-480.webp",
+        "768": "assets/gallery/botez/dj-botez-dj-la-pupitru-768.webp",
+        "1280": "assets/gallery/botez/dj-botez-dj-la-pupitru-1280.webp"
+      },
+      "url": "../assets/gallery/botez/dj-botez-dj-la-pupitru-1920.webp",
+      "width": 768,
+      "height": 511
+    },
+    {
+      "id": "nunta-sunrise2",
+      "type": "image",
+      "title": "Ringul de dans la Sunrise",
+      "alt": "Invitați pe ring sub fascicule galbene și lumini violet",
+      "image": "assets/gallery/nunta/nunta-sunrise2-960.webp",
+      "small": "assets/gallery/nunta/nunta-sunrise2-480.webp",
+      "url": "../assets/gallery/nunta/nunta-sunrise2-large.webp",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "id": "dj-botez-pupitru-pe-terasa",
+      "type": "image",
+      "title": "Muzică pe terasă",
+      "alt": "DJ-ul mixează în aer liber, lângă o fereastră rotundă, cu terasa și dealurile în fundal.",
+      "image": "assets/gallery/botez/dj-botez-pupitru-pe-terasa-768.webp",
+      "variants": {
+        "480": "assets/gallery/botez/dj-botez-pupitru-pe-terasa-480.webp",
+        "768": "assets/gallery/botez/dj-botez-pupitru-pe-terasa-768.webp",
+        "1280": "assets/gallery/botez/dj-botez-pupitru-pe-terasa-1280.webp"
+      },
+      "url": "../assets/gallery/botez/dj-botez-pupitru-pe-terasa-1920.webp",
+      "width": 768,
+      "height": 432
+    },
+    {
+      "id": "foto-05",
+      "title": "Baghete luminoase pe ring",
+      "alt": "Invitați care dansează cu baghete luminoase multicolore sub lumini roșii",
+      "image": "assets/gallery/webp/foto-1-960.webp",
+      "small": "assets/gallery/webp/foto-1-480.webp",
+      "url": "../assets/gallery/webp/foto-1-large.webp",
+      "type": "image",
+      "width": 960,
+      "height": 640
+    },
+    {
+      "id": "dj-botez-sonorizare-si-lumini",
+      "type": "image",
+      "title": "Sonorizare și lumini pentru botez",
+      "alt": "Două boxe și reflectoare pe structuri iluminate în albastru încadrează pupitrul DJ, în fața meselor cu aranjamente florale.",
+      "image": "assets/gallery/botez/dj-botez-sonorizare-si-lumini-768.webp",
+      "variants": {
+        "480": "assets/gallery/botez/dj-botez-sonorizare-si-lumini-480.webp",
+        "768": "assets/gallery/botez/dj-botez-sonorizare-si-lumini-768.webp",
+        "1280": "assets/gallery/botez/dj-botez-sonorizare-si-lumini-1280.webp"
+      },
+      "url": "../assets/gallery/botez/dj-botez-sonorizare-si-lumini-1920.webp",
+      "width": 768,
+      "height": 432
+    },
+    {
+      "id": "nunta-international",
+      "type": "image",
+      "title": "Nuntă la International",
+      "alt": "Vedere panoramică de la pupitru spre ringul de dans iluminat în albastru",
+      "image": "assets/gallery/nunta/nunta-international-960.webp",
+      "small": "assets/gallery/nunta/nunta-international-480.webp",
+      "url": "../assets/gallery/nunta/nunta-international-large.webp",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "id": "foto-09",
+      "title": "DJ LEE la pupitru",
+      "alt": "DJ LEE mixează la pupitru, încadrat de dâre de lumină roșie",
+      "image": "assets/gallery/webp/foto-8-960.webp",
+      "small": "assets/gallery/webp/foto-8-480.webp",
+      "url": "../assets/gallery/webp/foto-8-large.webp",
+      "type": "image",
+      "width": 960,
+      "height": 640
+    },
+    {
+      "id": "dj-botez-dans-in-lumina-albastra",
+      "type": "image",
+      "title": "Dans în lumină albastră",
+      "alt": "Invitații dansează ținându-se de mâini, iar în prim-plan se vede ecranul cu piesele mixate.",
+      "image": "assets/gallery/botez/dj-botez-dans-in-lumina-albastra-768.webp",
+      "variants": {
+        "480": "assets/gallery/botez/dj-botez-dans-in-lumina-albastra-480.webp",
+        "768": "assets/gallery/botez/dj-botez-dans-in-lumina-albastra-768.webp",
+        "1280": "assets/gallery/botez/dj-botez-dans-in-lumina-albastra-1280.webp"
+      },
+      "url": "../assets/gallery/botez/dj-botez-dans-in-lumina-albastra-1920.webp",
+      "width": 768,
+      "height": 576
+    },
+    {
+      "id": "setup-glaris",
+      "type": "image",
+      "title": "Pregătiri la Glaris",
+      "alt": "Consola DJ și sala pregătită pentru invitați la Glaris",
+      "image": "assets/gallery/nunta/setup-glaris-960.webp",
+      "small": "assets/gallery/nunta/setup-glaris-480.webp",
+      "url": "../assets/gallery/nunta/setup-glaris-large.webp",
+      "width": 960,
+      "height": 639
+    },
+    {
+      "id": "nunta-nafsika",
+      "type": "image",
+      "title": "Nuntă la Nafsika",
+      "alt": "Invitați dansând împreună la Nafsika",
+      "image": "assets/gallery/nunta/nunta-nafsika-960.webp",
+      "small": "assets/gallery/nunta/nunta-nafsika-480.webp",
+      "url": "../assets/gallery/nunta/nunta-nafsika-large.webp",
+      "width": 960,
+      "height": 640
+    },
+    {
+      "id": "dj-botez-dj-la-mixaj",
+      "type": "image",
+      "title": "În timpul mixajului",
+      "alt": "DJ-ul lucrează la laptop, lângă o boxă și un panou luminos.",
+      "image": "assets/gallery/botez/dj-botez-dj-la-mixaj-768.webp",
+      "variants": {
+        "480": "assets/gallery/botez/dj-botez-dj-la-mixaj-480.webp",
+        "768": "assets/gallery/botez/dj-botez-dj-la-mixaj-768.webp",
+        "1280": "assets/gallery/botez/dj-botez-dj-la-mixaj-1280.webp"
+      },
+      "url": "../assets/gallery/botez/dj-botez-dj-la-mixaj-1920.webp",
+      "width": 768,
+      "height": 511
+    },
+    {
+      "id": "nunta-sunrise",
+      "type": "image",
+      "title": "Nuntă la Sunrise",
+      "alt": "Perspectivă panoramică a ringului sub lumini roșii și violet",
+      "image": "assets/gallery/nunta/nunta-sunrise-960.webp",
+      "small": "assets/gallery/nunta/nunta-sunrise-480.webp",
+      "url": "../assets/gallery/nunta/nunta-sunrise-large.webp",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "id": "foto-03",
+      "title": "Lumini pentru petreceri",
+      "alt": "Pupitru DJ sub o traversă cu reflectoare, cu fascicule galbene și lumini roz",
+      "image": "assets/gallery/webp/foto-3-960.webp",
+      "small": "assets/gallery/webp/foto-3-480.webp",
+      "url": "../assets/gallery/webp/foto-3-large.webp",
+      "type": "image",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "id": "dj-botez-grup-pe-ring",
+      "type": "image",
+      "title": "Împreună pe ringul de dans",
+      "alt": "Invitații ridică bastoane luminoase pentru fotografia de grup, sub proiecțiile roșii de pe ringul de dans.",
+      "image": "assets/gallery/botez/dj-botez-grup-pe-ring-768.webp",
+      "variants": {
+        "480": "assets/gallery/botez/dj-botez-grup-pe-ring-480.webp",
+        "768": "assets/gallery/botez/dj-botez-grup-pe-ring-768.webp",
+        "1280": "assets/gallery/botez/dj-botez-grup-pe-ring-1280.webp"
+      },
+      "url": "../assets/gallery/botez/dj-botez-grup-pe-ring-1920.webp",
+      "width": 768,
+      "height": 576
+    },
+    {
+      "id": "nunta-sunrise-3",
+      "type": "image",
+      "title": "La pupitru la Sunrise",
+      "alt": "DJ LEE la consolă sub fascicule de lumină",
+      "image": "assets/gallery/nunta/nunta-sunrise-3-960.webp",
+      "small": "assets/gallery/nunta/nunta-sunrise-3-480.webp",
+      "url": "../assets/gallery/nunta/nunta-sunrise-3-large.webp",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "id": "foto-06",
+      "title": "Momente pe ring la nuntă",
+      "alt": "O mireasă dansează alături de o fetiță, înconjurată de invitați",
+      "image": "assets/gallery/webp/foto-5-960.webp",
+      "small": "assets/gallery/webp/foto-5-480.webp",
+      "url": "../assets/gallery/webp/foto-5-large.webp",
+      "type": "image",
+      "width": 960,
+      "height": 640
+    },
+    {
+      "id": "dj-botez-terasa-panoramica",
+      "type": "image",
+      "title": "Petrecere în aer liber",
+      "alt": "Cadru vertical cu pupitrul DJ, două boxe și terasa fotografiată panoramic sub cerul cu nori.",
+      "image": "assets/gallery/botez/dj-botez-terasa-panoramica-432.webp",
+      "variants": {
+        "270": "assets/gallery/botez/dj-botez-terasa-panoramica-270.webp",
+        "432": "assets/gallery/botez/dj-botez-terasa-panoramica-432.webp",
+        "720": "assets/gallery/botez/dj-botez-terasa-panoramica-720.webp"
+      },
+      "url": "../assets/gallery/botez/dj-botez-terasa-panoramica-1080.webp",
+      "width": 432,
+      "height": 768
+    },
+    {
+      "id": "foto-07",
+      "title": "Ring de dans plin",
+      "alt": "Ring plin de invitați care dansează sub lumini albastre și verzi",
+      "image": "assets/gallery/webp/foto-6-960.webp",
+      "small": "assets/gallery/webp/foto-6-480.webp",
+      "url": "../assets/gallery/webp/foto-6-large.webp",
+      "type": "image",
+      "width": 960,
+      "height": 1280
+    },
+    {
+      "id": "nunta-chalete",
+      "type": "image",
+      "title": "Nuntă la Chalete",
+      "alt": "Pupitru DJ și ring de dans sub ghirlande luminoase",
+      "image": "assets/gallery/nunta/nunta-chalete-960.webp",
+      "small": "assets/gallery/nunta/nunta-chalete-480.webp",
+      "url": "../assets/gallery/nunta/nunta-chalete-large.webp",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "id": "dj-botez-ring-in-lumina-mov",
+      "type": "image",
+      "title": "Ringul de dans văzut de la pupitru",
+      "alt": "Lumini mov și albastre pe ringul de dans, văzute din spatele DJ-ului la botez.",
+      "image": "assets/gallery/botez/dj-botez-ring-in-lumina-mov-768.webp",
+      "variants": {
+        "480": "assets/gallery/botez/dj-botez-ring-in-lumina-mov-480.webp",
+        "768": "assets/gallery/botez/dj-botez-ring-in-lumina-mov-768.webp",
+        "1280": "assets/gallery/botez/dj-botez-ring-in-lumina-mov-1280.webp"
+      },
+      "url": "../assets/gallery/botez/dj-botez-ring-in-lumina-mov-1920.webp",
+      "width": 768,
+      "height": 432
+    }
+  ],
+  "hero": {
+    "image": "assets/gallery/nunta/revelion-nafsika-960.webp",
+    "width": 960,
+    "height": 720,
+    "alt": "Pupitrul DJ și luminile pregătite pentru petrecerea de Revelion",
+    "small": "assets/gallery/nunta/revelion-nafsika-480.webp",
+    "sizes": "100vw"
+  },
+  "contactAlign": "start",
+  "socialTitle": "Lee Events — DJ & MC pentru petreceri private",
+  "socialDescription": "Muzică, sonorizare profesională, lumini și entertainment pentru majorate, cununii civile, aniversări și banchete.",
+  "socialImage": {
+    "image": "assets/og-cover.jpg",
+    "width": 1200,
+    "height": 630,
+    "alt": "Lee Events — Fiecare moment are ritmul său. DJ, MC, sonorizare profesională și lumini pentru evenimente."
+  },
+  "language": "ro-RO",
+  "breadcrumb": "Evenimente și petreceri private",
+  "serviceNote": "Serviciile, momentele artistice și efectele speciale se stabilesc în funcție de pachet, locație, condițiile tehnice și aprobările necesare.",
+  "serviceDescription": "DJ și MC pentru majorate, cununii civile, aniversări, banchete și petreceri private în Iași. Muzică mixată live, sonorizare, lumini și efecte speciale.",
+  "eventSection": [
+    "TIPURI DE EVENIMENTE",
+    "Orice ocazie merită o petrecere.",
+    "Servicii de DJ și MC pentru evenimente și petreceri private în Iași și împrejurimi. Muzică, entertainment, sonorizare și lumini adaptate fiecărui tip de eveniment."
+  ],
+  "eventNote": "Fiecare eveniment este diferit. Serviciile și configurația tehnică se stabilesc în funcție de locație, numărul invitaților și preferințele muzicale.",
+  "musicNote": "Tu alegi direcția muzicală. Stabilim împreună piesele preferate, genurile dorite și muzica pe care vrei să o evităm, iar eu adaptez mixurile în timp real, în funcție de atmosfera petrecerii.",
+  "faqEyebrow": "ÎNTREBĂRI FRECVENTE",
+  "areaSection": [
+    "ACOPERIRE LOCALĂ",
+    "Zone deservite",
+    "Oferim servicii de DJ și MC pentru petreceri private în Iași și în orașele din regiune. Detaliile deplasării le stabilim împreună, în funcție de locația evenimentului."
+  ],
+  "reviewPriority": [
+    "review-01",
+    "review-08"
+  ],
+  "eventTypes": [
+    [
+      "dual-tone/confetti",
+      "Majorate",
+      "Atmosferă de club, mixuri live, hituri actuale, lumini dinamice și efecte speciale. Muzică pentru majorate, adaptată preferințelor sărbătoritului și invitaților."
+    ],
+    [
+      "dual-tone/rings",
+      "Cununii civile",
+      "Muzică ambientală pentru primirea invitaților, momente artistice live și mixuri personalizate pentru petrecerea de după cununia civilă."
+    ],
+    [
+      "dual-tone/cake",
+      "Petreceri aniversare",
+      "DJ pentru zile de naștere și aniversări, cu muzică din generații diferite, momente personalizate și entertainment adaptat invitaților."
+    ],
+    [
+      "dual-tone/graduation",
+      "Banchete și absolviri",
+      "Muzică actuală, mixuri energice și atmosferă de festival sau club pentru banchete, petreceri de absolvire și final de an școlar sau universitar."
+    ],
+    [
+      "dual-tone/guests",
+      "Petreceri private",
+      "De la întâlniri restrânse până la petreceri cu numeroși invitați, muzica, sonorizarea și luminile sunt adaptate locației și conceptului evenimentului."
+    ],
+    [
+      "dual-tone/disco",
+      "Petreceri tematice și speciale",
+      "Petreceri retro, disco, latino, house, seri tematice, reuniuni și petreceri surpriză, cu selecții muzicale construite în jurul conceptului ales."
+    ]
+  ]
+}

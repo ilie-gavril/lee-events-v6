@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="service-symbol" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" fill="none" stroke="var(--text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 23 32 10l28 13-28 13ZM15 29v15q17 13 34 0V29"/>
+  <path stroke="var(--accent)" d="M32 23l24 7v14m-3 6 3-6 3 6"/>
+</svg>
