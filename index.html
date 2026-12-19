@@ -1,55 +1,58 @@
 <!doctype html>
-<html lang="ro">
+<html lang="ro-RO">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <script>
-        if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
-            const previousRestoration = history.scrollRestoration;
-            history.scrollRestoration = 'manual';
-            if (location.hash) {
-                const url = new URL(location.href);
-                url.hash = '';
-                history.replaceState(history.state, '', url);
-            }
-            window.addEventListener('pageshow', () => {
-                window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
-                setTimeout(() => { history.scrollRestoration = previousRestoration; }, 0);
-            }, { once: true });
-        }
-    </script>
-    <meta name="theme-color" content="#090909">
-    <meta name="description"
-        content="DJ și MC pentru nunți, botezuri, petreceri private și corporate în Iași. Sonorizare și lumini adaptate evenimentului, cu deplasare în funcție de locație.">
-    <title>DJ și MC pentru Nunți și Botezuri în Iași | Lee Events</title>
-    <link rel="canonical" href="https://lee-events.ro/">
-    <link rel="describedby" href="https://lee-events.ro/llms.txt">
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="ro_RO">
-    <meta property="og:site_name" content="Lee Events">
-    <meta property="og:title" content="Lee Events — DJ &amp; MC pentru evenimente">
-    <meta property="og:description"
-        content="Muzică, sonorizare profesională, lumini și momente live. Nunți, botezuri și evenimente corporate.">
-    <meta property="og:url" content="https://lee-events.ro/">
-    <meta property="og:image" content="https://lee-events.ro/assets/og-cover.jpg">
-    <meta property="og:image:secure_url" content="https://lee-events.ro/assets/og-cover.jpg">
-    <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt"
-        content="Lee Events — Fiecare moment are ritmul său. DJ, MC, sonorizare profesională și lumini pentru evenimente.">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Lee Events — DJ &amp; MC pentru evenimente">
-    <meta name="twitter:description"
-        content="Muzică, sonorizare profesională, lumini și momente live. Nunți, botezuri și evenimente corporate.">
-    <meta name="twitter:image" content="https://lee-events.ro/assets/og-cover.jpg">
-    <meta name="twitter:image:alt" content="Lee Events — Fiecare moment are ritmul său.">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preload" as="image" href="assets/ambient-bg.webp" fetchpriority="high">
-    <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin fetchpriority="low">
-    <link rel="preload" href="assets/fonts/space-grotesk-latin-ext.woff2" as="font" type="font/woff2" crossorigin fetchpriority="low">
-    <script type="application/ld+json">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    if (performance.getEntriesByType('navigation')[0]?.type === 'reload') {
+      const previousRestoration = history.scrollRestoration;
+      history.scrollRestoration = 'manual';
+      if (location.hash) {
+        const url = new URL(location.href);
+        url.hash = '';
+        history.replaceState(history.state, '', url);
+      }
+      window.addEventListener('pageshow', () => {
+        window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+        setTimeout(() => { history.scrollRestoration = previousRestoration; }, 0);
+      }, { once: true });
+    }
+  </script>
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#090909">
+  <meta name="description"
+    content="DJ și MC pentru nunți, botezuri, petreceri private și corporate în Iași. Sonorizare și lumini adaptate evenimentului, cu deplasare în funcție de locație.">
+  <title>DJ și MC pentru Nunți și Botezuri în Iași | Lee Events</title>
+  <link rel="canonical" href="https://lee-events.ro/">
+  <link rel="describedby" href="https://lee-events.ro/llms.txt">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ro_RO">
+  <meta property="og:site_name" content="Lee Events">
+  <meta property="og:title" content="Lee Events — DJ &amp; MC pentru evenimente">
+  <meta property="og:description"
+    content="Muzică, sonorizare profesională, lumini și momente live. Nunți, botezuri și evenimente corporate.">
+  <meta property="og:url" content="https://lee-events.ro/">
+  <meta property="og:image" content="https://lee-events.ro/assets/og-cover.jpg">
+  <meta property="og:image:secure_url" content="https://lee-events.ro/assets/og-cover.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt"
+    content="Lee Events — Fiecare moment are ritmul său. DJ, MC, sonorizare profesională și lumini pentru evenimente.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lee Events — DJ &amp; MC pentru evenimente">
+  <meta name="twitter:description"
+    content="Muzică, sonorizare profesională, lumini și momente live. Nunți, botezuri și evenimente corporate.">
+  <meta name="twitter:image" content="https://lee-events.ro/assets/og-cover.jpg">
+  <meta name="twitter:image:alt" content="Lee Events — Fiecare moment are ritmul său.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" as="image" href="assets/ambient-bg.webp" fetchpriority="high">
+  <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin
+    fetchpriority="low">
+  <link rel="preload" href="assets/fonts/space-grotesk-latin-ext.woff2" as="font" type="font/woff2" crossorigin
+    fetchpriority="low">
+  <script type="application/ld+json">
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -178,10 +181,10 @@
                 },
                 {
                   "@type": "Question",
-                  "name": "Ce experiență are DJ Lee la nunți, botezuri și petreceri private?",
+                  "name": "Ce experiență are DJ LEE la nunți, botezuri și petreceri private?",
                   "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "DJ Lee activează din 2016 în domeniul evenimentelor private, ca DJ Open-Format și MC. Pentru nunți, botezuri și petreceri private, adaptează selecția muzicală la invitați și coordonează momentele importante ale programului."
+                    "text": "DJ LEE activează din 2016 în domeniul evenimentelor private, ca DJ Open-Format și MC. Pentru nunți, botezuri și petreceri private, adaptează selecția muzicală la invitați și coordonează momentele importante ale programului."
                   }
                 },
                 {
@@ -349,7 +352,7 @@
               "@id": "https://lee-events.ro/#portret-dj-lee",
               "contentUrl": "https://lee-events.ro/assets/dj-lee-portret.webp",
               "url": "https://lee-events.ro/assets/dj-lee-portret.webp",
-              "caption": "DJ Lee, portret cu controller DJ",
+              "caption": "DJ LEE, portret cu controller DJ",
               "width": 900,
               "height": 1348
             },
@@ -358,7 +361,7 @@
               "@id": "https://lee-events.ro/#dj-lee-la-pupitru",
               "contentUrl": "https://lee-events.ro/assets/gallery/webp/foto-8-large.webp",
               "url": "https://lee-events.ro/assets/gallery/webp/foto-8-large.webp",
-              "caption": "DJ Lee mixează la pupitru, încadrat de dâre de lumină roșie",
+              "caption": "DJ LEE mixează la pupitru, încadrat de dâre de lumină roșie",
               "width": 1920,
               "height": 1280
             },
@@ -445,9 +448,10 @@
             {
               "@type": "Service",
               "@id": "https://lee-events.ro/#serviciu-dj-nunti",
+              "url": "https://lee-events.ro/dj-nunta-iasi/",
               "name": "DJ pentru nunți",
               "serviceType": "Servicii DJ open-format pentru nunți",
-              "description": "Fum greu, jeturi de CO₂, confetti și artificii de interior, în funcție de pachet și de condițiile locației.",
+              "description": "Muzică pentru primirea invitaților, dansul mirilor și petrecere, adaptată preferințelor cuplului.",
               "provider": {
                 "@id": "https://lee-events.ro/#lee-events"
               },
@@ -463,6 +467,7 @@
             {
               "@type": "Service",
               "@id": "https://lee-events.ro/#serviciu-dj-botezuri",
+              "url": "https://lee-events.ro/dj-botez-iasi/",
               "name": "DJ pentru botezuri",
               "serviceType": "Servicii DJ pentru botezuri și cumătrii",
               "description": "Selecție muzicală pentru invitați de toate vârstele, adaptată momentelor de socializare și dans.",
@@ -481,6 +486,7 @@
             {
               "@type": "Service",
               "@id": "https://lee-events.ro/#serviciu-dj-corporate",
+              "url": "https://lee-events.ro/#corporate",
               "name": "DJ pentru evenimente corporate",
               "serviceType": "Servicii DJ pentru evenimente corporate",
               "description": "Selecție muzicală adaptată conceptului petrecerilor de companie, galelor și evenimentelor de networking.",
@@ -499,6 +505,7 @@
             {
               "@type": "Service",
               "@id": "https://lee-events.ro/#serviciu-dj-petreceri-private",
+              "url": "https://lee-events.ro/dj-evenimente-iasi/",
               "name": "DJ pentru petreceri private și aniversări",
               "serviceType": "Servicii DJ pentru petreceri private și aniversări",
               "description": "Mixaj open-format adaptat preferințelor invitaților, de la muzică ambientală la piesele pentru ringul de dans.",
@@ -607,847 +614,891 @@
           ]
         }
     </script>
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <script defer src="content.js"></script>
-    <script defer src="script.js"></script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script defer src="content.js"></script>
+  <script defer src="script.js"></script>
 </head>
 
 <body>
-    <a class="skip" href="#main">Sari la conținut</a>
-    <header class="header" id="top">
-        <div class="shell nav"><a class="brand" href="#acasa" aria-label="Lee Events - Acasă">
-                <picture class="wordmark-picture">
-                    <source type="image/webp" sizes="(max-width: 720px) 112px, 132px"
-                        srcset="assets/responsive/lee-events-wordmark-160.webp 160w,
+  <a class="skip" href="#main">Sari la conținut</a>
+  <!-- shared:header:start -->
+  <header class="header" id="top">
+    <div class="shell nav"><a class="brand" href="#acasa" aria-label="Lee Events - Acasă">
+        <picture class="wordmark-picture">
+          <source type="image/webp" sizes="(max-width: 720px) 112px, 132px" srcset="assets/responsive/lee-events-wordmark-160.webp 160w,
                                 assets/responsive/lee-events-wordmark-264.webp 264w,
                                 assets/responsive/lee-events-wordmark-336.webp 336w,
                                 assets/responsive/lee-events-wordmark-480.webp 480w"><img
-                        src="assets/lee-events-wordmark.png" alt="" width="1774" height="887">
-                </picture>
-            </a><button class="hamburger" aria-label="Deschide meniul" aria-controls="menu"
-                aria-expanded="false"><span></span><span></span><span></span></button>
-            <nav class="menu" id="menu" aria-label="Navigare"><a href="#acasa">Acasă</a><a href="#despre">Despre</a><a
-                    href="#servicii">Servicii</a><a href="#evenimente">Evenimente</a><a href="#galerie">Galerie</a><a
-                    href="#recenzii">Recenzii</a></nav>
-            <a class="header-offer" href="#contact">CERE O OFERTĂ</a>
-        </div>
-    </header>
-    <main id="main">
-        <section class="hero" id="acasa">
-            <div class="hero-shade"></div>
-            <div class="shell hero-inner">
-                <picture class="wordmark-picture">
-                    <source type="image/webp" sizes="(max-width: 676px) 230px, (max-width: 1235px) 34vw, 420px"
-                        srcset="assets/responsive/lee-events-wordmark-160.webp 160w,
+            src="assets/lee-events-wordmark.png" alt="" width="1774" height="887">
+        </picture>
+      </a><button class="hamburger" aria-label="Deschide meniul" aria-controls="menu"
+        aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="menu" id="menu" aria-label="Navigare"><a href="#acasa">Acasă</a><a href="#despre">Despre</a><a
+          href="#servicii">Servicii</a><a href="#evenimente">Evenimente</a><a href="#galerie">Galerie</a><a
+          href="#recenzii">Recenzii</a></nav>
+      <a class="header-offer" href="#contact">Cere o ofertă</a>
+    </div>
+  </header>
+  <!-- shared:header:end -->
+  <main id="main">
+    <section class="hero" id="acasa">
+      <div class="hero-shade"></div>
+      <div class="shell hero-inner">
+        <picture class="wordmark-picture">
+          <source type="image/webp" sizes="(max-width: 676px) 230px, (max-width: 1235px) 34vw, 420px" srcset="assets/responsive/lee-events-wordmark-160.webp 160w,
                                 assets/responsive/lee-events-wordmark-264.webp 264w,
                                 assets/responsive/lee-events-wordmark-480.webp 480w,
                                 assets/responsive/lee-events-wordmark-640.webp 640w,
                                 assets/responsive/lee-events-wordmark-840.webp 840w,
                                 assets/responsive/lee-events-wordmark-1260.webp 1260w,
                                 assets/lee-events-wordmark.webp 1774w"><img class="hero-wordmark"
-                        src="assets/lee-events-wordmark.png" alt="Lee Events" width="1774" height="887"
-                        fetchpriority="high">
-                </picture>
-                <h1 class="kicker">DJ &amp; MC PENTRU EVENIMENTE ÎN IAȘI</h1>
-                <p class="hero-slogan">Transformăm evenimentele în <span class="title-accent">experiențe
-                        memorabile.</span></p>
-                <p class="hero-desc">Muzică adaptată oamenilor, energie pe ringul de dans și atenție la fiecare detaliu.
-                    Evenimentul tău merită atmosfera potrivită.</p>
-                <div class="hero-buttons"><a class="btn btn-light" href="#contact">Solicită o ofertă <svg
-                            class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
-                            <rect x="3" y="4" width="18" height="16" rx="2" />
-                            <circle cx="9" cy="10" r="2" />
-                            <path d="M5.5 17c.5-2.3 2-3.5 3.5-3.5s3 1.2 3.5 3.5M15 10h4M15 14h4" />
-                        </svg></a><a class="btn btn-ghost" href="#galerie">Vezi atmosfera <svg class="ui-icon"
-                            viewBox="0 0 24 24" aria-hidden="true">
-                            <rect x="3" y="3" width="18" height="18" rx="2" />.
-                            <circle cx="8.5" cy="8.5" r="1.5" />
-                            <path d="m21 16-5-5L5 21" />
-                        </svg></a></div>
-                <div class="social"><a href="https://www.facebook.com/lee.events.ro" target="_blank"
-                        rel="noopener noreferrer" aria-label="Facebook">f</a>
-                    <a href="https://www.instagram.com/lee.events.ro/" target="_blank" rel="noopener noreferrer"
-                        aria-label="Instagram"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
-                            <rect x="3" y="3" width="18" height="18" rx="5" />
-                            <circle cx="12" cy="12" r="4" />
-                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
-                        </svg></a>
-                    <a href="https://wa.me/40747752366" target="_blank" rel="noopener noreferrer"
-                        aria-label="WhatsApp"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.2-4.4a8.5 8.5 0 1 1 15.8-4.4Z" />
-                            <path
-                                d="M9.2 7.5c-.8 0-1.5.8-1.5 1.7 0 2.8 3.7 6.5 6.5 6.5.9 0 1.7-.7 1.7-1.5l-2.5-1.3-1 1a7.1 7.1 0 0 1-3-3l1-1-1.2-2.4Z"
-                                fill="currentColor" stroke="none" />
-                        </svg></a>
-                </div><a class="scroll" href="#despre">DESCOPERĂ MAI MULT <span>↓</span></a>
-            </div>
-        </section>
-        <section class="section about" id="despre">
-            <div class="shell about-grid about-grid-portrait">
-                <div class="about-photo"><img src="assets/dj-lee-portret.webp"
-                        srcset="assets/responsive/dj-lee-portret-360.webp 360w,
+            src="assets/lee-events-wordmark.png" alt="Lee Events" width="1774" height="887" fetchpriority="high">
+        </picture>
+        <h1 class="kicker">DJ &amp; MC PENTRU EVENIMENTE ÎN IAȘI</h1>
+        <p class="hero-slogan">Transformăm evenimentele în <span class="title-accent">experiențe
+            memorabile.</span></p>
+        <p class="hero-desc">Muzică adaptată oamenilor, energie pe ringul de dans și atenție la fiecare detaliu.
+          Evenimentul tău merită atmosfera potrivită.</p>
+        <div class="hero-buttons"><a class="btn btn-light" href="#contact">Solicită o ofertă <svg class="ui-icon"
+              viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="16" rx="2" />
+              <circle cx="9" cy="10" r="2" />
+              <path d="M5.5 17c.5-2.3 2-3.5 3.5-3.5s3 1.2 3.5 3.5M15 10h4M15 14h4" />
+            </svg></a><a class="btn btn-ghost" href="#galerie">Vezi atmosfera <svg class="ui-icon" viewBox="0 0 24 24"
+              aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="2" />.
+              <circle cx="8.5" cy="8.5" r="1.5" />
+              <path d="m21 16-5-5L5 21" />
+            </svg></a></div>
+        <div class="social"><a href="https://www.facebook.com/lee.events.ro" target="_blank" rel="noopener noreferrer"
+            aria-label="Facebook">f</a>
+          <a href="https://www.instagram.com/lee.events.ro/" target="_blank" rel="noopener noreferrer"
+            aria-label="Instagram"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg></a>
+          <a href="https://wa.me/40747752366" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><svg
+              class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.2-4.4a8.5 8.5 0 1 1 15.8-4.4Z" />
+              <path
+                d="M9.2 7.5c-.8 0-1.5.8-1.5 1.7 0 2.8 3.7 6.5 6.5 6.5.9 0 1.7-.7 1.7-1.5l-2.5-1.3-1 1a7.1 7.1 0 0 1-3-3l1-1-1.2-2.4Z"
+                fill="currentColor" stroke="none" />
+            </svg></a>
+        </div><a class="scroll" href="#despre">DESCOPERĂ MAI MULT <span>↓</span></a>
+      </div>
+    </section>
+    <section class="section about" id="despre">
+      <div class="shell about-grid about-grid-portrait">
+        <div class="about-photo"><img src="assets/dj-lee-portret.webp" srcset="assets/responsive/dj-lee-portret-360.webp 360w,
                                 assets/responsive/dj-lee-portret-480.webp 480w,
                                 assets/responsive/dj-lee-portret-640.webp 640w,
                                 assets/responsive/dj-lee-portret-720.webp 720w,
-                                assets/dj-lee-portret.webp 900w"
-                        sizes="(max-width: 720px) calc(100vw - 34px), (max-width: 980px) 450px,
+                                assets/dj-lee-portret.webp 900w" sizes="(max-width: 720px) calc(100vw - 34px), (max-width: 980px) 450px,
                                (max-width: 1208px) max(360px, calc(38.54vw - 22px)), 440px"
-                        alt="DJ Lee, portret cu controller DJ"
-                        draggable="false" loading="lazy" decoding="async" width="900" height="1348"></div>
-                <div class="about-copy"><span class="eyebrow">DESPRE LEE EVENTS</span>
-                    <h2>Nu e doar despre muzică.<br>E despre <span class="title-accent">atmosferă.</span></h2>
-                    <p>Sunt DJ Lee și activez din 2016 în domeniul evenimentelor private, ca DJ Open-Format și MC. Am
-                        trecut prin numeroase petreceri, am cunoscut publicuri diferite și am
-                        învățat că fiecare eveniment are propriul ritm.</p>
-                    <p>Pentru mine, muzica nu înseamnă doar să aleg următoarea piesă. Înseamnă să observ reacțiile
-                        invitaților, să le înțeleg preferințele și să construiesc atmosfera pas cu pas. Uneori e nevoie
-                        de eleganță, alteori de energie, iar cele mai reușite momente apar atunci când totul se leagă
-                        natural.
-                    </p>
-                    <p>Asta îmi propun prin Lee Events: să aduc muzica, experiența și echipamentele potrivite într-un
-                        singur loc, astfel încât voi să vă bucurați de eveniment, iar eu să mă ocup de atmosferă.</p>
-                    <div class="about-meta"><span>Nunți • Botezuri • Petreceri private & corporate</span></div>
-                </div>
+            alt="DJ LEE, portret cu controller DJ" draggable="false" loading="lazy" decoding="async" width="900"
+            height="1348"></div>
+        <div class="about-copy"><span class="eyebrow">DESPRE LEE EVENTS</span>
+          <h2>Nu e doar despre muzică.<br>E despre <span class="title-accent">atmosferă.</span></h2>
+          <p>Sunt DJ LEE și activez din 2016 în domeniul evenimentelor private, ca DJ Open-Format și MC. Am
+            trecut prin numeroase petreceri, am cunoscut publicuri diferite și am
+            învățat că fiecare eveniment are propriul ritm.</p>
+          <p>Pentru mine, muzica nu înseamnă doar să aleg următoarea piesă. Înseamnă să observ reacțiile
+            invitaților, să le înțeleg preferințele și să construiesc atmosfera pas cu pas. Uneori e nevoie
+            de eleganță, alteori de energie, iar cele mai reușite momente apar atunci când totul se leagă
+            natural.
+          </p>
+          <p>Asta îmi propun prin Lee Events: să aduc muzica, experiența și echipamentele potrivite într-un
+            singur loc, astfel încât voi să vă bucurați de eveniment, iar eu să mă ocup de atmosferă.</p>
+          <div class="about-meta"><span>Nunți • Botezuri • Corporate • Evenimente private</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="section services" id="servicii" aria-labelledby="services-title">
+      <div class="shell">
+        <div class="section-title">
+          <span class="eyebrow">SERVICII DJ &amp; MC ÎN IAȘI</span>
+          <h2 class="section-heading" id="services-title">Tot ce trebuie pentru o <span class="title-accent">petrecere reușită.</span></h2>
+          <p>Muzică, entertainment, sonorizare profesională și lumini pentru nunți, botezuri, evenimente corporate și petreceri private.</p>
+        </div>
+        <div class="service-groups">
+          <article class="service-group">
+            <div>
+              <h3>Muzică &amp; Entertainment</h3>
+              <p>Atmosfera evenimentului tău.</p>
             </div>
-        </section>
-        <section class="section services" id="servicii">
-            <div class="shell">
-                <div class="section-title"><span class="eyebrow">SERVICII</span>
-                    <h2 class="section-heading">Tot ce trebuie pentru o <span class="title-accent">petrecere
-                            reușită.</span></h2>
-                    <p>Servicii de DJ și MC pentru nunți, botezuri și evenimente private, adaptate locației și
-                        programului petrecerii.</p>
-                </div>
-                <div class="service-grid">
-                    <article class="service-card">
-                        <div class="service-icon"><img src="assets/services/headphones.svg" width="72" height="72"
-                                alt="" decoding="async"></div>
-                        <h3>DJ Open-Format</h3>
-                        <p>Selecție muzicală open-format pentru nunți, botezuri și petreceri private, adaptată în timp
-                            real invitaților și momentelor importante.
-                        </p>
-                        <p>Discutăm preferințele muzicale și piesele pentru momentele speciale, de la primirea
-                            invitaților până la finalul petrecerii.</p>
-                    </article>
-                    <article class="service-card">
-                        <div class="service-icon"><img src="assets/services/microphone.svg" width="72" height="72"
-                                alt="" decoding="async"></div>
-                        <h3>MC pentru evenimente</h3>
-                        <p>Serviciul de MC pentru nunți și alte evenimente acoperă prezentarea momentelor importante,
-                            anunțurile și interacțiunea cu invitații.</p>
-                        <p>Comunicare discretă, fără intervenții forțate, pentru un eveniment care curge firesc.</p>
-                    </article>
-                    <article class="service-card">
-                        <div class="service-icon"><img src="assets/services/music-note.svg" width="72" height="72"
-                                alt="" decoding="async"></div>
-                        <h3>Momente muzicale live</h3>
-                        <p>Energia muzicii mixate întâlnește autenticitatea interpretărilor live. Colaborăm cu
-                            soliști vocali și instrumentiști pentru a integra în programul artistic momente speciale,
-                            adaptate preferințelor tale și atmosferei evenimentului.</p>
-                    </article>
-                    <article class="service-card">
-                        <div class="service-icon"><img src="assets/services/speaker.svg" width="72" height="72" alt=""
-                                decoding="async"></div>
-                        <h3>Sonorizare profesională</h3>
-                        <p>Sisteme audio profesionale, adaptate fiecărui eveniment pentru o experiență muzicală de
-                            calitate superioară.</p>
-                        <p>Sunet curat, profund și dinamic, care îți permite să simți muzica, nu doar să o auzi.</p>
-                    </article>
-                    <article class="service-card">
-                        <div class="service-icon"><img src="assets/services/moving-head.svg" width="72" height="72"
-                                alt="" decoding="async"></div>
-                        <h3>Lumini & efecte speciale</h3>
-                        <p>Lumina urmează ritmul muzicii, transformând ringul de dans într-un spectacol de culoare,
-                            mișcare și energie.</p>
-                        <p>Fum greu, jeturi de CO₂, confetti și artificii de interior pentru a accentua cele mai
-                            spectaculoase momente ale petrecerii.</p>
-                    </article>
-                </div>
-                <p class="service-area">Lee Events oferă servicii de DJ și MC pentru evenimente private, cu activitate
-                    în Iași și posibilitatea deplasării în alte localități, în funcție de locația evenimentului.</p>
+            <div class="service-item">
+              <img src="assets/services/headphones.svg" width="56" height="56" alt="" loading="lazy" decoding="async">
+              <div>
+                <h4>DJ Open-Format</h4>
+                <p>Muzică mixată live, adaptată preferințelor tale, invitaților și momentelor evenimentului.</p>
+              </div>
             </div>
-        </section>
-        <section class="section event-types" id="evenimente" aria-labelledby="event-types-title">
-            <div class="shell">
-                <div class="event-types-intro">
-                    <span class="eyebrow">TIPURI DE EVENIMENTE</span>
-                    <h2 class="section-heading" id="event-types-title">Fiecare eveniment are
-                        <span class="event-types-title-line title-accent">propriul ritm.</span>
-                    </h2>
-                </div>
-                <div class="event-types-grid">
-                    <article class="event-type-card">
-                        <div class="event-type-cover">
-                            <img src="assets/evenimente/nunta.webp" alt="Miri dansând la petrecerea de nuntă"
-                                width="960" height="640" loading="lazy" decoding="async">
-                            <h3>Nuntă</h3>
-                        </div>
-                        <div class="event-type-body">
-                            <p>De la emoția primului dans până la energia ultimelor melodii, fiecare moment are propria
-                                coloană sonoră. Construim împreună direcția muzicală a serii, iar eu mă ocup de
-                                atmosferă, de coordonarea momentelor importante și de menținerea energiei pe ringul de
-                                dans.</p>
-                            <a href="#contact" data-event-type="Nuntă">Cere o ofertă pentru nuntă <span
-                                    aria-hidden="true">→</span></a>
-                        </div>
-                    </article>
-                    <article class="event-type-card">
-                        <div class="event-type-cover">
-                            <img src="assets/evenimente/botez.webp"
-                                alt="Părinți ținând bebelușul în brațe la petrecerea de botez" width="960" height="640"
-                                loading="lazy" decoding="async">
-                            <h3>Botez</h3>
-                        </div>
-                        <div class="event-type-body">
-                            <p>O zi dedicată familiei, bucuriei și momentelor petrecute alături de cei dragi. Muzica
-                                îmbină armonios momentele de socializare cu cele de dans, adaptându-se invitaților de
-                                toate vârstele, pentru a crea o atmosferă relaxată, dinamică și plină de voie bună.</p>
-                            <a href="#contact" data-event-type="Botez">Cere o ofertă pentru botez <span
-                                    aria-hidden="true">→</span></a>
-                        </div>
-                    </article>
-                    <article class="event-type-card">
-                        <div class="event-type-cover">
-                            <img src="assets/evenimente/corporate.webp"
-                                alt="DJ la pupitru în timpul unei recepții corporate" width="960" height="640"
-                                loading="lazy" decoding="async">
-                            <h3>Corporate</h3>
-                        </div>
-                        <div class="event-type-body">
-                            <p>Fie că vorbim despre o petrecere de companie, o gală sau un eveniment de networking,
-                                muzica completează identitatea și conceptul evenimentului. Selecția muzicală urmărește
-                                dinamica publicului, de la un ambient elegant și discret până la o atmosferă vibrantă de
-                                petrecere.</p>
-                            <a href="#contact" data-event-type="Corporate">Cere o ofertă corporate <span
-                                    aria-hidden="true">→</span></a>
-                        </div>
-                    </article>
-                </div>
+            <div class="service-item">
+              <img src="assets/services/microphone.svg" width="56" height="56" alt="" loading="lazy" decoding="async">
+              <div>
+                <h4>MC pentru evenimente</h4>
+                <p>Prezentarea momentelor importante și coordonarea programului, într-un stil natural.</p>
+              </div>
             </div>
-        </section>
-        <section class="section gallery" id="galerie" aria-labelledby="gallery-title">
-            <div class="shell">
-                <div class="gallery-intro">
-                    <span class="eyebrow">GALERIE</span>
-                    <h2 class="section-heading" id="gallery-title">Atmosfera, <span class="title-accent">în
-                            imagini.</span></h2>
-                    <p>Momente reale. Emoții autentice. Descoperă atmosfera evenimentelor, dincolo de cuvinte.</p>
-                    <div class="gallery-filters" role="group" aria-label="Filtrează galeria">
-                        <button type="button" data-gallery-filter="image" aria-pressed="true"
-                            aria-controls="gallery-grid">Fotografii</button>
-                        <button type="button" data-gallery-filter="video" aria-pressed="false"
-                            aria-controls="gallery-grid">Video</button>
-                    </div>
-                </div>
-                <div class="gallery-panel">
-                    <div class="gallery-grid" id="gallery-grid" data-media="image"></div>
-                    <p class="gallery-empty" role="status" hidden></p>
-                </div>
-                <div class="gallery-actions">
-                    <a class="btn btn-ghost gallery-social" href="https://www.instagram.com/lee.events.ro/"
-                        target="_blank" rel="noopener noreferrer">
-                        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
-                            <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor"
-                                stroke-width="1.7" />
-                            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7" />
-                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
-                        </svg>
-                        <span>Descoperă mai multe pe Instagram <small>@lee.events.ro</small></span>
-                    </a>
-                </div>
+            <div class="service-item">
+              <img src="assets/services/music-note.svg" width="56" height="56" alt="" loading="lazy" decoding="async">
+              <div>
+                <h4>Momente muzicale live</h4>
+                <p>Colaborări cu saxofoniști, soliști vocali și instrumentiști pentru un program artistic personalizat.</p>
+              </div>
             </div>
-            <dialog class="gallery-dialog gallery-lightbox" aria-labelledby="gallery-photo-title">
-                <button type="button" class="gallery-dialog-button gallery-close" aria-label="Închide fotografia"
-                    autofocus>×</button>
-                <button type="button" class="gallery-dialog-button gallery-prev"
-                    aria-label="Fotografia precedentă">←</button>
-                <div class="gallery-photo-stage"><img alt="" decoding="async"></div>
-                <button type="button" class="gallery-dialog-button gallery-next"
-                    aria-label="Fotografia următoare">→</button>
-                <div class="gallery-photo-caption" aria-live="polite" aria-atomic="true">
-                    <p class="gallery-photo-position"></p>
-                    <h3 id="gallery-photo-title"></h3>
-                    <p class="gallery-photo-description"></p>
-                </div>
-            </dialog>
-            <dialog class="gallery-dialog gallery-video" aria-labelledby="gallery-video-title">
-                <div class="gallery-video-header">
-                    <h3 id="gallery-video-title"></h3>
-                    <button type="button" class="gallery-dialog-button gallery-close" aria-label="Închide clipul"
-                        autofocus>×</button>
-                </div>
-                <div class="gallery-video-embed"></div>
-                <div class="gallery-video-footer">
-                    <p class="gallery-video-status" role="status"></p>
-                    <a class="btn btn-ghost gallery-video-link" href="https://www.instagram.com/lee.events.ro/"
-                        target="_blank" rel="noopener noreferrer">Vezi pe
-                        Instagram</a>
-                </div>
-            </dialog>
-        </section>
-        <section class="section reviews" id="recenzii" aria-labelledby="reviews-title">
-            <div class="shell">
-                <div class="section-title reviews-intro">
-                    <span class="eyebrow">RECENZII</span>
-                    <h2 class="section-heading" id="reviews-title">Cuvintele celor care <span class="title-accent">au
-                            petrecut cu noi.</span>
-                    </h2>
-                    <p>Oameni reali. Evenimente reale. Păreri sincere.</p>
-                </div>
-                <div class="reviews-fallback">
-                    <!-- reviews-fallback:start -->
-                    <article class="review-card">
-                        <blockquote>
-                            <p>Un DJ de nota 10! Se vede că pune suflet și pasiune în tot ceea ce face. Știe să simtă
-                                publicul, să aleagă muzica potrivită și să întrețină atmosfera de la început până la
-                                final. Profesionalism, energie pozitivă și mult talent! Noi știm deja cu cine vom
-                                colabora din nou pentru următoarea petrecere! Recomand cu mare drag și cu toată
-                                încrederea! Felicitări pentru ceea ce faci!.</p>
-                        </blockquote>
-                        <cite>Sergiu &amp; Raluca</cite>
-                        <p class="review-meta">Petrecere Botez, Iași</p>
-                    </article>
-                    <article class="review-card">
-                        <blockquote>
-                            <p>L-am avut pe Ilie ca DJ la petrecerea noastră de cununie civilă și pot spune că a fost
-                                una dintre cele mai bune alegeri. A reușit să țină ringul de dans plin de la început
-                                până la sfârșit și a pus muzică pentru toate gusturile. Super profesionist si atent la
-                                dorințele noastre. Mulțumim că ai contribuit la o seară pe care o vom ține minte cu
-                                drag! </p>
-                        </blockquote>
-                        <cite>Eduard &amp; Adelina</cite>
-                        <p class="review-meta">Petrecere cununie civilă, Iași</p>
-                    </article>
-                    <article class="review-card">
-                        <blockquote>
-                            <p>Cu mare drag recomand pe Ilie care in primul rând este un om cu un vibe foarte prietenos
-                                și cald, deschis să colaboreze pentru ca evenimentul tău să iasă așa cum ti ai dorit.
-                                Invitații s au distrat pe ritmuri folclorice, pop, anii 2000 și nu numai, de toate pt
-                                toți. La cât mai multe momente reușite îți dorim.</p>
-                        </blockquote>
-                        <cite>Florin &amp; Florentina</cite>
-                        <p class="review-meta">Nuntă, Iași</p>
-                    </article>
-                    <article class="review-card">
-                        <blockquote>
-                            <p>Am colaborat cu DJ LEE pentru evenimentul nostru și a fost o experiență excelentă! Muzica
-                                a fost perfect aleasă, atmosfera a fost întreținută tot timpul, iar invitații noștri au
-                                fost extrem de încântați. Profesionalism, punctualitate și flexibilitate – toate la
-                                superlativ. Recomand cu toată încrederea!</p>
-                        </blockquote>
-                        <cite>Ionuț &amp; Bianca</cite>
-                        <p class="review-meta">Petrecere botez, Iași</p>
-                    </article>
-                    <article class="review-card">
-                        <blockquote>
-                            <p>A înțeles perfect invitații, ce și când să pună, a trebuit să vorbim cu cei de la local
-                                sa ne mai lase să continuăm (peste timpul inițial agreat contractual). Sunet, lumini
-                                top, iar baghetele luminoase primite de la dj, vor fi un must de acum pentru mine, a
-                                fost foarte fun.</p>
-                        </blockquote>
-                        <cite>Daniel &amp; Bianca</cite>
-                        <p class="review-meta">Petrecere botez, Iași</p>
-                    </article>
-                    <article class="review-card">
-                        <blockquote>
-                            <p>A reușit să creeze o adevărată atmosferă de petrecere. Toți invitații au dansat și s-au
-                                simțiți foarte bine, a fost atent la gusturile noastre și ale invitaților. Este un
-                                adevărat profesionist și un om deosebit; mereu alături de noi cu un sfat sau o
-                                recomandare.</p>
-                        </blockquote>
-                        <cite>Robert &amp; Elena</cite>
-                        <p class="review-meta">Nuntă, Iași</p>
-                    </article>
-                    <article class="review-card">
-                        <blockquote>
-                            <p>Supeeer vibe! Dj Lee a avut grijă ca să avem cea mai faină muzică la petrecerea noastră
-                                de botez! De asemenea, am apreciat atenția față de preferințele muzicale ale invitaților
-                                și atitudinea pozitivă! Îl recomand cu drag!</p>
-                        </blockquote>
-                        <cite>Radu &amp; Ana-Maria</cite>
-                        <p class="review-meta">Petrecere botez, Iași</p>
-                    </article>
-                    <article class="review-card">
-                        <blockquote>
-                            <p>Dacă doriți sa aveți parte de o petrecere minunată, DJ Lee este alegerea perfecta!
-                                Colaborare excepțională, pasiune pentru muzică și atmosferă! Mulțumim din suflet, te
-                                recomandam cu mult drag! </p>
-                        </blockquote>
-                        <cite>Dănuț &amp; Raluca</cite>
-                        <p class="review-meta">Petrecere botez, Iași</p>
-                    </article>
-                    <article class="review-card">
-                        <blockquote>
-                            <p>Selectia pieselor absolut perfecta. Tranzitia intre piese a fost super smooth. Ne-a
-                                placut mult ca a stiut sa puna muzica pentru toti invitatii indiferent de varsta si
-                                zona. A fost perfect!</p>
-                        </blockquote>
-                        <cite>Andrei &amp; Sabina</cite>
-                        <p class="review-meta">Petrecere cununie civilă, Iași</p>
-                    </article>
-                    <article class="review-card">
-                        <blockquote>
-                            <p>Mulțumim mult pentru colaborare și atmosfera creată la botezul micuței noastre. Ne-am
-                                distrat pe cinste, ritmul muzicii mixate a fost pe gustul nostru. Ne revedem la
-                                următorul eveniment.</p>
-                        </blockquote>
-                        <cite>Sorin &amp; Andreea</cite>
-                        <p class="review-meta">Petrecere botez, Iași</p>
-                    </article>
-                    <article class="review-card">
-                        <blockquote>
-                            <p>Am avut parte de o petrecere de neuitat alături de Ilie. Muzica a fost pentru toate
-                                gusturile, iar Ilie a asigurat o atmosfera energizantă și plină de viață! Mulțumim
-                                pentru tot!</p>
-                        </blockquote>
-                        <cite>Sebastian &amp; Adina</cite>
-                        <p class="review-meta">Petrecere botez, Iași</p>
-                    </article>
-                    <!-- reviews-fallback:end -->
-                </div>
-                <div class="reviews-interactive" hidden>
-                    <div class="reviews-platforms" aria-label="Platforme de recenzii" hidden></div>
-                    <section class="review-spotlight" aria-label="Recenzii ale clienților">
-                        <svg class="review-wave" viewBox="0 0 480 190" fill="none" aria-hidden="true">
-                            <path
-                                d="M0 95H26L42 78L58 114L74 58L90 133L106 42L122 151L138 62L154 124L170 22L186 164L202 78L218 100L234 54L250 135L266 38L282 153L298 64L314 120L330 34L346 152L362 66L378 122L394 81L410 106L426 89L442 95H480"
-                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-                        </svg>
-                        <div class="review-spotlight-stage" id="review-spotlight-track" role="region"
-                            aria-label="Rând de recenzii cu derulare orizontală" tabindex="0"></div>
-                        <div class="review-spotlight-controls" hidden>
-                            <button class="review-arrow" type="button" data-review-step="-1"
-                                aria-controls="review-spotlight-track" aria-label="Recenzia precedentă"></button>
-                            <button class="review-arrow" type="button" data-review-step="1"
-                                aria-controls="review-spotlight-track" aria-label="Recenzia următoare"></button>
-                        </div>
-                    </section>
-                    <div class="review-external" hidden>
-                        <p>Descoperă mai multe experiențe și pe platformele noastre.</p>
-                        <div class="review-external-links"></div>
-                    </div>
-                </div>
+          </article>
+          <article class="service-group">
+            <div>
+              <h3>Sunet, lumini &amp; efecte</h3>
+              <p>Producția tehnică a evenimentului.</p>
             </div>
-        </section>
-        <section class="section faq" id="intrebari-frecvente" aria-labelledby="faq-title">
-            <div class="shell">
-                <div class="section-title faq-intro">
-                    <span class="eyebrow">ÎNTREBĂRI FRECVENTE</span>
-                    <h2 class="section-heading" id="faq-title">Tot ce vrei <span class="title-accent">să știi.</span>
-                    </h2>
-                    <p>Răspunsuri la întrebările care apar înainte de petrecere.</p>
-                </div>
-                <div class="faq-tabs" role="tablist" aria-label="Categorii de întrebări" hidden>
-                    <button type="button" id="faq-tab-general" role="tab" aria-controls="faq-general">
-                        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
-                            <path
-                                d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20ZM9.1 9a3 3 0 0 1 5.8 1c0 2-3 2.5-3 4m.1 3h.01" />
-                        </svg>
-                        <span>General</span><span class="faq-count"></span>
-                    </button>
-                    <button type="button" id="faq-tab-servicii" role="tab" aria-controls="faq-servicii">
-                        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M21 4h-7m-4 0H3m18 8h-3m-4 0H3m18 8h-9m-4 0H3M10 2v4m4 4v4m-6 4v4" />
-                        </svg>
-                        <span>Servicii</span><span class="faq-count"></span>
-                    </button>
-                    <button type="button" id="faq-tab-muzica-live" role="tab" aria-controls="faq-muzica-live">
-                        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
-                            <path
-                                d="M9 18V5l12-2v13M9 18a3 2 0 1 1-3-2 3 2 0 0 1 3 2Zm12-2a3 2 0 1 1-3-2 3 2 0 0 1 3 2Z" />
-                        </svg>
-                        <span>Muzică live</span><span class="faq-count"></span>
-                    </button>
-                    <button type="button" id="faq-tab-preturi" role="tab" aria-controls="faq-preturi">
-                        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
-                            <path
-                                d="M8 2v4m8-4v4M3 10h18m-13 5 2 2 4-4M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" />
-                        </svg>
-                        <span>Prețuri &amp; rezervări</span><span class="faq-count"></span>
-                    </button>
-                </div>
-                <div class="faq-list" id="faq-general">
-                    <h3 class="faq-group-title">General</h3>
-                    <details name="faq-general" open>
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>În ce localități sunt
-                                disponibile serviciile Lee Events?</span><span class="faq-toggle"
-                                aria-hidden="true"></span></summary>
-                        <div class="faq-answer">
-                            <p>Lee Events are activitatea principală în județul Iași, oferind servicii de DJ pentru
-                                evenimente în Iași, Târgu Frumos, Pașcani și în localitățile din împrejurimi. Suntem
-                                disponibili și pentru deplasări în alte județe, în funcție de data și locația
-                                evenimentului.</p>
-                        </div>
-                    </details>
-                    <details name="faq-general">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Oferi servicii de DJ pentru
-                                botezuri și cumătrii în Iași?</span><span class="faq-toggle" aria-hidden="true"></span>
-                        </summary>
-                        <div class="faq-answer">
-                            <p>Da. Lee Events oferă servicii de DJ pentru botezuri și cumătrii în Iași și în alte
-                                localități. Selecția muzicală este adaptată invitaților de toate vârstele, îmbinând
-                                momentele de socializare cu cele de dans, pentru o petrecere echilibrată și plină de
-                                energie.</p>
-                        </div>
-                    </details>
-                    <details name="faq-general">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Oferi servicii de DJ pentru
-                                petreceri corporate?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
-                        <div class="faq-answer">
-                            <p>Da. Asigurăm servicii de DJ, sonorizare și lumini pentru petreceri de companie,
-                                evenimente corporate, gale, aniversări de firmă și evenimente de networking. Muzica este
-                                adaptată conceptului evenimentului, de la un ambient elegant și discret până la o
-                                petrecere dinamică.</p>
-                        </div>
-                    </details>
-                    <details name="faq-general">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Ce înseamnă un DJ
-                                Open-Format?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
-                        <div class="faq-answer">
-                            <p>Un DJ Open-Format nu se limitează la un singur stil muzical, ci combină și mixează
-                                diferite genuri, adaptându-se publicului și atmosferei evenimentului. Această abordare
-                                este ideală pentru nunți, botezuri și petreceri private, unde invitații au vârste și
-                                preferințe muzicale diferite.</p>
-                        </div>
-                    </details>
-                    <details name="faq-general">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Ce experiență are DJ Lee la
-                                nunți, botezuri și petreceri private?</span><span class="faq-toggle"
-                                aria-hidden="true"></span></summary>
-                        <div class="faq-answer">
-                            <p>DJ Lee activează din 2016 în domeniul evenimentelor private, ca DJ Open-Format și MC.
-                                Pentru nunți, botezuri și petreceri private, adaptează selecția muzicală la invitați și
-                                coordonează momentele importante ale programului.</p>
-                        </div>
-                    </details>
-                    <details name="faq-general">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Ce ar trebui să verific
-                                înainte să aleg DJ-ul pentru eveniment?</span><span class="faq-toggle"
-                                aria-hidden="true"></span></summary>
-                        <div class="faq-answer">
-                            <p>Verifică disponibilitatea pentru data ta, stilul muzical și felul în care DJ-ul se
-                                adaptează invitaților. Întreabă ce include oferta, cum sunt coordonate momentele
-                                importante și dacă sonorizarea și luminile se potrivesc locației.</p>
-                        </div>
-                    </details>
-                </div>
-                <div class="faq-list" id="faq-servicii">
-                    <h3 class="faq-group-title">Servicii</h3>
-                    <details name="faq-servicii" open>
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Ce servicii sunt incluse
-                                într-un pachet DJ pentru nuntă?</span><span class="faq-toggle"
-                                aria-hidden="true"></span></summary>
-                        <div class="faq-answer">
-                            <p>În funcție de pachetul ales, serviciile pot include DJ Open-Format, MC, sonorizare
-                                profesională, lumini dinamice, efecte speciale și coordonarea momentelor muzicale
-                                importante. Fiecare pachet este adaptat locației, numărului de invitați și conceptului
-                                evenimentului.</p>
-                        </div>
-                    </details>
-                    <details name="faq-servicii">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Oferi servicii de DJ și MC
-                                pentru nunți și botezuri?</span><span class="faq-toggle" aria-hidden="true"></span>
-                        </summary>
-                        <div class="faq-answer">
-                            <p>Da. Serviciile de DJ și MC se completează pentru a asigura desfășurarea naturală a
-                                evenimentului. Pe lângă selecția și mixarea muzicii, mă ocup de prezentarea momentelor
-                                importante, anunțurile pentru invitați și coordonarea programului artistic.</p>
-                        </div>
-                    </details>
-                    <details name="faq-servicii">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Asiguri sonorizare
-                                profesională și lumini pentru evenimente?</span><span class="faq-toggle"
-                                aria-hidden="true"></span></summary>
-                        <div class="faq-answer">
-                            <p>Da. Lee Events pune la dispoziție sisteme profesionale de sonorizare și lumini dinamice,
-                                adaptate dimensiunii locației și numărului de invitați. Configurația tehnică este aleasă
-                                astfel încât să ofere claritate sonoră, confort auditiv și o atmosferă vizuală
-                                spectaculoasă pe ringul de dans.</p>
-                        </div>
-                    </details>
-                    <details name="faq-servicii">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Putem alege muzica și
-                                playlistul pentru eveniment?</span><span class="faq-toggle" aria-hidden="true"></span>
-                        </summary>
-                        <div class="faq-answer">
-                            <p>Absolut. Stabilim împreună direcția muzicală, piesele preferate, melodiile pentru
-                                momentele speciale și eventualele melodii pe care dorești să le eviți. Ca DJ
-                                Open-Format, adaptez selecția muzicală în timp real, în funcție de energia și
-                                preferințele invitaților.</p>
-                        </div>
-                    </details>
-                    <details name="faq-servicii">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Oferi efect de fum greu pentru
-                                dansul mirilor?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
-                        <div class="faq-answer">
-                            <p>Da. Efectul de fum greu poate fi inclus în pachetul pentru nuntă, transformând primul
-                                dans al mirilor într-un moment spectaculos. Efectul creează impresia unui dans pe nori
-                                și completează atmosfera vizuală a acestui moment special.</p>
-                        </div>
-                    </details>
-                    <details name="faq-servicii">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Pot rezerva doar serviciile de
-                                DJ, fără sonorizare și lumini?</span><span class="faq-toggle" aria-hidden="true"></span>
-                        </summary>
-                        <div class="faq-answer">
-                            <p>Da. Dacă locația evenimentului sau formația cu care colaborezi dispune deja de
-                                echipamentele tehnice necesare, putem discuta o variantă de pachet care include exclusiv
-                                serviciile de DJ. Compatibilitatea echipamentelor se stabilește înaintea evenimentului.
-                            </p>
-                        </div>
-                    </details>
-                    <details name="faq-servicii">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Ce efecte speciale se pot
-                                folosi dacă locația are restricții?</span><span class="faq-toggle"
-                                aria-hidden="true"></span></summary>
-                        <div class="faq-answer">
-                            <p>Verifică mai întâi cu locația ce efecte sunt permise. Fumul greu, jeturile de CO₂,
-                                confetti și artificiile de interior se discută în funcție de pachet și de condițiile
-                                locației. Dacă un efect nu este permis, putem discuta dacă iluminatul dinamic se
-                                potrivește momentului.</p>
-                        </div>
-                    </details>
-                </div>
-                <div class="faq-list" id="faq-muzica-live">
-                    <h3 class="faq-group-title">Muzică live</h3>
-                    <details name="faq-muzica-live" open>
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Colaborați cu soliști vocali
-                                și instrumentiști pentru evenimente?</span><span class="faq-toggle"
-                                aria-hidden="true"></span></summary>
-                        <div class="faq-answer">
-                            <p>Da. Lee Events colaborează cu soliști, soliste și instrumentiști pentru a integra momente
-                                muzicale live în programul artistic al nunților, botezurilor și evenimentelor corporate.
-                                Colaborările sunt stabilite în funcție de preferințele tale, conceptul petrecerii și
-                                disponibilitatea artiștilor.</p>
-                        </div>
-                    </details>
-                    <details name="faq-muzica-live">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Pot combina serviciile de DJ
-                                cu momente de muzică live la nuntă?</span><span class="faq-toggle"
-                                aria-hidden="true"></span></summary>
-                        <div class="faq-answer">
-                            <p>Absolut. Combinația dintre DJ și muzică live oferă varietate și personalitate programului
-                                artistic. Momentele interpretate live sunt integrate natural în desfășurarea petrecerii,
-                                completând seturile DJ-ului și menținând energia evenimentului.</p>
-                        </div>
-                    </details>
-                    <details name="faq-muzica-live">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Pot avea un saxofonist sau
-                                alți instrumentiști la eveniment?</span><span class="faq-toggle"
-                                aria-hidden="true"></span></summary>
-                        <div class="faq-answer">
-                            <p>Da. În funcție de conceptul evenimentului, putem discuta colaborări cu saxofoniști și
-                                alți instrumentiști pentru momente muzicale live. Acestea pot completa primirea
-                                invitaților, momentele speciale sau chiar seturile DJ-ului de pe ringul de dans, în
-                                funcție de disponibilitatea artiștilor.</p>
-                        </div>
-                    </details>
-                    <details name="faq-muzica-live">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Poți colabora cu o formație
-                                sau cu artiștii pe care i-am rezervat deja?</span><span class="faq-toggle"
-                                aria-hidden="true"></span></summary>
-                        <div class="faq-answer">
-                            <p>Da. Serviciile Lee Events pot fi integrate într-un program artistic care include
-                                formații, soliști vocali sau instrumentiști aleși de tine. Stabilim din timp
-                                desfășurarea programului și aspectele tehnice, astfel încât tranzițiile dintre muzica
-                                mixată și interpretările live să fie cât mai naturale.</p>
-                        </div>
-                    </details>
-                    <details name="faq-muzica-live">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Momentele muzicale live sunt
-                                incluse în pachetele DJ?</span><span class="faq-toggle" aria-hidden="true"></span>
-                        </summary>
-                        <div class="faq-answer">
-                            <p>Momentele muzicale live se stabilesc individual, în funcție de artiștii doriți, durata
-                                prestației și disponibilitatea acestora. Dacă îți dorești o combinație între DJ și
-                                muzică live, menționează acest lucru atunci când soliciți o ofertă personalizată.</p>
-                        </div>
-                    </details>
-                </div>
-                <div class="faq-list" id="faq-preturi">
-                    <h3 class="faq-group-title">Prețuri &amp; rezervări</h3>
-                    <details name="faq-preturi" open>
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Cât costă un DJ pentru nuntă
-                                în Iași?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
-                        <div class="faq-answer">
-                            <p>Prețul serviciilor de DJ pentru nuntă variază în funcție de data evenimentului, locație,
-                                durata petrecerii și serviciile incluse. Lee Events oferă pachete personalizate care pot
-                                include DJ, MC, sonorizare profesională, lumini dinamice și efecte speciale. <a
-                                    href="#contact">Solicită o ofertă</a> pentru a descoperi varianta potrivită
-                                evenimentului tău.</p>
-                        </div>
-                    </details>
-                    <details name="faq-preturi">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Cu cât timp înainte trebuie să
-                                rezerv un DJ pentru nuntă?</span><span class="faq-toggle" aria-hidden="true"></span>
-                        </summary>
-                        <div class="faq-answer">
-                            <p>Este recomandat să rezervi serviciile de DJ cât mai devreme, în special pentru
-                                evenimentele organizate în weekendurile din sezonul nunților. Disponibilitatea diferă în
-                                funcție de perioadă, motiv pentru care este indicat să verifici data imediat ce ai
-                                stabilit locația evenimentului.</p>
-                        </div>
-                    </details>
-                    <details name="faq-preturi">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Cum verific disponibilitatea
-                                și rezerv un DJ pentru evenimentul meu?</span><span class="faq-toggle"
-                                aria-hidden="true"></span></summary>
-                        <div class="faq-answer">
-                            <p>Poți verifica disponibilitatea completând <a href="#contact">formularul de contact</a> de
-                                pe site-ul Lee Events sau apelând numărul 0747 752 366. Transmite-ne data, locația și
-                                tipul evenimentului, iar împreună vom stabili serviciile potrivite și detaliile
-                                rezervării.</p>
-                        </div>
-                    </details>
-                    <details name="faq-preturi">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Cât costă un DJ pentru botez
-                                în Iași și ce influențează oferta?</span><span class="faq-toggle"
-                                aria-hidden="true"></span></summary>
-                        <div class="faq-answer">
-                            <p>Pentru o ofertă, spune-mi data, locația, numărul de invitați și ce servicii îți dorești.
-                                Aceste detalii ajută la stabilirea programului și a echipamentelor potrivite pentru
-                                petrecerea de botez.</p>
-                        </div>
-                    </details>
-                    <details name="faq-preturi">
-                        <summary><span class="faq-number" aria-hidden="true"></span><span>Rezervarea se confirmă prin
-                                contract?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
-                        <div class="faq-answer">
-                            <p>Da. Rezervarea se confirmă prin contract.</p>
-                        </div>
-                    </details>
-                </div>
-                <div class="faq-cta">
-                    <h3>Mai ai întrebări?</h3>
-                    <p>Fiecare eveniment este diferit. Hai să discutăm despre al tău.</p>
-                    <div class="faq-actions">
-                        <a class="btn btn-light" href="#contact">HAI SĂ VORBIM <svg class="ui-icon" viewBox="0 0 24 24"
-                                aria-hidden="true">
-                                <path d="M7 17 17 7M7 7h10v10" />
-                            </svg></a>
-                    </div>
-                </div>
+            <div class="service-item">
+              <img src="assets/services/speaker.svg" width="56" height="56" alt="" loading="lazy" decoding="async">
+              <div>
+                <h4>Sonorizare profesională</h4>
+                <p>Sisteme audio profesionale, adaptate dimensiunii locației și numărului de invitați.</p>
+              </div>
             </div>
-        </section>
-        <section class="section contact" id="contact">
-            <div class="shell contact-grid">
-                <div><span class="eyebrow">CONTACT</span>
-                    <h2 class="section-heading">Hai să <em>vorbim.</em></h2>
-                    <p>Spune-mi câteva detalii despre eveniment și discutăm despre atmosfera pe care ți-o dorești.</p>
-                    <ul class="contact-details">
-                        <li><a class="contact-detail" href="tel:+40747752366">
-                                <span class="contact-detail-icon"><svg class="ui-icon" viewBox="0 0 24 24"
-                                        aria-hidden="true">
-                                        <path
-                                            d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.6 1.7L7.1 10a16 16 0 0 0 6.9 6.9l1.6-1.9a2 2 0 0 1 1.7-.6l3 .5a2 2 0 0 1 1.7 2Z" />
-                                    </svg></span>
-                                <span><span class="contact-detail-label">Telefon</span>0747 752 366</span>
-                            </a></li>
-                        <li><a class="contact-detail" href="mailto:contact@lee-events.ro">
-                                <span class="contact-detail-icon"><svg class="ui-icon" viewBox="0 0 24 24"
-                                        aria-hidden="true">
-                                        <rect x="3" y="5" width="18" height="14" rx="2" />
-                                        <path d="m4 7 8 6 8-6" />
-                                    </svg></span>
-                                <span><span class="contact-detail-label">E-mail</span>contact@lee-events.ro</span>
-                            </a></li>
-                        <li>
-                            <div class="contact-detail">
-                                <span class="contact-detail-icon"><svg class="ui-icon" viewBox="0 0 24 24"
-                                        aria-hidden="true">
-                                        <path d="M20 10c0 5-8 11-8 11s-8-6-8-11a8 8 0 1 1 16 0Z" />
-                                        <circle cx="12" cy="10" r="2.5" />
-                                    </svg></span>
-                                <span><span class="contact-detail-label">Locație</span>Iași, România</span>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-                <form class="contact-form" id="offer-form"><label>Numele tău<input name="nume" autocomplete="name"
-                            required placeholder="Cum te numești?"></label>
-                    <fieldset class="event-options">
-                        <legend>Tipul evenimentului</legend>
-                        <div class="event-option-list">
-                            <label class="event-option"><input type="radio" name="tip" value="Nuntă"
-                                    required><span>Nuntă</span></label>
-                            <label class="event-option"><input type="radio" name="tip"
-                                    value="Botez"><span>Botez</span></label>
-                            <label class="event-option"><input type="radio" name="tip"
-                                    value="Corporate"><span>Corporate</span></label>
-                            <label class="event-option"><input type="radio" name="tip" value="Alt eveniment"><span>Alt
-                                    eveniment</span></label>
-                        </div>
-                    </fieldset>
-                    <div class="form-row"><label>Data evenimentului<input type="date" name="data"
-                                required></label><label>Localitatea<input name="localitate" required
-                                placeholder="Ex. Iași"></label></div><label>Detalii suplimentare<textarea name="detalii"
-                            rows="4" placeholder="Locație, număr de invitați, preferințe..."></textarea></label><button
-                        class="btn btn-light" type="submit">Trimite pe WhatsApp
-                        <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
-                            <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.2-4.4a8.5 8.5 0 1 1 15.8-4.4Z" />
-                            <path
-                                d="M9.2 7.5c-.8 0-1.5.8-1.5 1.7 0 2.8 3.7 6.5 6.5 6.5.9 0 1.7-.7 1.7-1.5l-2.5-1.3-1 1a7.1 7.1 0 0 1-3-3l1-1-1.2-2.4Z"
-                                fill="currentColor" stroke="none" />
-                        </svg>
-                    </button><small>Se va deschide WhatsApp
-                        cu mesajul pregătit. Nu trimitem datele către un server.</small>
-                </form>
+            <div class="service-item">
+              <img src="assets/services/moving-head.svg" width="56" height="56" alt="" loading="lazy" decoding="async">
+              <div>
+                <h4>Lumini dinamice</h4>
+                <p>Echipamente de iluminat profesional, adaptate ringului de dans și atmosferei petrecerii.</p>
+              </div>
             </div>
-        </section>
-    </main>
-    <footer class="footer">
-        <div class="shell">
-            <div class="footer-inner">
-                <div class="footer-brand">
-                    <a href="#acasa">
-                        <picture class="wordmark-picture">
-                            <source type="image/webp" sizes="160px"
-                        srcset="assets/responsive/lee-events-wordmark-160.webp 160w,
+            <div class="service-item">
+              <img src="assets/services/effects.svg" width="56" height="56" alt="" loading="lazy" decoding="async">
+              <div>
+                <h4>Efecte speciale</h4>
+                <p>Fum greu, jeturi de CO₂, confetti și artificii de interior pentru momentele importante.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="service-note">Serviciile și efectele disponibile se stabilesc în funcție de pachet, locație și specificul evenimentului.</p>
+        <p id="services-links-title">Descoperă serviciile dedicate evenimentului tău.</p>
+        <nav class="hero-events" aria-labelledby="services-links-title">
+          <a href="/dj-nunta-iasi/">
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 21 3.6 12.6C-1 7 6.1-.3 12 6.3 17.9-.3 25 7 20.4 12.6Z" />
+            </svg>
+            Nunți
+            <svg class="ui-icon hero-arrow" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 18 18 6M6 6h12v12" />
+            </svg>
+          </a>
+          <a href="/dj-botez-iasi/">
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M3.5 10a8.8 8.8 0 0 1 17 0 2.5 2.5 0 0 1 0 5 9 9 0 0 1-17 0 2.5 2.5 0 0 1 0-5ZM12 3.5c-3 2-1 5 1.5 3.5M9 12v.5m6-.5v.5M9.5 16a4 4 0 0 0 5 0" />
+            </svg>
+            Botezuri
+            <svg class="ui-icon hero-arrow" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 18 18 6M6 6h12v12" />
+            </svg>
+          </a>
+          <a href="#corporate">
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="7" width="20" height="14" rx="2" />
+              <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 12q10 4 20 0m-10 1v3" />
+            </svg>
+            Corporate
+            <svg class="ui-icon hero-arrow" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 18 18 6M6 6h12v12" />
+            </svg>
+          </a>
+          <a href="/dj-evenimente-iasi/">
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m3 21 5-14 9 9-14 5ZM6 13l5 5M12 7l1-2V2m1 8 4-4m-1 7q3-3 5-1M19 2v2m-1-1h2M4 5h.1M20 17h.1" />
+            </svg>
+            Evenimente private
+            <svg class="ui-icon hero-arrow" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 18 18 6M6 6h12v12" />
+            </svg>
+          </a>
+        </nav>
+      </div>
+    </section>
+    <section class="section event-types" id="evenimente" aria-labelledby="event-types-title">
+      <div class="shell">
+        <div class="event-types-intro">
+          <span class="eyebrow">TIPURI DE EVENIMENTE</span>
+          <h2 class="section-heading" id="event-types-title">Fiecare eveniment are
+            <span class="event-types-title-line title-accent">propriul ritm.</span>
+          </h2>
+        </div>
+        <div class="event-types-grid">
+          <article class="event-type-card">
+            <div class="event-type-cover">
+              <img src="assets/evenimente/nunta.webp" alt="Miri dansând la petrecerea de nuntă" width="960" height="640"
+                loading="lazy" decoding="async">
+              <h3>Nuntă</h3>
+            </div>
+            <div class="event-type-body">
+              <p>De la emoția primului dans până la energia ultimelor melodii, fiecare moment are propria
+                coloană sonoră. Construim împreună direcția muzicală a serii, iar eu mă ocup de
+                atmosferă, de coordonarea momentelor importante și de menținerea energiei pe ringul de
+                dans.</p>
+              <a class="event-more" href="dj-nunta-iasi/"
+                aria-label="Descoperă mai multe despre DJ pentru nunți">Descoperă mai multe <span
+                  aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="event-type-card">
+            <div class="event-type-cover">
+              <img src="assets/evenimente/botez.webp" alt="Părinți ținând bebelușul în brațe la petrecerea de botez"
+                width="960" height="640" loading="lazy" decoding="async">
+              <h3>Botez</h3>
+            </div>
+            <div class="event-type-body">
+              <p>O zi dedicată familiei, bucuriei și momentelor petrecute alături de cei dragi. Muzica
+                îmbină armonios momentele de socializare cu cele de dans, adaptându-se invitaților de
+                toate vârstele, pentru a crea o atmosferă relaxată, dinamică și plină de voie bună.</p>
+              <a class="event-more" href="dj-botez-iasi/"
+                aria-label="Descoperă mai multe despre categoria Botezuri">Descoperă mai multe <span
+                  aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="event-type-card">
+            <div class="event-type-cover">
+              <img src="assets/gallery/webp/foto-1-960.webp" alt="Invitați dansând cu baghete luminoase multicolore sub lumini roșii"
+                width="960" height="640" loading="lazy" decoding="async">
+              <h3>Evenimente private</h3>
+            </div>
+            <div class="event-type-body">
+              <p>Un majorat cu atmosferă de club, o cununie civilă în familie sau o aniversare cu prietenii?
+                Tu alegi piesele care vă aduc împreună, iar eu le mixez live, de la primele melodii
+                de întâmpinare până la refrenul pe care îl cântă tot ringul.</p>
+              <a class="event-more" href="dj-evenimente-iasi/"
+                aria-label="Descoperă mai multe despre DJ pentru evenimente private">Descoperă mai multe <span
+                  aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section gallery" id="galerie" aria-labelledby="gallery-title">
+      <div class="shell">
+        <div class="gallery-intro">
+          <span class="eyebrow">GALERIE</span>
+          <h2 class="section-heading" id="gallery-title">Atmosfera, <span class="title-accent">în
+              imagini.</span></h2>
+          <p>Momente reale. Emoții autentice. Descoperă atmosfera evenimentelor, dincolo de cuvinte.</p>
+          <div class="gallery-filters" role="group" aria-label="Filtrează galeria">
+            <button type="button" data-gallery-filter="image" aria-pressed="true"
+              aria-controls="gallery-grid">Fotografii</button>
+            <button type="button" data-gallery-filter="video" aria-pressed="false"
+              aria-controls="gallery-grid">Video</button>
+          </div>
+        </div>
+        <div class="gallery-panel">
+          <div class="gallery-grid" id="gallery-grid" data-media="image"></div>
+          <p class="gallery-empty" role="status" hidden></p>
+        </div>
+        <div class="gallery-actions">
+          <a class="btn btn-ghost gallery-social" href="https://www.instagram.com/lee.events.ro/" target="_blank"
+            rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.7" />
+              <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+            </svg>
+            <span>Descoperă mai multe pe Instagram <small>@lee.events.ro</small></span>
+          </a>
+        </div>
+      </div>
+      <dialog class="gallery-dialog gallery-lightbox" aria-labelledby="gallery-photo-title">
+        <button type="button" class="gallery-dialog-button gallery-close" aria-label="Închide fotografia"
+          autofocus>×</button>
+        <button type="button" class="gallery-dialog-button gallery-prev" aria-label="Fotografia precedentă">←</button>
+        <div class="gallery-photo-stage"><img alt="" decoding="async"></div>
+        <button type="button" class="gallery-dialog-button gallery-next" aria-label="Fotografia următoare">→</button>
+        <div class="gallery-photo-caption" aria-live="polite" aria-atomic="true">
+          <p class="gallery-photo-position"></p>
+          <h3 id="gallery-photo-title"></h3>
+          <p class="gallery-photo-description"></p>
+        </div>
+      </dialog>
+      <dialog class="gallery-dialog gallery-video" aria-labelledby="gallery-video-title">
+        <div class="gallery-video-header">
+          <h3 id="gallery-video-title"></h3>
+          <button type="button" class="gallery-dialog-button gallery-close" aria-label="Închide clipul"
+            autofocus>×</button>
+        </div>
+        <div class="gallery-video-embed"></div>
+        <div class="gallery-video-footer">
+          <p class="gallery-video-status" role="status"></p>
+          <a class="btn btn-ghost gallery-video-link" href="https://www.instagram.com/lee.events.ro/" target="_blank"
+            rel="noopener noreferrer">Vezi pe
+            Instagram</a>
+        </div>
+      </dialog>
+    </section>
+    <section class="section reviews" id="recenzii" aria-labelledby="reviews-title">
+      <div class="shell">
+        <div class="section-title reviews-intro">
+          <span class="eyebrow">RECENZII</span>
+          <h2 class="section-heading" id="reviews-title">Cuvintele celor care <span class="title-accent">au
+              petrecut cu noi.</span>
+          </h2>
+          <p>Oameni reali. Evenimente reale. Păreri sincere.</p>
+        </div>
+        <div class="reviews-fallback">
+          <!-- reviews-fallback:start -->
+          <article class="review-card">
+            <blockquote>
+              <p>Un DJ de nota 10! Se vede că pune suflet și pasiune în tot ceea ce face. Știe să simtă
+                publicul, să aleagă muzica potrivită și să întrețină atmosfera de la început până la
+                final. Profesionalism, energie pozitivă și mult talent! Noi știm deja cu cine vom
+                colabora din nou pentru următoarea petrecere! Recomand cu mare drag și cu toată
+                încrederea! Felicitări pentru ceea ce faci!.</p>
+            </blockquote>
+            <cite>Sergiu &amp; Raluca</cite>
+            <p class="review-meta">Petrecere Botez, Iași</p>
+          </article>
+          <article class="review-card">
+            <blockquote>
+              <p>L-am avut pe Ilie ca DJ la petrecerea noastră de cununie civilă și pot spune că a fost
+                una dintre cele mai bune alegeri. A reușit să țină ringul de dans plin de la început
+                până la sfârșit și a pus muzică pentru toate gusturile. Super profesionist si atent la
+                dorințele noastre. Mulțumim că ai contribuit la o seară pe care o vom ține minte cu
+                drag! </p>
+            </blockquote>
+            <cite>Eduard &amp; Adelina</cite>
+            <p class="review-meta">Petrecere cununie civilă, Iași</p>
+          </article>
+          <article class="review-card">
+            <blockquote>
+              <p>Cu mare drag recomand pe Ilie care in primul rând este un om cu un vibe foarte prietenos
+                și cald, deschis să colaboreze pentru ca evenimentul tău să iasă așa cum ti ai dorit.
+                Invitații s au distrat pe ritmuri folclorice, pop, anii 2000 și nu numai, de toate pt
+                toți. La cât mai multe momente reușite îți dorim.</p>
+            </blockquote>
+            <cite>Florin &amp; Florentina</cite>
+            <p class="review-meta">Nuntă, Iași</p>
+          </article>
+          <article class="review-card">
+            <blockquote>
+              <p>Am colaborat cu DJ LEE pentru evenimentul nostru și a fost o experiență excelentă! Muzica
+                a fost perfect aleasă, atmosfera a fost întreținută tot timpul, iar invitații noștri au
+                fost extrem de încântați. Profesionalism, punctualitate și flexibilitate – toate la
+                superlativ. Recomand cu toată încrederea!</p>
+            </blockquote>
+            <cite>Ionuț &amp; Bianca</cite>
+            <p class="review-meta">Petrecere botez, Iași</p>
+          </article>
+          <article class="review-card">
+            <blockquote>
+              <p>A înțeles perfect invitații, ce și când să pună, a trebuit să vorbim cu cei de la local
+                sa ne mai lase să continuăm (peste timpul inițial agreat contractual). Sunet, lumini
+                top, iar baghetele luminoase primite de la dj, vor fi un must de acum pentru mine, a
+                fost foarte fun.</p>
+            </blockquote>
+            <cite>Daniel &amp; Bianca</cite>
+            <p class="review-meta">Petrecere botez, Iași</p>
+          </article>
+          <article class="review-card">
+            <blockquote>
+              <p>A reușit să creeze o adevărată atmosferă de petrecere. Toți invitații au dansat și s-au
+                simțiți foarte bine, a fost atent la gusturile noastre și ale invitaților. Este un
+                adevărat profesionist și un om deosebit; mereu alături de noi cu un sfat sau o
+                recomandare.</p>
+            </blockquote>
+            <cite>Robert &amp; Elena</cite>
+            <p class="review-meta">Nuntă, Iași</p>
+          </article>
+          <article class="review-card">
+            <blockquote>
+              <p>Supeeer vibe! Dj Lee a avut grijă ca să avem cea mai faină muzică la petrecerea noastră
+                de botez! De asemenea, am apreciat atenția față de preferințele muzicale ale invitaților
+                și atitudinea pozitivă! Îl recomand cu drag!</p>
+            </blockquote>
+            <cite>Radu &amp; Ana-Maria</cite>
+            <p class="review-meta">Petrecere botez, Iași</p>
+          </article>
+          <article class="review-card">
+            <blockquote>
+              <p>Dacă doriți sa aveți parte de o petrecere minunată, DJ Lee este alegerea perfecta!
+                Colaborare excepțională, pasiune pentru muzică și atmosferă! Mulțumim din suflet, te
+                recomandam cu mult drag! </p>
+            </blockquote>
+            <cite>Dănuț &amp; Raluca</cite>
+            <p class="review-meta">Petrecere botez, Iași</p>
+          </article>
+          <article class="review-card">
+            <blockquote>
+              <p>Selectia pieselor absolut perfecta. Tranzitia intre piese a fost super smooth. Ne-a
+                placut mult ca a stiut sa puna muzica pentru toti invitatii indiferent de varsta si
+                zona. A fost perfect!</p>
+            </blockquote>
+            <cite>Andrei &amp; Sabina</cite>
+            <p class="review-meta">Petrecere cununie civilă, Iași</p>
+          </article>
+          <article class="review-card">
+            <blockquote>
+              <p>Mulțumim mult pentru colaborare și atmosfera creată la botezul micuței noastre. Ne-am
+                distrat pe cinste, ritmul muzicii mixate a fost pe gustul nostru. Ne revedem la
+                următorul eveniment.</p>
+            </blockquote>
+            <cite>Sorin &amp; Andreea</cite>
+            <p class="review-meta">Petrecere botez, Iași</p>
+          </article>
+          <article class="review-card">
+            <blockquote>
+              <p>Am avut parte de o petrecere de neuitat alături de Ilie. Muzica a fost pentru toate
+                gusturile, iar Ilie a asigurat o atmosfera energizantă și plină de viață! Mulțumim
+                pentru tot!</p>
+            </blockquote>
+            <cite>Sebastian &amp; Adina</cite>
+            <p class="review-meta">Petrecere botez, Iași</p>
+          </article>
+          <!-- reviews-fallback:end -->
+        </div>
+        <div class="reviews-interactive" hidden>
+          <div class="reviews-platforms" aria-label="Platforme de recenzii" hidden></div>
+          <section class="review-spotlight" aria-label="Recenzii ale clienților">
+            <svg class="review-wave" viewBox="0 0 480 190" fill="none" aria-hidden="true">
+              <path
+                d="M0 95H26L42 78L58 114L74 58L90 133L106 42L122 151L138 62L154 124L170 22L186 164L202 78L218 100L234 54L250 135L266 38L282 153L298 64L314 120L330 34L346 152L362 66L378 122L394 81L410 106L426 89L442 95H480"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <div class="review-spotlight-stage" id="review-spotlight-track" role="region"
+              aria-label="Rând de recenzii cu derulare orizontală" tabindex="0"></div>
+            <div class="review-spotlight-controls" hidden>
+              <button class="review-arrow" type="button" data-review-step="-1" aria-controls="review-spotlight-track"
+                aria-label="Recenzia precedentă"></button>
+              <button class="review-arrow" type="button" data-review-step="1" aria-controls="review-spotlight-track"
+                aria-label="Recenzia următoare"></button>
+            </div>
+          </section>
+          <div class="review-external" hidden>
+            <p>Descoperă mai multe experiențe și pe platformele noastre.</p>
+            <div class="review-external-links"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section faq" id="intrebari-frecvente" aria-labelledby="faq-title">
+      <div class="shell">
+        <div class="section-title faq-intro">
+          <span class="eyebrow">ÎNTREBĂRI FRECVENTE</span>
+          <h2 class="section-heading" id="faq-title">Tot ce vrei <span class="title-accent">să știi.</span>
+          </h2>
+          <p>Răspunsuri la întrebările care apar înainte de petrecere.</p>
+        </div>
+        <div class="faq-tabs" role="tablist" aria-label="Categorii de întrebări" hidden>
+          <button type="button" id="faq-tab-general" role="tab" aria-controls="faq-general">
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20ZM9.1 9a3 3 0 0 1 5.8 1c0 2-3 2.5-3 4m.1 3h.01" />
+            </svg>
+            <span>General</span><span class="faq-count"></span>
+          </button>
+          <button type="button" id="faq-tab-servicii" role="tab" aria-controls="faq-servicii">
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 4h-7m-4 0H3m18 8h-3m-4 0H3m18 8h-9m-4 0H3M10 2v4m4 4v4m-6 4v4" />
+            </svg>
+            <span>Servicii</span><span class="faq-count"></span>
+          </button>
+          <button type="button" id="faq-tab-muzica-live" role="tab" aria-controls="faq-muzica-live">
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 18V5l12-2v13M9 18a3 2 0 1 1-3-2 3 2 0 0 1 3 2Zm12-2a3 2 0 1 1-3-2 3 2 0 0 1 3 2Z" />
+            </svg>
+            <span>Muzică live</span><span class="faq-count"></span>
+          </button>
+          <button type="button" id="faq-tab-preturi" role="tab" aria-controls="faq-preturi">
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M8 2v4m8-4v4M3 10h18m-13 5 2 2 4-4M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Z" />
+            </svg>
+            <span>Prețuri &amp; rezervări</span><span class="faq-count"></span>
+          </button>
+        </div>
+        <div class="faq-list" id="faq-general">
+          <h3 class="faq-group-title">General</h3>
+          <details name="faq-general" open>
+            <summary><span class="faq-number" aria-hidden="true"></span><span>În ce localități sunt
+                disponibile serviciile Lee Events?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Lee Events are activitatea principală în județul Iași, oferind servicii de DJ pentru
+                evenimente în Iași, Târgu Frumos, Pașcani și în localitățile din împrejurimi. Suntem
+                disponibili și pentru deplasări în alte județe, în funcție de data și locația
+                evenimentului.</p>
+            </div>
+          </details>
+          <details name="faq-general">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Oferi servicii de DJ pentru
+                botezuri și cumătrii în Iași?</span><span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Da. Lee Events oferă servicii de DJ pentru botezuri și cumătrii în Iași și în alte
+                localități. Selecția muzicală este adaptată invitaților de toate vârstele, îmbinând
+                momentele de socializare cu cele de dans, pentru o petrecere echilibrată și plină de
+                energie.</p>
+            </div>
+          </details>
+          <details name="faq-general">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Oferi servicii de DJ pentru
+                petreceri corporate?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Da. Asigurăm servicii de DJ, sonorizare și lumini pentru petreceri de companie,
+                evenimente corporate, gale, aniversări de firmă și evenimente de networking. Muzica este
+                adaptată conceptului evenimentului, de la un ambient elegant și discret până la o
+                petrecere dinamică.</p>
+            </div>
+          </details>
+          <details name="faq-general">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Ce înseamnă un DJ
+                Open-Format?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Un DJ Open-Format nu se limitează la un singur stil muzical, ci combină și mixează
+                diferite genuri, adaptându-se publicului și atmosferei evenimentului. Această abordare
+                este ideală pentru nunți, botezuri și petreceri private, unde invitații au vârste și
+                preferințe muzicale diferite.</p>
+            </div>
+          </details>
+          <details name="faq-general">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Ce experiență are DJ LEE la
+                nunți, botezuri și petreceri private?</span><span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>DJ LEE activează din 2016 în domeniul evenimentelor private, ca DJ Open-Format și MC.
+                Pentru nunți, botezuri și petreceri private, adaptează selecția muzicală la invitați și
+                coordonează momentele importante ale programului.</p>
+            </div>
+          </details>
+          <details name="faq-general">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Ce ar trebui să verific
+                înainte să aleg DJ-ul pentru eveniment?</span><span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Verifică disponibilitatea pentru data ta, stilul muzical și felul în care DJ-ul se
+                adaptează invitaților. Întreabă ce include oferta, cum sunt coordonate momentele
+                importante și dacă sonorizarea și luminile se potrivesc locației.</p>
+            </div>
+          </details>
+        </div>
+        <div class="faq-list" id="faq-servicii">
+          <h3 class="faq-group-title">Servicii</h3>
+          <details name="faq-servicii" open>
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Ce servicii sunt incluse
+                într-un pachet DJ pentru nuntă?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>În funcție de pachetul ales, serviciile pot include DJ Open-Format, MC, sonorizare
+                profesională, lumini dinamice, efecte speciale și coordonarea momentelor muzicale
+                importante. Fiecare pachet este adaptat locației, numărului de invitați și conceptului
+                evenimentului.</p>
+            </div>
+          </details>
+          <details name="faq-servicii">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Oferi servicii de DJ și MC
+                pentru nunți și botezuri?</span><span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Da. Serviciile de DJ și MC se completează pentru a asigura desfășurarea naturală a
+                evenimentului. Pe lângă selecția și mixarea muzicii, mă ocup de prezentarea momentelor
+                importante, anunțurile pentru invitați și coordonarea programului artistic.</p>
+            </div>
+          </details>
+          <details name="faq-servicii">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Asiguri sonorizare
+                profesională și lumini pentru evenimente?</span><span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Da. Lee Events pune la dispoziție sisteme profesionale de sonorizare și lumini dinamice,
+                adaptate dimensiunii locației și numărului de invitați. Configurația tehnică este aleasă
+                astfel încât să ofere claritate sonoră, confort auditiv și o atmosferă vizuală
+                spectaculoasă pe ringul de dans.</p>
+            </div>
+          </details>
+          <details name="faq-servicii">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Putem alege muzica și
+                playlistul pentru eveniment?</span><span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Absolut. Stabilim împreună direcția muzicală, piesele preferate, melodiile pentru
+                momentele speciale și eventualele melodii pe care dorești să le eviți. Ca DJ
+                Open-Format, adaptez selecția muzicală în timp real, în funcție de energia și
+                preferințele invitaților.</p>
+            </div>
+          </details>
+          <details name="faq-servicii">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Oferi efect de fum greu pentru
+                dansul mirilor?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Da. Efectul de fum greu poate fi inclus în pachetul pentru nuntă, transformând primul
+                dans al mirilor într-un moment spectaculos. Efectul creează impresia unui dans pe nori
+                și completează atmosfera vizuală a acestui moment special.</p>
+            </div>
+          </details>
+          <details name="faq-servicii">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Pot rezerva doar serviciile de
+                DJ, fără sonorizare și lumini?</span><span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Da. Dacă locația evenimentului sau formația cu care colaborezi dispune deja de
+                echipamentele tehnice necesare, putem discuta o variantă de pachet care include exclusiv
+                serviciile de DJ. Compatibilitatea echipamentelor se stabilește înaintea evenimentului.
+              </p>
+            </div>
+          </details>
+          <details name="faq-servicii">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Ce efecte speciale se pot
+                folosi dacă locația are restricții?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Verifică mai întâi cu locația ce efecte sunt permise. Fumul greu, jeturile de CO₂,
+                confetti și artificiile de interior se discută în funcție de pachet și de condițiile
+                locației. Dacă un efect nu este permis, putem discuta dacă iluminatul dinamic se
+                potrivește momentului.</p>
+            </div>
+          </details>
+        </div>
+        <div class="faq-list" id="faq-muzica-live">
+          <h3 class="faq-group-title">Muzică live</h3>
+          <details name="faq-muzica-live" open>
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Colaborați cu soliști vocali
+                și instrumentiști pentru evenimente?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Da. Lee Events colaborează cu soliști, soliste și instrumentiști pentru a integra momente
+                muzicale live în programul artistic al nunților, botezurilor și evenimentelor corporate.
+                Colaborările sunt stabilite în funcție de preferințele tale, conceptul petrecerii și
+                disponibilitatea artiștilor.</p>
+            </div>
+          </details>
+          <details name="faq-muzica-live">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Pot combina serviciile de DJ
+                cu momente de muzică live la nuntă?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Absolut. Combinația dintre DJ și muzică live oferă varietate și personalitate programului
+                artistic. Momentele interpretate live sunt integrate natural în desfășurarea petrecerii,
+                completând seturile DJ-ului și menținând energia evenimentului.</p>
+            </div>
+          </details>
+          <details name="faq-muzica-live">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Pot avea un saxofonist sau
+                alți instrumentiști la eveniment?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Da. În funcție de conceptul evenimentului, putem discuta colaborări cu saxofoniști și
+                alți instrumentiști pentru momente muzicale live. Acestea pot completa primirea
+                invitaților, momentele speciale sau chiar seturile DJ-ului de pe ringul de dans, în
+                funcție de disponibilitatea artiștilor.</p>
+            </div>
+          </details>
+          <details name="faq-muzica-live">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Poți colabora cu o formație
+                sau cu artiștii pe care i-am rezervat deja?</span><span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Da. Serviciile Lee Events pot fi integrate într-un program artistic care include
+                formații, soliști vocali sau instrumentiști aleși de tine. Stabilim din timp
+                desfășurarea programului și aspectele tehnice, astfel încât tranzițiile dintre muzica
+                mixată și interpretările live să fie cât mai naturale.</p>
+            </div>
+          </details>
+          <details name="faq-muzica-live">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Momentele muzicale live sunt
+                incluse în pachetele DJ?</span><span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Momentele muzicale live se stabilesc individual, în funcție de artiștii doriți, durata
+                prestației și disponibilitatea acestora. Dacă îți dorești o combinație între DJ și
+                muzică live, menționează acest lucru atunci când soliciți o ofertă personalizată.</p>
+            </div>
+          </details>
+        </div>
+        <div class="faq-list" id="faq-preturi">
+          <h3 class="faq-group-title">Prețuri &amp; rezervări</h3>
+          <details name="faq-preturi" open>
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Cât costă un DJ pentru nuntă
+                în Iași?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Prețul serviciilor de DJ pentru nuntă variază în funcție de data evenimentului, locație,
+                durata petrecerii și serviciile incluse. Lee Events oferă pachete personalizate care pot
+                include DJ, MC, sonorizare profesională, lumini dinamice și efecte speciale. <a href="#contact">Solicită
+                  o ofertă</a> pentru a descoperi varianta potrivită
+                evenimentului tău.</p>
+            </div>
+          </details>
+          <details name="faq-preturi">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Cu cât timp înainte trebuie să
+                rezerv un DJ pentru nuntă?</span><span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Este recomandat să rezervi serviciile de DJ cât mai devreme, în special pentru
+                evenimentele organizate în weekendurile din sezonul nunților. Disponibilitatea diferă în
+                funcție de perioadă, motiv pentru care este indicat să verifici data imediat ce ai
+                stabilit locația evenimentului.</p>
+            </div>
+          </details>
+          <details name="faq-preturi">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Cum verific disponibilitatea
+                și rezerv un DJ pentru evenimentul meu?</span><span class="faq-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              <p>Poți verifica disponibilitatea completând <a href="#contact">formularul de contact</a> de
+                pe site-ul Lee Events sau apelând numărul 0747 752 366. Transmite-ne data, locația și
+                tipul evenimentului, iar împreună vom stabili serviciile potrivite și detaliile
+                rezervării.</p>
+            </div>
+          </details>
+          <details name="faq-preturi">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Cât costă un DJ pentru botez
+                în Iași și ce influențează oferta?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Pentru o ofertă, spune-mi data, locația, numărul de invitați și ce servicii îți dorești.
+                Aceste detalii ajută la stabilirea programului și a echipamentelor potrivite pentru
+                petrecerea de botez.</p>
+            </div>
+          </details>
+          <details name="faq-preturi">
+            <summary><span class="faq-number" aria-hidden="true"></span><span>Rezervarea se confirmă prin
+                contract?</span><span class="faq-toggle" aria-hidden="true"></span></summary>
+            <div class="faq-answer">
+              <p>Da. Rezervarea se confirmă prin contract.</p>
+            </div>
+          </details>
+        </div>
+        <div class="faq-cta">
+          <h3>Mai ai întrebări?</h3>
+          <p>Fiecare eveniment este diferit. Hai să discutăm despre al tău.</p>
+          <div class="faq-actions">
+            <a class="btn btn-light" href="#contact">HAI SĂ VORBIM <svg class="ui-icon" viewBox="0 0 24 24"
+                aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10" />
+              </svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- shared:contact:start -->
+    <section class="section contact" id="contact">
+      <div class="shell contact-grid">
+        <div><span class="eyebrow">CONTACT</span>
+          <h2 class="section-heading">Hai să <em>vorbim.</em></h2>
+          <p>Spune-mi câteva detalii despre eveniment și discutăm despre atmosfera pe care ți-o dorești.</p>
+          <ul class="contact-details">
+            <li><a class="contact-detail" href="tel:+40747752366">
+                <span class="contact-detail-icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.5 3a2 2 0 0 1-.6 1.7L7.1 10a16 16 0 0 0 6.9 6.9l1.6-1.9a2 2 0 0 1 1.7-.6l3 .5a2 2 0 0 1 1.7 2Z" />
+                  </svg></span>
+                <span><span class="contact-detail-label">Telefon</span>0747 752 366</span>
+              </a></li>
+            <li><a class="contact-detail" href="mailto:contact@lee-events.ro">
+                <span class="contact-detail-icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="m4 7 8 6 8-6" />
+                  </svg></span>
+                <span><span class="contact-detail-label">E-mail</span>contact@lee-events.ro</span>
+              </a></li>
+            <li>
+              <div class="contact-detail">
+                <span class="contact-detail-icon"><svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M20 10c0 5-8 11-8 11s-8-6-8-11a8 8 0 1 1 16 0Z" />
+                    <circle cx="12" cy="10" r="2.5" />
+                  </svg></span>
+                <span><span class="contact-detail-label">Locație</span>Iași, România</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <form class="contact-form" id="offer-form"><label>Numele tău<input name="nume" autocomplete="name" required
+              placeholder="Cum te numești?"></label>
+          <fieldset class="event-options">
+            <legend>Tipul evenimentului</legend>
+            <div class="event-option-list">
+              <label class="event-option"><input type="radio" name="tip" value="Nuntă"
+                  required><span>Nuntă</span></label>
+              <label class="event-option"><input type="radio" name="tip" value="Botez"><span>Botez</span></label>
+              <label class="event-option" id="corporate"><input type="radio" name="tip"
+                  value="Corporate"><span>Corporate</span></label>
+              <label class="event-option"><input type="radio" name="tip" value="Alt eveniment"><span>Alt
+                  eveniment</span></label>
+            </div>
+          </fieldset>
+          <div class="form-row"><label>Data evenimentului<input type="date" name="data"
+                required></label><label>Localitatea<input name="localitate" required placeholder="Ex. Iași"></label>
+          </div><label>Detalii suplimentare<textarea name="detalii" rows="4"
+              placeholder="Locație, număr de invitați, preferințe..."></textarea></label><button class="btn btn-light"
+            type="submit">Trimite pe WhatsApp
+            <svg class="ui-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.2-4.4a8.5 8.5 0 1 1 15.8-4.4Z" />
+              <path
+                d="M9.2 7.5c-.8 0-1.5.8-1.5 1.7 0 2.8 3.7 6.5 6.5 6.5.9 0 1.7-.7 1.7-1.5l-2.5-1.3-1 1a7.1 7.1 0 0 1-3-3l1-1-1.2-2.4Z"
+                fill="currentColor" stroke="none" />
+            </svg>
+          </button><small>Se va deschide WhatsApp
+            cu mesajul pregătit. Nu trimitem datele către un server.</small>
+        </form>
+      </div>
+    </section>
+    <!-- shared:contact:end -->
+  </main>
+  <!-- shared:footer:start -->
+  <footer class="footer">
+    <div class="shell">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="#acasa">
+            <picture class="wordmark-picture">
+              <source type="image/webp" sizes="160px" srcset="assets/responsive/lee-events-wordmark-160.webp 160w,
                                 assets/responsive/lee-events-wordmark-264.webp 264w,
                                 assets/responsive/lee-events-wordmark-336.webp 336w,
                                 assets/responsive/lee-events-wordmark-480.webp 480w"><img
-                                src="assets/lee-events-wordmark.png" alt="Lee Events" width="1774" height="887"
-                                loading="lazy">
-                        </picture>
-                    </a>
-                    <p>DJ și MC în Iași pentru nunți, botezuri și petreceri corporate, cu sonorizare și lumini adaptate
-                        evenimentului.</p>
-                </div>
-                <nav class="footer-nav" aria-labelledby="footer-nav-title">
-                    <h2 id="footer-nav-title">Explorează</h2>
-                    <ul>
-                        <li><a href="#servicii">Servicii DJ și MC</a></li>
-                        <li><a href="#evenimente">Tipuri de evenimente</a></li>
-                        <li><a href="#galerie">Galerie foto și Reel-uri</a></li>
-                        <li><a href="#recenzii">Recenzii</a></li>
-                        <li><a href="#intrebari-frecvente">Întrebări frecvente</a></li>
-                    </ul>
-                </nav>
-                <div class="footer-contact">
-                    <h2>Contact</h2>
-                    <address>
-                        <ul>
-                            <li>Iași, România</li>
-                            <li><a href="tel:+40747752366">0747 752 366</a></li>
-                            <li><a href="mailto:contact@lee-events.ro">contact@lee-events.ro</a></li>
-                        </ul>
-                    </address>
-                    <ul class="footer-social" aria-label="Rețele sociale și mesagerie">
-                        <li><a href="https://www.instagram.com/lee.events.ro/" target="_blank"
-                                rel="noopener noreferrer">Instagram</a></li>
-                        <li><a href="https://www.facebook.com/lee.events.ro" target="_blank"
-                                rel="noopener noreferrer">Facebook</a></li>
-                        <li><a href="https://wa.me/40747752366" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <small>© <span id="year"></span> Lee Events</small>
-                <a href="#acasa">Înapoi sus <span aria-hidden="true">↑</span></a>
-            </div>
+                src="assets/lee-events-wordmark.png" alt="Lee Events" width="1774" height="887" loading="lazy">
+            </picture>
+          </a>
+          <p>DJ și MC în Iași pentru nunți, botezuri și petreceri corporate, cu sonorizare și lumini adaptate
+            evenimentului.</p>
         </div>
-    </footer>
+        <nav class="footer-nav" aria-labelledby="footer-nav-title">
+          <h2 id="footer-nav-title">Explorează</h2>
+          <ul>
+            <li><a href="#servicii">Servicii DJ și MC</a></li>
+            <li><a href="#evenimente">Tipuri de evenimente</a></li>
+            <li><a href="#despre">Despre</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#galerie">Galerie foto și Reel-uri</a></li>
+            <li><a href="#recenzii">Recenzii</a></li>
+            <li><a href="#intrebari-frecvente">Întrebări frecvente</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-labelledby="categories">
+          <h2 id="categories">Tipuri de evenimente</h2>
+          <ul>
+            <li><a href="dj-nunta-iasi/">DJ pentru nunți</a></li>
+            <li><a href="dj-botez-iasi/">DJ pentru botezuri</a></li>
+            <li><a href="#corporate">DJ pentru evenimente corporate</a></li>
+            <li><a href="dj-evenimente-iasi/">DJ pentru petreceri private</a></li>
+          </ul>
+        </nav>
+        <div class="footer-contact">
+          <h2>Contact</h2>
+          <address>
+            <ul>
+              <li>Iași, România</li>
+              <li><a href="tel:+40747752366">0747 752 366</a></li>
+              <li><a href="mailto:contact@lee-events.ro">contact@lee-events.ro</a></li>
+            </ul>
+          </address>
+          <ul class="footer-social" aria-label="Rețele sociale și mesagerie">
+            <li><a href="https://www.instagram.com/lee.events.ro/" target="_blank"
+                rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://www.facebook.com/lee.events.ro" target="_blank" rel="noopener noreferrer">Facebook</a>
+            </li>
+            <li><a href="https://wa.me/40747752366" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <small>© <span id="year"></span> Lee Events</small>
+        <a href="#acasa">Înapoi sus <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+  <!-- shared:footer:end -->
 </body>
 
 </html>

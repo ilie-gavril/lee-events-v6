@@ -1,0 +1,426 @@
+{
+  "title": "DJ Nuntă Iași – DJ & MC pentru nunți | Lee Events",
+  "description": "DJ și MC pentru nunți în Iași. Muzică personalizată, sonorizare profesională, lumini dinamice și momente live, adaptate evenimentului vostru.",
+  "eyebrow": "DJ & MC • Nunți",
+  "heading": "DJ & MC pentru nunți în Iași",
+  "heroAccent": "nunți în Iași",
+  "heroBackdrop": {
+    "image": "assets/hero/miri-lac.webp",
+    "width": 1080,
+    "height": 1440,
+    "alt": "Mirii se țin de mână pe malul lacului, iar mireasa zâmbește spre mire.",
+    "variants": {
+      "828": "assets/hero/miri-lac-828.webp",
+      "1080": "assets/hero/miri-lac.webp"
+    },
+    "sizes": "(max-width: 600px) 100vw, 1080px"
+  },
+  "heroActions": "gallery-services",
+  "tagline": "Muzica potrivită, la momentul potrivit.",
+  "intro": "De la primirea invitaților până la ultima piesă a serii, fiecare moment este construit în jurul vostru, al preferințelor muzicale și al atmosferei pe care vă doriți să o creați.",
+  "experienceSection": [
+    "DE CE LEE EVENTS?",
+    "Detaliile fac diferența.",
+    "Experiență, tehnologie și muzică adaptată fiecărui eveniment."
+  ],
+  "serviceSection": [
+    "Servicii",
+    "Ce putem pregăti pentru nuntă",
+    "Opțiunile depind de pachet, locație, aprobările necesare și condițiile tehnice."
+  ],
+  "timelineSection": [
+    "DESFĂȘURAREA EVENIMENTULUI",
+    "De la primii invitați până la ultima melodie.",
+    "Un program flexibil, construit în jurul nunții voastre."
+  ],
+  "musicSection": [
+    "DJ Open-Format",
+    "Muzică pentru ringul vostru",
+    "Combin genurile care vă plac cu piese care se potrivesc invitaților și momentului din seară."
+  ],
+  "galleryTitle": "Atmosfera de la nunți",
+  "galleryLead": "O privire pe ringul de dans, în fotografii și videoclipuri de la nunți.",
+  "faqTitle": "Întrebări frecvente despre serviciile DJ și MC pentru nunți",
+  "experience": "Înainte de nuntă discutăm piesele importante și ce ați prefera să evităm. În ziua nunții coordonez anunțurile și momentele artistice cu echipa locației, fotograful și ceilalți furnizori.",
+  "services": [
+    [
+      "dual-tone/dj-controller",
+      "DJ Open-Format",
+      "Un mix adaptat invitaților, cu piese stabilite împreună pentru dansul mirilor și celelalte momente importante."
+    ],
+    [
+      "dual-tone/vocal-microphone",
+      "MC și coordonarea momentelor",
+      "Anunțuri și treceri între momente, în ritmul petrecerii și cu nivelul de intervenție pe care îl preferați."
+    ],
+    [
+      "dual-tone/professional-speaker",
+      "Sonorizare profesională",
+      "Alegem configurația audio în funcție de sală, numărul invitaților și program."
+    ],
+    [
+      "dual-tone/moving-head",
+      "Lumini dinamice și efecte vizuale",
+      "Lumini pentru ring și momentele cheie, adaptate spațiului și atmosferei pe care o doriți."
+    ],
+    [
+      "dual-tone/confetti",
+      "Fum greu și efecte speciale",
+      "Fumul greu pentru dansul mirilor, jeturile de CO₂, confetti și artificiile de interior sunt opționale. Disponibilitatea depinde de pachet, condițiile tehnice și aprobările locației."
+    ],
+    [
+      "dual-tone/saxophone",
+      "Momente Live",
+      "Instrumentiști și soliști care completează experiența muzicală prin intervenții live, integrate natural în programul evenimentului."
+    ]
+  ],
+  "timeline": [
+    [
+      "Primirea invitaților",
+      "Muzică ambientală și, opțional, momente live care creează atmosfera de început."
+    ],
+    [
+      "Intrarea mirilor",
+      "Un moment personalizat, pregătit în funcție de preferințele voastre."
+    ],
+    [
+      "Dansul mirilor",
+      "Melodia aleasă de voi, completată opțional de fum greu, lumini și efecte speciale."
+    ],
+    [
+      "Începerea petrecerii",
+      "Primele seturi de dans, construite pentru a aduce invitații pe ring."
+    ],
+    [
+      "Seturi DJ și momente live",
+      "Adaptez muzica la energia ringului și coordonez trecerile cu artiștii invitați, dacă ați ales un program live."
+    ],
+    [
+      "Momentele speciale ale nunții",
+      "Tortul, surprizele și tradițiile pe care alegeți să le integrați în eveniment."
+    ],
+    [
+      "Finalul petrecerii",
+      "Ultimele seturi muzicale, adaptate energiei invitaților și atmosferei de pe ring."
+    ]
+  ],
+  "genres": [
+    "Pop",
+    "Dance",
+    "House",
+    "Afro House",
+    "Disco",
+    "Funk",
+    "Retro",
+    "R&B",
+    "Hip-Hop",
+    "Latino",
+    "Reggaeton",
+    "Rock",
+    "Drum & Bass",
+    "Balkan",
+    "Muzică românească",
+    "Muzică populară",
+    "Muzică de petrecere"
+  ],
+  "gallery": [
+    {
+      "id": "foto-06",
+      "title": "Momente pe ring la nuntă",
+      "alt": "O mireasă dansează alături de o fetiță, înconjurată de invitați",
+      "image": "assets/gallery/webp/foto-5-960.webp",
+      "small": "assets/gallery/webp/foto-5-480.webp",
+      "url": "../assets/gallery/webp/foto-5-large.webp",
+      "width": 960,
+      "height": 640
+    },
+    {
+      "id": "nunta-international",
+      "type": "image",
+      "title": "Nuntă la International",
+      "alt": "Vedere panoramică de la pupitru spre ringul de dans iluminat în albastru",
+      "image": "assets/gallery/nunta/nunta-international-960.webp",
+      "small": "assets/gallery/nunta/nunta-international-480.webp",
+      "url": "../assets/gallery/nunta/nunta-international-large.webp",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "id": "nunta-nafsika",
+      "type": "image",
+      "title": "Nuntă la Nafsika",
+      "alt": "Invitați dansând împreună la Nafsika",
+      "image": "assets/gallery/nunta/nunta-nafsika-960.webp",
+      "small": "assets/gallery/nunta/nunta-nafsika-480.webp",
+      "url": "../assets/gallery/nunta/nunta-nafsika-large.webp",
+      "width": 960,
+      "height": 640
+    },
+    {
+      "id": "nunta-sunrise2",
+      "type": "image",
+      "title": "Ringul de dans la Sunrise",
+      "alt": "Invitați pe ring sub fascicule galbene și lumini violet",
+      "image": "assets/gallery/nunta/nunta-sunrise2-960.webp",
+      "small": "assets/gallery/nunta/nunta-sunrise2-480.webp",
+      "url": "../assets/gallery/nunta/nunta-sunrise2-large.webp",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "id": "nunta-chalete",
+      "type": "image",
+      "title": "Nuntă la Chalete",
+      "alt": "Pupitru DJ și ring de dans sub ghirlande luminoase",
+      "image": "assets/gallery/nunta/nunta-chalete-960.webp",
+      "small": "assets/gallery/nunta/nunta-chalete-480.webp",
+      "url": "../assets/gallery/nunta/nunta-chalete-large.webp",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "id": "poza-pupitru-dj-lee",
+      "type": "image",
+      "title": "DJ LEE la pupitru",
+      "alt": "DJ LEE cu căști la consola de mixaj",
+      "image": "assets/gallery/nunta/poza-pupitru-dj-lee-960.webp",
+      "small": "assets/gallery/nunta/poza-pupitru-dj-lee-480.webp",
+      "url": "../assets/gallery/nunta/poza-pupitru-dj-lee-large.webp",
+      "width": 960,
+      "height": 639
+    },
+    {
+      "id": "nunta-sunrise",
+      "type": "image",
+      "title": "Nuntă la Sunrise",
+      "alt": "Perspectivă panoramică a ringului sub lumini roșii și violet",
+      "image": "assets/gallery/nunta/nunta-sunrise-960.webp",
+      "small": "assets/gallery/nunta/nunta-sunrise-480.webp",
+      "url": "../assets/gallery/nunta/nunta-sunrise-large.webp",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "id": "nunta-sunrise-3",
+      "type": "image",
+      "title": "La pupitru la Sunrise",
+      "alt": "DJ LEE la consolă sub fascicule de lumină",
+      "image": "assets/gallery/nunta/nunta-sunrise-3-960.webp",
+      "small": "assets/gallery/nunta/nunta-sunrise-3-480.webp",
+      "url": "../assets/gallery/nunta/nunta-sunrise-3-large.webp",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "id": "setup-glaris",
+      "type": "image",
+      "title": "Pregătiri la Glaris",
+      "alt": "Consola DJ și sala pregătită pentru invitați la Glaris",
+      "image": "assets/gallery/nunta/setup-glaris-960.webp",
+      "small": "assets/gallery/nunta/setup-glaris-480.webp",
+      "url": "../assets/gallery/nunta/setup-glaris-large.webp",
+      "width": 960,
+      "height": 639
+    },
+    {
+      "id": "nunta-coroana-targu-frumos",
+      "type": "video",
+      "title": "Coroana, Târgu Frumos — ringul de dans",
+      "alt": "Coroana, Târgu Frumos — ringul de dans",
+      "image": "assets/gallery/nunta/nunta-coroana-targu-frumos.webp",
+      "url": "../assets/gallery/nunta/nunta-coroana-targu-frumos.mp4",
+      "duration": "0:26",
+      "width": 640,
+      "height": 360
+    },
+    {
+      "id": "nunta-coroana",
+      "type": "video",
+      "title": "Nuntă la Coroana",
+      "alt": "Nuntă la Coroana",
+      "image": "assets/gallery/nunta/nunta-coroana.webp",
+      "url": "../assets/gallery/nunta/nunta-coroana.mp4",
+      "duration": "0:09",
+      "width": 360,
+      "height": 640
+    },
+    {
+      "id": "nunta-targu-frumos",
+      "type": "video",
+      "title": "Petrecere de nuntă în Târgu Frumos",
+      "alt": "Petrecere de nuntă în Târgu Frumos",
+      "image": "assets/gallery/nunta/nunta-targu-frumos.webp",
+      "url": "../assets/gallery/nunta/nunta-targu-frumos.mp4",
+      "duration": "0:43",
+      "width": 360,
+      "height": 640
+    },
+    {
+      "id": "nunta-polizu",
+      "type": "video",
+      "title": "Nuntă la Polizu",
+      "alt": "Nuntă la Polizu",
+      "image": "assets/gallery/nunta/nunta-polizu.webp",
+      "url": "../assets/gallery/nunta/nunta-polizu.mp4",
+      "duration": "0:15",
+      "width": 360,
+      "height": 640
+    },
+    {
+      "id": "reel-01",
+      "title": "Final de nuntă în forță",
+      "alt": "",
+      "image": "assets/instagram/reel-DgIkaP6RS2P.jpg",
+      "url": "https://www.instagram.com/reel/DgIkaP6RS2P/",
+      "width": 480,
+      "height": 852
+    },
+    {
+      "id": "reel-07",
+      "title": "Glume și energie la nuntă",
+      "alt": "",
+      "image": "assets/instagram/reel-DeMKgnAsotA.jpg",
+      "url": "https://www.instagram.com/reel/DeMKgnAsotA/",
+      "width": 480,
+      "height": 853
+    }
+  ],
+  "reviewType": "Nuntă",
+  "publishReviews": true,
+  "faq": {
+    "general": [
+      [
+        "În ce orașe oferi servicii de DJ și MC pentru nunți?",
+        "Ofer servicii de DJ și MC pentru nunți în următoarele orașe: {cities}. Pentru evenimente organizate în alte localități, deplasarea se stabilește în funcție de locație și program."
+      ],
+      [
+        "Ce experiență ai ca DJ pentru nunți și evenimente private?",
+        "Activez ca DJ din 2016, cu experiență în nunți, botezuri, evenimente corporate și petreceri private. Fiecare eveniment este abordat individual, cu atenție la preferințele muzicale, invitați și desfășurarea programului."
+      ],
+      [
+        "Ce înseamnă DJ Open-Format și cum se potrivește unei nunți?",
+        "Stilul Open-Format presupune mixarea mai multor genuri muzicale în cadrul aceluiași eveniment. De la pop, dance, house, disco și retro până la latino, muzică românească, populară și de petrecere, selecția este adaptată în timp real atmosferei și invitaților."
+      ],
+      [
+        "Putem personaliza playlistul pentru nunta noastră?",
+        "Da. Înainte de nuntă discutăm despre preferințele voastre muzicale, piesele obligatorii și melodiile pentru momentele importante. Putem stabili inclusiv o listă de genuri, artiști sau melodii pe care nu doriți să le auziți."
+      ],
+      [
+        "Poți crea o atmosferă de club la nuntă?",
+        "Da. Putem integra seturi de house, afro house, dance, hip-hop sau alte genuri specifice petrecerilor de club, completate de lumini dinamice și efecte speciale. Intensitatea și stilul muzical sunt adaptate invitaților și preferințelor voastre."
+      ],
+      [
+        "Cum adaptezi muzica pentru invitați de vârste diferite?",
+        "Selecția muzicală ține cont atât de preferințele mirilor, cât și de reacțiile invitaților. Alternez genurile și perioadele muzicale pentru a crea un echilibru între generații, fără să pierdem energia petrecerii."
+      ]
+    ],
+    "servicii": [
+      [
+        "Ce servicii DJ și MC oferi pentru nunți?",
+        "Lee Events oferă servicii de DJ Open-Format, MC, sonorizare profesională, lumini dinamice, momente muzicale live și efecte speciale. Serviciile sunt configurate în funcție de locație, programul nunții și preferințele mirilor."
+      ],
+      [
+        "Ce presupune serviciul de MC la o nuntă?",
+        "Serviciul de MC include prezentarea momentelor importante, anunțurile și coordonarea tranzițiilor din programul nunții. Stilul de comunicare este natural și adaptat preferințelor voastre, fără intervenții excesive sau momente forțate."
+      ],
+      [
+        "Asiguri sonorizare profesională pentru nuntă?",
+        "Da. Configurația sistemului audio este aleasă în funcție de dimensiunea sălii, numărul invitaților și particularitățile acustice ale locației. Obiectivul este un sunet clar, echilibrat și dinamic pe întreaga durată a evenimentului."
+      ],
+      [
+        "Ce tipuri de lumini profesionale folosești la nunți?",
+        "Folosesc echipamente profesionale de iluminat, inclusiv proiectoare Moving Head și lumini dinamice pentru ringul de dans. Configurația și efectele vizuale sunt adaptate spațiului, decorului și momentelor muzicale ale nunții."
+      ],
+      [
+        "Oferi fum greu pentru dansul mirilor?",
+        "Da. Fumul greu este disponibil ca serviciu opțional pentru dansul mirilor, creând un efect vizual de nor la nivelul ringului de dans. Utilizarea acestuia depinde de condițiile tehnice și de aprobarea locației."
+      ],
+      [
+        "Ce efecte speciale putem avea la petrecerea de nuntă?",
+        "În funcție de pachet și de locație, putem integra jeturi de CO₂, confetti, artificii de interior și fum greu. Efectele sunt stabilite înainte de eveniment și utilizate doar în condițiile tehnice și de siguranță permise."
+      ]
+    ],
+    "muzica-live": [
+      [
+        "Putem avea DJ și saxofonist la aceeași nuntă?",
+        "Da. Combinația dintre DJ și saxofonist permite integrarea muzicii live atât la primirea invitaților, cât și în timpul petrecerii. Programele sunt stabilite în funcție de stilul muzical dorit și de disponibilitatea artistului."
+      ],
+      [
+        "Poți colabora cu o formație de nuntă?",
+        "Da. Pot colabora cu formații, trupe live și alți artiști, stabilind împreună desfășurarea programului artistic. În pauzele formației, programul DJ poate continua cu seturi de dans, nu doar cu muzică ambientală."
+      ],
+      [
+        "Putem include soliști vocali sau alți instrumentiști în program?",
+        "Da. În funcție de preferințele voastre, putem integra soliști vocali, saxofoniști și alți instrumentiști. Colaborările și momentele artistice se stabilesc înainte de nuntă, în funcție de disponibilitate și de program."
+      ],
+      [
+        "Cum se îmbină muzica live cu programul DJ?",
+        "Momentele live pot fi organizate ca programe artistice separate sau integrate direct în seturile DJ. Stabilim succesiunea acestora astfel încât petrecerea să aibă continuitate, iar energia ringului de dans să fie menținută."
+      ],
+      [
+        "Putem avea muzică live la primirea invitaților?",
+        "Da. Primirea invitaților poate fi acompaniată de un saxofonist sau de alți artiști, cu un repertoriu lounge, jazz, soul ori alte stiluri potrivite recepției. Momentul se personalizează în funcție de atmosfera dorită."
+      ]
+    ],
+    "preturi": [
+      [
+        "Cât costă un DJ pentru nuntă în Iași?",
+        "Prețul serviciilor de DJ pentru nuntă depinde de data evenimentului, locație, durata programului și serviciile selectate. Fiecare ofertă este personalizată și poate include DJ, MC, sonorizare, lumini, muzică live și efecte speciale."
+      ],
+      [
+        "Ce include un pachet DJ și MC pentru nuntă?",
+        "Pachetul este configurat în funcție de nevoile evenimentului și poate include DJ, MC, sonorizare profesională, lumini dinamice, transport și instalarea echipamentelor. Momentele live și efectele speciale pot fi adăugate în funcție de preferințe."
+      ],
+      [
+        "Putem contracta doar serviciul de DJ, fără sonorizare și lumini?",
+        "Da. Dacă locația sau un alt furnizor asigură echipamentele tehnice necesare, putem stabili o ofertă exclusiv pentru serviciul de DJ. Compatibilitatea și condițiile tehnice se verifică înainte de eveniment."
+      ],
+      [
+        "Cât durează programul DJ la o nuntă?",
+        "Durata programului este stabilită în ofertă și în contract, în funcție de ora sosirii invitaților și desfășurarea evenimentului. Programul poate fi prelungit, în funcție de disponibilitate și de tariful convenit."
+      ],
+      [
+        "Cu cât timp înainte trebuie să rezervăm DJ-ul pentru nuntă?",
+        "Recomand să verificați disponibilitatea imediat ce ați stabilit data și locația nunții, mai ales pentru weekendurile din sezonul de evenimente. Rezervarea datei se confirmă prin semnarea contractului."
+      ],
+      [
+        "Cum putem verifica disponibilitatea și solicita o ofertă pentru nuntă?",
+        "Puteți solicita o ofertă personalizată prin formularul de contact de pe website sau direct prin WhatsApp. Menționați data nunții, locația, numărul estimativ de invitați și serviciile care vă interesează."
+      ]
+    ]
+  },
+  "ctaTitle": "Povestește-mi despre nunta voastră.",
+  "ctaText": "Completează câteva detalii și discutăm despre o ofertă adaptată evenimentului vostru.",
+  "serviceId": "serviciu-dj-nunti",
+  "formType": "Nuntă",
+  "navProgram": "Programul nunții",
+  "navReviews": true,
+  "layout": "standard",
+  "benefits": [
+    [
+      "audio",
+      "Sunet și lumini profesionale",
+      "Echipamente de calitate, configurate în funcție de locație, numărul invitaților și atmosfera evenimentului."
+    ],
+    [
+      "music",
+      "Muzică adaptată invitaților",
+      "Un playlist construit în timp real, în funcție de preferințele voastre, energia ringului de dans și vibe-ul petrecerii."
+    ],
+    [
+      "award",
+      "Peste 10 ani de experiență",
+      "Experiență acumulată din 2016, atenție la detalii și capacitatea de a adapta fiecare moment la dinamica evenimentului."
+    ]
+  ],
+  "timelineNote": "Programul este orientativ și se personalizează în funcție de preferințele mirilor și desfășurarea evenimentului.",
+  "detailsPlaceholder": "Locația, preferințele muzicale, momentele speciale sau alte detalii despre evenimentul vostru...",
+  "liveServiceId": "serviciu-muzica-live",
+  "faqLead": "Află mai multe despre muzica pentru nuntă, serviciile DJ și MC, sonorizare, lumini, momente live, prețuri și rezervarea evenimentului.",
+  "faqLabels": {
+    "general": "Informații generale",
+    "servicii": "Servicii și echipamente",
+    "muzica-live": "Muzică live și colaborări",
+    "preturi": "Prețuri și rezervări"
+  }
+}

@@ -76,3 +76,17 @@ Actualizează `llms.txt` când se schimbă serviciile, datele de contact, aria d
 2. În raportul **Sitemapuri**, trimite `https://lee-events.ro/sitemap.xml`. Adresa din sitemap este aceeași cu adresa canonică a paginii.
 3. În **Inspectarea adresei URL**, introdu `https://lee-events.ro/` și folosește **Testează adresa URL publicată**. Verifică dacă pagina poate fi indexată și apoi solicită indexarea. Urmărește starea în Search Console.
 4. În [PageSpeed Insights](https://pagespeed.web.dev/), analizează `https://lee-events.ro/` în ambele rapoarte, **Mobil** și **Desktop**. Verifică LCP, CLS și INP, dacă există suficiente date de la utilizatori. Folosește diagnosticele Lighthouse pentru problemele reproductibile.
+
+## Pagini dedicate evenimentelor
+
+Paginile publice sunt `/`, `/dj-nunta-iasi/`, `/dj-botez-iasi/` și `/dj-evenimente-iasi/`. Serviciile corporate rămân pe homepage la `/#corporate`.
+
+Generează versiunea de publicat cu `python3 tools/build-production.py`. Directorul `dist/` este regenerat integral. Publică doar conținutul lui în proiectul static existent. Sursele, materialele originale și configurațiile de lucru rămân în afara pachetului.
+
+Pentru reluarea paginii Corporate, actualizează `event-content/dj-corporate-iasi.json` și setează `published` la `true`. Restabilește URL-ul serviciului și linkurile din homepage, sitemap și llms.txt înainte de a regenera site-ul.
+
+1. Editează JSON-ul corespunzător din `event-content/`. Câmpurile navProgram și navMusic definesc meniul local. formType trebuie să corespundă exact unei valori radio din homepage. Pentru petreceri private se folosește „Alt eveniment”.
+2. Păstrează marcajele shared din index.html pentru header, contact și footer. Actualizează serviciile din graful JSON-LD folosind aceleași serviceId. După schimbări la FAQ sau recenziile principale rulează `python3 tools/sync-faq-schema.py` sau `python3 tools/sync-reviews.py`, după caz.
+3. Adaugă doar materiale confirmate. Pentru galerie păstrează ID-urile din content.js și structura exemplului de nuntă, inclusiv linkurile de rezervă. O listă goală ascunde galeria și linkul ei. Imaginea hero este opțională. Activează publishReviews după verificarea categoriei reviewType din content.js.
+4. Rulează `python3 tools/build-event-pages.py` și apoi `python3 tools/build-event-pages.py --check`. Nu edita manual HTML-ul generat. Verifică separat sitemap.xml și llms.txt când schimbi URL-uri.
+5. După build, rulează `python3 -m http.server 8000 --bind 127.0.0.1 --directory dist` din rădăcină și deschide http://localhost:8000/. Testează formularul fără a expedia mesaje.

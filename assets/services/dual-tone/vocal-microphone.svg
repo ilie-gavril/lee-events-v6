@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="service-symbol" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true" fill="none" stroke="var(--text)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="rotate(39 32 32)">
+    <circle cx="32" cy="18" r="12"/>
+    <path d="M20 18h24M25 28l3 27q4 2 8 0l3-27M28 13h.1m5 0h.1m-2.7 10h.1m5 0h.1"/>
+    <path stroke="var(--accent)" d="M26 34h12m-6 6v5m0 12v4"/>
+  </g>
+</svg>

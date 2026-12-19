@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://lee-events.ro/</loc>
+    <loc>https://lee-events.ro/</loc><lastmod>2026-12-19</lastmod>
     <image:image><image:loc>https://lee-events.ro/assets/gallery/webp/foto-9-large.webp</image:loc></image:image>
     <image:image><image:loc>https://lee-events.ro/assets/gallery/webp/foto-6-large.webp</image:loc></image:image>
     <image:image><image:loc>https://lee-events.ro/assets/gallery/webp/foto-3-large.webp</image:loc></image:image>
@@ -13,4 +13,10 @@
     <image:image><image:loc>https://lee-events.ro/assets/gallery/webp/foto-7-large.webp</image:loc></image:image>
     <image:image><image:loc>https://lee-events.ro/assets/gallery/webp/foto-8-large.webp</image:loc></image:image>
   </url>
+  <url>
+    <loc>https://lee-events.ro/dj-nunta-iasi/</loc><lastmod>2026-12-19</lastmod>
+    <image:image><image:loc>https://lee-events.ro/assets/gallery/webp/foto-5-960.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://lee-events.ro/dj-botez-iasi/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://lee-events.ro/dj-evenimente-iasi/</loc><lastmod>2026-12-19</lastmod></url>
 </urlset>
